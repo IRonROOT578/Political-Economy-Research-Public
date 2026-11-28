@@ -8,7 +8,7 @@
 
 | 主題 | 讀什麼 |
 |------|--------|
-| [政體設計](topics/regime-designs/) | 43 夾：依國家分夾（含台灣六夾、虛擬國家、阿根廷等） |
+| [政體設計](topics/regime-designs/) | 43 夾：依國家分夾（含台灣六夾、虛擬國家等） |
 | [政體設計提示詞](topics/regime-designs/prompts/政體設計/) | 定稿所依的提示詞（`0-基本`／`1-優化`／`2-配置`／`測試`／`惡搞`） |
 | [兩輪兩兩對決](topics/two-round-pairwise-runoff/) | 單一選區、人工計票的兩輪選制與票樣（k3 六選項／k3 九選項／k4 二十四選項） |
 | [國家生產力](topics/national-productivity/) | PNDP 十七國估算；台灣施行喬治主義定稿 |
