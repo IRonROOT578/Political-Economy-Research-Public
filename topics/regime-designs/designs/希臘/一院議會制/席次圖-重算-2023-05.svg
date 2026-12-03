@@ -193,7 +193,7 @@
 <circle cx="-9.3459" cy="-3.4016" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-8.6132" cy="-4.9729" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-7.6189" cy="-6.3930" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-6.3930" cy="-7.6189" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-6.3930" cy="-7.6189" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-4.9729" cy="-8.6132" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-3.4016" cy="-9.3459" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-1.7271" cy="-9.7946" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
@@ -227,12 +227,12 @@
 <rect x="-20.503" y="1.350" width="1.05" height="1.05" fill="#E3001B" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.153" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">KKE 7</text>
 <rect x="-6.611" y="1.350" width="1.05" height="1.05" fill="#E2007A" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-5.261" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">SYRIZA 55</text>
+<text x="-5.261" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">SYRIZA 56</text>
 <rect x="7.281" y="1.350" width="1.05" height="1.05" fill="#009E3D" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="8.631" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PASOK 47</text>
+<text x="8.631" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PASOK 46</text>
 <rect x="-20.503" y="2.900" width="1.05" height="1.05" fill="#0077BE" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.153" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">ND 109</text>
 <rect x="-6.611" y="2.900" width="1.05" height="1.05" fill="#2E86C1" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-5.261" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">EL 2</text>
-<text x="0" y="4.800" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">現實組不出政府；新制 ND＋PASOK＝158</text>
+<text x="0" y="4.800" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">現實組不出政府；新制 ND＋PASOK＝155</text>
 </svg>

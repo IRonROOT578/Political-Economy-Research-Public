@@ -29,7 +29,16 @@ POS = {
     "D66": (0.0, -0.7), "CU": (-0.1, 0.3), "50PLUS": (-0.3, 0.3), "NSC": (0.0, 0.3), "CDA": (0.2, 0.2),
     "VVD": (0.7, 0.1), "BBB": (0.3, 0.6), "SGP": (0.4, 0.8), "JA21": (0.7, 0.7), "PVV": (-0.1, 1.0), "FvD": (0.5, 1.0),
 }
+# 只在經典大選 2002 出現的黨（PvdA、GL、LPF、LN）只放 POS_BY_YEAR，不放 POS：參選方層用整張位置表判斷「相鄰政黨」，
+# 多放不參選的黨會改變其他屆的共同提名。席次圖的左右順序改由 shared/tools/座位順序.py 的 ANCHOR 排。
 TYPES = [(0.30, 1.0, 0.5), (0.40, 0.5, 1.0), (0.30, 0.8, 0.8)]
+# 計算層：經典大選 2002 的當屆位置（經濟、文化）。PvdA、GL 當年分開參選；LPF＝富圖恩名單；LN＝宜居荷蘭
+POS_BY_YEAR = {2002: {"PvdA": (-0.4, -0.35),   # 紫色聯合政府的第三條路
+                      "GL": (-0.75, -0.85), "LPF": (0.4, 0.8),   # 富圖恩：移民、伊斯蘭議題強硬，經濟偏自由
+                      "LN": (0.2, 0.35), "VVD": (0.7, -0.05),    # 當年的 VVD 文化軸較開放
+                      "CDA": (0.25, 0.35), "D66": (0.0, -0.75), "SP": (-0.9, 0.1), "CU": (-0.1, 0.4), "SGP": (0.4, 0.8)},
+               # 2021：PvdA、GL 仍分開參選；Rutte 的 VVD 文化軸居中；CDA 尚未被 BBB、NSC 分走
+               2021: {"PvdA": (-0.5, -0.45), "GL": (-0.75, -0.85), "VVD": (0.7, 0.0), "CDA": (0.2, 0.25)}}
 BALANCED = (0.8, 0.8)
 LIST_GROUPS = [
     ("北部", ("Groningen", "Fryslân", "Drenthe", "Overijssel")),
@@ -41,11 +50,13 @@ LIST_GROUPS = [
 ACTUAL = {
     2025: {"D66": 26, "PVV": 26, "VVD": 22, "GL-PvdA": 20, "CDA": 18, "JA21": 9, "FvD": 7, "BBB": 4, "CU": 3, "DENK": 3,
            "PvdD": 3, "SP": 3, "SGP": 3, "50PLUS": 2, "Volt": 1},
+    2021: {"VVD": 34, "D66": 24, "PVV": 17, "CDA": 15, "SP": 9, "PvdA": 9, "GL": 8, "FvD": 8, "PvdD": 6, "CU": 5, "JA21": 3,
+           "SGP": 3, "DENK": 3, "Volt": 3, "50PLUS": 1, "BBB": 1, "其他": 1},
     2023: {"PVV": 37, "GL-PvdA": 25, "VVD": 24, "NSC": 20, "D66": 9, "BBB": 7, "CDA": 5, "SP": 5, "DENK": 3, "PvdD": 3,
            "FvD": 3, "SGP": 3, "CU": 3, "Volt": 2, "JA21": 1},
 }
 # 實際組閣
-CABINET = {2025: ("Jetten（D66）", ("D66", "VVD", "CDA"), 117), 2023: ("Schoof（無黨籍）", ("PVV", "VVD", "NSC", "BBB"), 223)}
+CABINET = {2021: ("Rutte IV（VVD）", ("VVD", "D66", "CDA", "CU"), 78), 2025: ("Jetten（D66）", ("D66", "VVD", "CDA"), 117), 2023: ("Schoof（無黨籍）", ("PVV", "VVD", "NSC", "BBB"), 223)}
 
 
 def load(year):
@@ -313,6 +324,15 @@ def main():
     print("複數 60 各區 M：", LIST_M)
     if "--projection" in sys.argv:
         report("推估第 3 屆", PROJECTION, load(PROJECTION))
+        return
+    if "--classic" in sys.argv:   # 經典大選：2002（CBS 逐市鎮，_build_2002.py）、2021（逐投票所，_build_tk2021.py），當屆位置
+        for year, label in ((2002, "2002-05 大選（富圖恩名單）"), (2021, "2021-03 大選（Rutte 第四次組閣）")):
+            old = dict(POS)
+            POS.update(POS_BY_YEAR[year])
+            try:
+                report(label, year, load(year))
+            finally:
+                POS.clear(); POS.update(old)
         return
     for year in (2025, 2023):
         report(f"{year}", year, load(year))

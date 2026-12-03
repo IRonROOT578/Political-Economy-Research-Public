@@ -26,7 +26,8 @@ def main():
     for kid, mom in PARENT.items():   # 新黨沿用母黨的政策位置（沒有位置就進不了單一席次的競爭）
         if mom in m.POS and kid not in m.POS:
             m.POS[kid] = m.POS[mom]
-    for name, w in read_polls(os.path.join(HERE, "資料", "polls.csv")):
+    src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "資料", "polls.csv")   # 經典大選：python 民調推估.py 資料/經典大選.csv
+    for name, w in read_polls(src):
         base = m.sincere_bloc(m.load(2024))   # 民調縮放的地理底子同主版：陣營內校正戰略投票
         nat = m.national(base)
         gb = sum(w.values())

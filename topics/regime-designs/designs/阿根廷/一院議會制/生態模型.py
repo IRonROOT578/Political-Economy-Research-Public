@@ -1,10 +1,10 @@
 """阿根廷一院議會制：得票 → 選制 → 席次 → 行政首長。
 
-    python 生態模型.py              # 2025-10、2023-10 重算
+    python 生態模型.py              # 2025-10、2023-10、2019-10 重算
     python 生態模型.py --projection # 推估第 3 屆
     python 生態模型.py --sweep      # 敏感度
 
-民意層：2023 用 DINE **逐投票桌**眾議員有效票彙整到 5,752 個選區（circuito，資料/circ-2023.csv）；
+民意層：2023（5,752 選區，資料/circ-2023.csv）與 2019（5,664 選區，PolAr_Data 逐桌彙整，資料/circ-2019.csv）皆為眾議員實投逐選區（circuito）有效票；
 2025 官方逐桌檔下載不到，用 2023 的選區地理 × 2025 各省總數（資料/votes-2025.csv，省級推估）縮放。
 單一 150：各省依人口最大餘數（每省至少 1）；省內依選區編號（相鄰）連續切成等票數的選區；
 參選方層（shared/tools/參選判定.py，含高票讓低票、單純退選）；top-3 孔多賽。
@@ -29,18 +29,24 @@ POS = {
     "工人左翼": (-0.95, -0.7),
     "祖國力量": (-0.55, -0.2),
     "祖國聯盟": (-0.55, -0.2),  # 2023 名
+    "所有人陣線": (-0.45, -0.15),  # 2019 名（費南德茲＋馬薩吸納中間派）
     "聯合省分": (0.05, 0.15),
-    "為我國做事": (0.1, 0.2),  # 2023 名
+    "聯邦共識": (0.0, 0.05),  # 2019 中間庇隆／拉瓦尼亞
+    "為我國做事": (0.1, 0.2),  # 2023 / 2019（科多瓦庇隆派）
     "變革聯盟": (0.25, 0.1),
     "聯邦革新": (0.15, 0.35),
     "自由前進": (0.85, 0.55),
     "其他": (0.0, 0.0),
 }
+_BASE_POS = dict(POS)
+POS_BY_YEAR = {
+    2019: {"變革聯盟": (0.30, 0.15), "自由前進": (0.80, 0.45)},  # 2019 馬克里執政右翼＋Espert
+}
 TYPES = [(0.40, 1.0, 0.4), (0.25, 0.5, 1.0), (0.35, 0.8, 0.8)]
 BALANCED = (0.85, 0.75)
 BLOC = {
-    "工人左翼": "左", "祖國力量": "庇隆", "祖國聯盟": "庇隆",
-    "聯合省分": "中", "為我國做事": "中", "變革聯盟": "中右",
+    "工人左翼": "左", "祖國力量": "庇隆", "祖國聯盟": "庇隆", "所有人陣線": "庇隆",
+    "聯合省分": "中", "聯邦共識": "中", "為我國做事": "中", "變革聯盟": "中右",
     "聯邦革新": "省", "自由前進": "自由", "其他": "中",
 }
 # 複數區：大省獨立，其餘合併
@@ -57,6 +63,7 @@ LIST_REGIONS = [
 ACTUAL = {
     2025: {"自由前進": 95, "祖國力量": 100, "聯合省分": 21, "工人左翼": 4, "其他": 37},  # 全院組成（維基敘述約數）
     2023: {"祖國聯盟": 108, "變革聯盟": 93, "自由前進": 39, "為我國做事": 8, "工人左翼": 5, "其他": 4},
+    2019: {"所有人陣線": 120, "變革聯盟": 116, "聯邦共識": 11, "工人左翼": 2, "其他": 8},  # 2019 改選後全院約數
 }
 
 
@@ -65,6 +72,10 @@ LOCAL_POS = (0.15, 0.35)   # 省級政黨（各省執政黨或地方派系）：
 LOCAL_KNOWN = {
     "地方:Partido Agrario Y Social": (-0.35, -0.05),   # 米西奧內斯，農民左翼
     "地方:Union Por San Luis": (-0.35, 0.05),           # 聖路易斯，庇隆派
+    "地方:Frente Civico Por Santiago": (-0.35, 0.05),   # 聖地亞哥省長薩莫拉，庇隆系盟友
+    "地方:Partido Socialista": (-0.20, -0.25),          # 聖大非社會黨，進步派
+    "地方:Gen": (-0.15, -0.20),                         # 進步中間左翼
+    "地方:Autodeterminacion Y Libertad": (-0.85, -0.55),  # 自治與自由（極左）
     "地方:Fuerza Republicana": (0.7, 0.75),             # 圖庫曼，右翼
     "地方:Republicanos Unidos": (0.7, 0.3),             # 自由派右翼
 }
@@ -78,8 +89,8 @@ def _provinces():
         return {r["province"]: int(r["pop"]) for r in csv.DictReader(f)}
 
 
-def _circ2023():
-    with open(os.path.join(HERE, "資料", "circ-2023.csv"), encoding="utf-8") as f:
+def _circ(year: int = 2023):
+    with open(os.path.join(HERE, "資料", f"circ-{year}.csv"), encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     parties = [c for c in rows[0] if c not in ("province", "seccion_id", "seccion", "circuito")]
     out = []
@@ -91,11 +102,14 @@ def _circ2023():
 
 def load(year: int):
     """回傳選區清單 [{province, key, votes}]（依省、選區編號排序）與各省人口。"""
+    POS.clear()
+    POS.update(_BASE_POS)
+    POS.update(POS_BY_YEAR.get(year, {}))
     pops = _provinces()
-    circ = _circ2023()
-    if year == 2023:
-        units = circ
+    if year in (2023, 2019):
+        units = _circ(year)
     else:
+        circ = _circ(2023)
         with open(os.path.join(HERE, "資料", f"votes-{year}.csv"), encoding="utf-8") as f:
             ptot = {r["province"]: {p: int(v) for p, v in r.items() if p not in ("province", "pop", "lon", "lat", "region")}
                     for r in csv.DictReader(f)}
@@ -336,7 +350,7 @@ def coalition(total, pm, need=NEED):
 
 def fmt(d):
     order = [
-        "工人左翼", "祖國力量", "祖國聯盟", "聯合省分", "為我國做事",
+        "工人左翼", "祖國力量", "祖國聯盟", "所有人陣線", "聯合省分", "聯邦共識", "為我國做事",
         "變革聯盟", "聯邦革新", "自由前進", "其他",
     ]
     rest = sorted((k for k in d if k not in order and d[k]), key=lambda k: -d[k])
@@ -433,7 +447,7 @@ def main(argv=None):
     if "--sweep" in argv:
         sweep()
         return
-    for y in (2025, 2023):
+    for y in (2025, 2023, 2019):
         report(run(y))
 
 

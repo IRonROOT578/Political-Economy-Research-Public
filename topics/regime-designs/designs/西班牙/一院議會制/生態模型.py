@@ -34,6 +34,39 @@ POS = {
     "CUP": (-1.0, -1.0, -1.0), "地方": (0.0, -0.3, 0.1),
 }
 OVERRIDE = {}
+# 計算層用當屆位置：只在經典大選出現的黨放這裡、不放 POS（參選方層的「相鄰政黨」看整張位置表，多放會改變其他屆的共同提名）
+POS_BY_NAME = {
+    "congreso-201111": {"IU": (-0.8, -0.2, -0.8),          # 聯合左翼（含 ICV-EUiA、CHA-IU 等各地名單）
+                        "UPyD": (0.0, 0.9, -0.3),          # 進步與民主聯盟：中間、強烈中央集權
+                        "CiU": (0.3, -0.7, 0.2),           # 匯合與聯盟：2012 年轉向獨立之前，自治派中間偏右
+                        "COMPROMIS": (-0.6, -0.6, -0.7),   # 瓦倫西亞左翼自治派
+                        "FAC": (0.5, 0.5, 0.5)},           # 阿斯圖里亞斯論壇（2011 年自 PP 分出）
+    "congreso-198210": {"AP": (0.6, 0.8, 0.7),             # 人民聯盟－人民民主黨（PP 前身）
+                        "UCD": (0.3, 0.5, 0.2),            # 民主中間聯盟（轉型期執政黨）
+                        "CDS": (0.1, 0.4, -0.1),           # 民主社會中間（Suárez 1982 年自 UCD 分出）
+                        "PCE": (-0.9, -0.1, -0.7),         # 共產黨（含 PSUC 等各地名單）
+                        "CiU": (0.3, -0.6, 0.3),
+                        "EE": (-0.6, -0.8, -0.5)},         # 巴斯克左翼（Euskadiko Ezkerra）
+    "congreso-2026": {"FV": (-0.6, -0.6, -0.7),           # Compromís–Front Valencià（2026 年脫離 Sumar 單獨參選）
+                      "PODE": (-0.9, -0.4, -0.9),         # Podemos（只在馬德里列出）
+                      "ADEL": (-0.8, -0.6, -0.8),         # Adelante Andalucía：安達魯西亞左翼自治派
+                      "SALF": (0.7, 0.9, 0.8)},           # Se Acabó La Fiesta：民粹右翼
+    "congreso-199603": {"IU": (-0.8, -0.2, -0.7),          # 聯合左翼（Anguita 時期，含 IC-EV）
+                        "CiU": (0.3, -0.6, 0.3),           # 匯合與聯盟（Pujol 時期，自治派中間偏右）
+                        "EA": (-0.3, -0.9, -0.4)},         # 巴斯克團結（社民、獨立派）
+    "congreso-200403": {"IU": (-0.8, -0.2, -0.8),
+                        "CiU": (0.3, -0.7, 0.2),
+                        "EA": (-0.3, -0.9, -0.4),
+                        "NaBai": (-0.3, -0.9, -0.4)},      # 納瓦拉是（Aralar、PNV、EA、Batzarre 聯合名單）
+}
+BASE_POS = dict(POS)
+
+
+def use_name(name):
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(POS_BY_NAME.get(name, {}))
+
 TYPES = [(0.25, 1.0, 0.5, 0.5), (0.25, 0.5, 1.0, 0.5), (0.25, 0.5, 0.5, 1.0), (0.25, 0.8, 0.8, 0.8)]
 BALANCED = (0.8, 0.8, 0.8)
 CURRENT = ["congreso-2023"]
@@ -64,6 +97,16 @@ ACTUAL = {
     "congreso-201904": {"PSOE": 123, "PP": 66, "Cs": 57, "SUMAR": 43, "VOX": 24, "ERC": 15, "JUNTS": 7, "PNV": 6, "BILDU": 4,
                         "CC": 2, "UPN": 2, "地方": 1},
     "congreso-201606": {"PP": 137, "PSOE": 85, "SUMAR": 71, "Cs": 32, "ERC": 9, "JUNTS": 8, "PNV": 5, "BILDU": 2, "CC": 1},
+    "congreso-201111": {"PP": 186, "PSOE": 110, "CiU": 16, "IU": 11, "BILDU": 7, "PNV": 6, "UPyD": 5, "ERC": 3, "BNG": 2,
+                        "CC": 2, "COMPROMIS": 1, "FAC": 1},
+    "congreso-198210": {"PSOE": 202, "AP": 107, "CiU": 12, "UCD": 11, "PNV": 8, "PCE": 4, "CDS": 2, "BILDU": 2, "ERC": 1,
+                        "EE": 1},
+    "congreso-2026": {"PP": 132, "PSOE": 116, "VOX": 52, "ERC": 11, "SUMAR": 10, "BILDU": 7, "JUNTS": 5, "ADEL": 4,
+                      "FV": 3, "BNG": 3, "PNV": 3, "CC": 2, "UPN": 2},
+    "congreso-199603": {"PP": 156, "PSOE": 141, "IU": 21, "CiU": 16, "PNV": 5, "CC": 4, "BNG": 2, "BILDU": 2, "ERC": 1,
+                        "EA": 1, "地方": 1},
+    "congreso-200403": {"PSOE": 164, "PP": 148, "CiU": 10, "ERC": 8, "PNV": 7, "IU": 5, "CC": 3, "BNG": 2, "地方": 1,
+                        "EA": 1, "NaBai": 1},
     "congreso-201512": {"PP": 123, "PSOE": 90, "SUMAR": 71, "Cs": 40, "ERC": 9, "JUNTS": 8, "PNV": 6, "BILDU": 2, "CC": 1},
 }
 SMD_TOTAL, LIST_TOTAL, NEED = 210, 140, 176
@@ -314,6 +357,7 @@ def coalition(total, pm, need=NEED):
 
 def run(name, types=TYPES, k=3, shift=False, units=None, list_from=None):
     CURRENT[0] = name
+    use_name(name)
     units = units or load(name)
     smd, stats, detail = single_seats(units, types, k, shift)
     lst = list_seats(load(list_from) if list_from else units)
@@ -402,14 +446,28 @@ def main():
                 w = head_of_gov(total)[0]
                 print(f"2023 {party} {pts:+d} 點：單一 {fmt(smd)}；全院 {fmt(total)}；首長 {w}；組閣 {coalition(total, w)}")
         return
+    if "--2026" in sys.argv:
+        report("2026-11 眾議院選舉（暫估：省得票×2023 市鎮分布）", "congreso-2026")
+        return
+    if "--classic" in sys.argv:
+        report("2011-11 眾議院選舉（經典大選）", "congreso-201111")
+        report("2004-03 眾議院選舉（經典大選）", "congreso-200403")
+        report("1996-03 眾議院選舉（經典大選）", "congreso-199603")
+        report("1982-10 眾議院選舉（經典大選）", "congreso-198210")
+        return
     print("單一 210 各區：", SMD_N)
     print("複數 140 各區 M：", LIST_M)
     print(f"每席選舉人（單一）：{QUOTA:.0f}")
+    report("2026-11 眾議院選舉（暫估：省得票×2023 市鎮分布）", "congreso-2026")
     report("2023-07 眾議院選舉", "congreso-2023")
     report("2019-11 眾議院選舉", "congreso-2019")
     report("2019-04 眾議院選舉", "congreso-201904")
     report("2016-06 眾議院選舉", "congreso-201606")
     report("2015-12 眾議院選舉", "congreso-201512")
+    report("2011-11 眾議院選舉（經典大選）", "congreso-201111")
+    report("2004-03 眾議院選舉（經典大選）", "congreso-200403")
+    report("1996-03 眾議院選舉（經典大選）", "congreso-199603")
+    report("1982-10 眾議院選舉（經典大選）", "congreso-198210")
 
 
 if __name__ == "__main__":

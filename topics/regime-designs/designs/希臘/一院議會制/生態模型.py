@@ -33,7 +33,24 @@ POS = {
     "Victory": (0.8, 0.4),    # 勝利（宗教保守）
     "PE": (-0.5, 1.0),        # 自由之航
     "MERA25": (-0.8, 0.7),
-    # 2023 年後的新黨（民調用；地理沿用母黨，見 民調推估.py）
+}
+# 2023 年後的新黨（只在民調用；地理沿用母黨，見 民調推估.py，由它併進 POS）。不放 POS：參選方層用整張位置表
+# 判斷「相鄰政黨」，多放沒參選的黨會改變實際選舉的共同提名（曾讓 2023-06 單一 ND 103、2023-05 ND 64 偏離）。
+# 計算層用當屆位置（notes/算法/選舉結果計算方式.md）。只在當屆出現的黨也只放這裡。
+POS_BY_LABEL = {"2019-07": {"XA": (1.0, 0.95)}}   # 金色黎明（2020 被判為犯罪組織）
+BASE_POS = None
+
+
+def use_label(label):
+    global BASE_POS
+    if BASE_POS is None:
+        BASE_POS = dict(POS)
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(POS_BY_LABEL.get(label, {}))
+
+
+POLL_POS = {
     "ELAS": (-0.55, 0.1),     # 希臘左翼聯盟（Tsipras）
     "DPK": (-0.35, 0.2),      # 民主運動（Kasselakis）
     "NA": (-0.8, 0.3),        # 新左翼
@@ -270,6 +287,7 @@ def chamber(units, types=TYPES, shift=False):
 ACTUAL = {
     "2023-06": "ND 158、SYRIZA 47、PASOK 32、KKE 21、Spartans 12、EL 12、Victory 10、PE 8（300，含 ND 紅利 50）",
     "2023-05": "ND 146、SYRIZA 71、PASOK 41、KKE 26、EL 16（300，純比例；無人組閣，重選）",
+    "2019-07": "ND 158、SYRIZA 86、KINAL 22、KKE 15、EL 10、MeRA25 9（300，含 ND 紅利 50；ND 單獨執政）",
 }
 
 
@@ -325,10 +343,12 @@ def main():
     if "--projection" in sys.argv:
         report("推估第 3 屆", projection())
         return
-    for label in ("2023-06", "2023-05"):
+    for label in ("2023-06", "2023-05", "2019-07"):
         print()
         print("實際：", ACTUAL[label])
+        use_label(label)
         report(label, load(label))
+        use_label(None)
 
 
 if __name__ == "__main__":

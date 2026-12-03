@@ -1,0 +1,2382 @@
+gkz,land,name,eligible,valid,ÖVP,SPÖ,FPÖ,GRÜNE,NEOS,BIER,MFG,BGE,LMP,GAZA,KPÖ,KEINE,其他
+G100001,Burgenland,Eisenstadt (Stadt),8807,7771,4232,2324,444,705,46,0,0,0,0,0,20,0,0
+G100002,Burgenland,Rust (Stadt),1404,1265,487,595,113,55,9,0,0,0,0,0,6,0,0
+G100003,Burgenland,Breitenbrunn,1362,1233,517,549,66,93,4,0,0,0,0,0,4,0,0
+G100004,Burgenland,Donnerskirchen,1302,1198,546,502,89,55,2,0,0,0,0,0,4,0,0
+G100005,Burgenland,Grosshöflein,1386,1230,555,538,74,48,12,0,0,0,0,0,3,0,0
+G100006,Burgenland,Hornstein,1934,1690,490,919,163,101,13,0,0,0,0,0,4,0,0
+G100007,Burgenland,Klingenbach,891,805,242,496,40,21,1,0,0,0,0,0,5,0,0
+G100008,Burgenland,Leithaprodersdorf,880,819,520,226,25,43,4,0,0,0,0,0,1,0,0
+G100009,Burgenland,Loretto,299,279,142,95,26,12,2,0,0,0,0,0,2,0,0
+G100010,Burgenland,Mörbisch/See,1865,1614,590,752,198,64,9,0,0,0,0,0,1,0,0
+G100011,Burgenland,Müllendorf,972,902,387,408,50,49,3,0,0,0,0,0,5,0,0
+G100012,Burgenland,Neufeld/Leitha,2187,1920,511,1112,155,127,9,0,0,0,0,0,6,0,0
+G100013,Burgenland,Oggau/Neusiedler See,1448,1360,590,622,88,57,3,0,0,0,0,0,0,0,0
+G100014,Burgenland,Oslip,1010,913,371,475,14,50,1,0,0,0,0,0,2,0,0
+G100015,Burgenland,Purbach/Neusiedler See,1987,1803,815,804,106,69,7,0,0,0,0,0,2,0,0
+G100016,Burgenland,Schützen/Gebirge,1116,1014,550,374,47,35,5,0,0,0,0,0,3,0,0
+G100017,Burgenland,Siegendorf,2009,1829,384,1273,60,107,2,0,0,0,0,0,3,0,0
+G100018,Burgenland,St. Margarethen/Burgenland,2172,1919,868,859,98,79,11,0,0,0,0,0,4,0,0
+G100019,Burgenland,Steinbrunn,1471,1322,393,770,81,58,8,0,0,0,0,0,12,0,0
+G100020,Burgenland,Stotzing,597,523,242,254,13,14,0,0,0,0,0,0,0,0,0
+G100021,Burgenland,Trausdorf/Wulka,1391,1222,474,617,54,65,8,0,0,0,0,0,4,0,0
+G100022,Burgenland,Wimpassing/Leitha,855,742,340,273,83,38,6,0,0,0,0,0,2,0,0
+G100023,Burgenland,Wulkaprodersdorf,1429,1306,475,644,40,139,4,0,0,0,0,0,4,0,0
+G100024,Burgenland,Zagersdorf,719,650,256,356,18,16,1,0,0,0,0,0,3,0,0
+G100025,Burgenland,Zillingtal,619,536,200,268,25,38,3,0,0,0,0,0,2,0,0
+G100026,Burgenland,Bildein,292,268,192,51,15,8,2,0,0,0,0,0,0,0,0
+G100027,Burgenland,Bocksdorf,655,584,219,305,41,16,2,0,0,0,0,0,1,0,0
+G100028,Burgenland,Burgauberg-Neudauberg,1030,926,531,324,33,33,2,0,0,0,0,0,3,0,0
+G100029,Burgenland,Eberau,796,699,467,187,28,16,1,0,0,0,0,0,0,0,0
+G100030,Burgenland,Gerersdorf-Sulz,844,764,395,307,29,31,1,0,0,0,0,0,1,0,0
+G100031,Burgenland,Grossmürbisch,231,193,105,71,6,8,3,0,0,0,0,0,0,0,0
+G100032,Burgenland,Güttenbach,788,706,374,270,34,27,1,0,0,0,0,0,0,0,0
+G100033,Burgenland,Güssing,3082,2642,1436,946,130,115,13,0,0,0,0,0,2,0,0
+G100034,Burgenland,Hackerberg,288,261,128,113,12,8,0,0,0,0,0,0,0,0,0
+G100035,Burgenland,Heiligenbrunn,758,673,443,186,20,20,3,0,0,0,0,0,1,0,0
+G100036,Burgenland,Heugraben,211,193,107,80,5,1,0,0,0,0,0,0,0,0,0
+G100037,Burgenland,Inzenhof,266,231,74,134,21,2,0,0,0,0,0,0,0,0,0
+G100038,Burgenland,Kleinmürbisch,215,198,105,75,14,3,1,0,0,0,0,0,0,0,0
+G100039,Burgenland,Kukmirn,1580,1421,706,538,100,70,4,0,0,0,0,0,3,0,0
+G100040,Burgenland,Moschendorf,369,339,235,86,12,5,0,0,0,0,0,0,1,0,0
+G100041,Burgenland,Neuberg/Burgenland,834,734,332,340,36,24,1,0,0,0,0,0,1,0,0
+G100042,Burgenland,Neustift/Güssing,446,386,111,216,35,20,2,0,0,0,0,0,2,0,0
+G100043,Burgenland,Olbendorf,1178,1040,260,662,78,35,1,0,0,0,0,0,4,0,0
+G100044,Burgenland,Ollersdorf/Burgenland,804,733,312,351,31,28,4,0,0,0,0,0,7,0,0
+G100045,Burgenland,Rauchwart,387,357,115,201,28,8,3,0,0,0,0,0,2,0,0
+G100046,Burgenland,Rohr/Burgenland,335,289,153,116,11,5,0,0,0,0,0,0,4,0,0
+G100047,Burgenland,St. Michael/Burgenland,885,824,447,299,46,27,3,0,0,0,0,0,2,0,0
+G100048,Burgenland,Stegersbach,1849,1608,654,776,101,62,13,0,0,0,0,0,2,0,0
+G100049,Burgenland,Stinatz,1007,932,249,613,25,45,0,0,0,0,0,0,0,0,0
+G100050,Burgenland,Strem,744,678,457,160,39,21,1,0,0,0,0,0,0,0,0
+G100051,Burgenland,Tobaj,1097,953,564,295,60,29,3,0,0,0,0,0,2,0,0
+G100052,Burgenland,Tschanigraben,54,48,14,33,1,0,0,0,0,0,0,0,0,0,0
+G100053,Burgenland,Wörterberg,368,341,158,148,13,20,1,0,0,0,0,0,1,0,0
+G100054,Burgenland,Deutsch Kaltenbrunn,1426,1198,435,615,86,55,7,0,0,0,0,0,0,0,0
+G100055,Burgenland,Eltendorf,803,695,321,277,72,22,1,0,0,0,0,0,2,0,0
+G100056,Burgenland,Heiligenkreuz/Lafnitztal,1005,845,402,327,83,32,0,0,0,0,0,0,1,0,0
+G100057,Burgenland,Jennersdorf,3333,2768,1501,826,252,168,12,0,0,0,0,0,9,0,0
+G100058,Burgenland,Königsdorf,617,553,261,213,41,32,5,0,0,0,0,0,1,0,0
+G100059,Burgenland,Minihof-Liebau,912,795,348,367,52,24,1,0,0,0,0,0,3,0,0
+G100060,Burgenland,Mogersdorf,953,785,261,443,42,33,1,0,0,0,0,0,5,0,0
+G100061,Burgenland,Mühlgraben,324,285,90,157,24,14,0,0,0,0,0,0,0,0,0
+G100062,Burgenland,Neuhaus/Klausenbach,818,676,402,200,48,19,4,0,0,0,0,0,3,0,0
+G100063,Burgenland,Rudersdorf,1646,1453,705,549,106,78,10,0,0,0,0,0,5,0,0
+G100064,Burgenland,St. Martin/Raab,1712,1521,743,595,98,75,6,0,0,0,0,0,4,0,0
+G100065,Burgenland,Weichselbaum,655,505,279,185,29,12,0,0,0,0,0,0,0,0,0
+G100066,Burgenland,Antau,558,517,250,226,17,23,1,0,0,0,0,0,0,0,0
+G100067,Burgenland,Bad Sauerbrunn,1383,1191,448,509,97,117,19,0,0,0,0,0,1,0,0
+G100068,Burgenland,Baumgarten,680,615,159,387,19,45,2,0,0,0,0,0,3,0,0
+G100069,Burgenland,Drassburg,840,776,165,539,29,40,3,0,0,0,0,0,0,0,0
+G100070,Burgenland,Forchtenstein,2164,1913,789,919,125,65,13,0,0,0,0,0,2,0,0
+G100071,Burgenland,Hirm,681,622,108,454,21,33,3,0,0,0,0,0,3,0,0
+G100072,Burgenland,Krensdorf,449,421,166,214,23,17,0,0,0,0,0,0,1,0,0
+G100073,Burgenland,Loipersbach/Burgenland,934,834,213,486,93,32,9,0,0,0,0,0,1,0,0
+G100074,Burgenland,Marz,1513,1395,638,631,74,43,4,0,0,0,0,0,5,0,0
+G100075,Burgenland,Mattersburg,4679,3996,1594,1820,244,312,23,0,0,0,0,0,3,0,0
+G100076,Burgenland,Neudörfl,2804,2425,780,1322,143,157,18,0,0,0,0,0,5,0,0
+G100077,Burgenland,Pöttelsdorf,510,459,220,175,39,19,5,0,0,0,0,0,1,0,0
+G100078,Burgenland,Pöttsching,2042,1809,663,900,117,97,22,0,0,0,0,0,10,0,0
+G100079,Burgenland,Rohrbach/Mattersburg,2053,1873,696,1003,112,51,9,0,0,0,0,0,2,0,0
+G100080,Burgenland,Schattendorf,1937,1776,406,1171,96,96,3,0,0,0,0,0,4,0,0
+G100081,Burgenland,Sieggraben,1012,879,401,396,47,26,5,0,0,0,0,0,4,0,0
+G100082,Burgenland,Sigless,871,786,267,429,32,55,3,0,0,0,0,0,0,0,0
+G100083,Burgenland,Wiesen,2167,1949,1073,566,196,86,16,0,0,0,0,0,12,0,0
+G100084,Burgenland,Zemendorf-Stöttera,933,865,419,395,22,23,6,0,0,0,0,0,0,0,0
+G100085,Burgenland,Andau,2044,1871,604,1075,135,53,3,0,0,0,0,0,1,0,0
+G100086,Burgenland,Apetlon,1564,1430,678,606,88,48,5,0,0,0,0,0,5,0,0
+G100087,Burgenland,Bruckneudorf,1961,1661,455,887,134,160,22,0,0,0,0,0,3,0,0
+G100088,Burgenland,Deutsch Jahrndorf,447,400,166,142,80,9,1,0,0,0,0,0,2,0,0
+G100089,Burgenland,Edelstal,481,441,210,193,23,15,0,0,0,0,0,0,0,0,0
+G100090,Burgenland,Frauenkirchen,2200,1983,703,1067,110,86,10,0,0,0,0,0,7,0,0
+G100091,Burgenland,Gattendorf,901,813,305,422,62,16,1,0,0,0,0,0,7,0,0
+G100092,Burgenland,Gols,2715,2411,912,1060,293,120,19,0,0,0,0,0,7,0,0
+G100093,Burgenland,Halbturn,1523,1360,611,471,211,57,5,0,0,0,0,0,5,0,0
+G100094,Burgenland,Illmitz,1988,1793,823,805,104,55,3,0,0,0,0,0,3,0,0
+G100095,Burgenland,Jois,1033,942,405,418,60,52,4,0,0,0,0,0,3,0,0
+G100096,Burgenland,Kittsee,1501,1365,549,655,106,50,1,0,0,0,0,0,4,0,0
+G100097,Burgenland,Mönchhof,1775,1558,703,658,125,57,10,0,0,0,0,0,5,0,0
+G100098,Burgenland,Neudorf,550,501,240,219,24,16,1,0,0,0,0,0,1,0,0
+G100099,Burgenland,Neusiedl/See,4192,3569,1780,1239,211,311,22,0,0,0,0,0,6,0,0
+G100100,Burgenland,Nickelsdorf,1222,1119,347,547,136,78,6,0,0,0,0,0,5,0,0
+G100101,Burgenland,Pama,798,744,349,360,14,17,4,0,0,0,0,0,0,0,0
+G100102,Burgenland,Pamhagen,1434,1297,580,601,81,30,2,0,0,0,0,0,3,0,0
+G100103,Burgenland,Parndorf,2312,2031,556,1224,120,108,19,0,0,0,0,0,4,0,0
+G100104,Burgenland,Podersdorf/See,1560,1334,753,433,84,54,6,0,0,0,0,0,4,0,0
+G100105,Burgenland,Potzneusiedl,404,350,117,191,30,7,5,0,0,0,0,0,0,0,0
+G100106,Burgenland,St. Andrä/Zicksee,1144,1088,517,501,41,23,5,0,0,0,0,0,1,0,0
+G100107,Burgenland,Tadten,1091,1004,491,445,40,28,0,0,0,0,0,0,0,0,0
+G100108,Burgenland,Wallern/Burgenland,1509,1395,513,764,61,50,2,0,0,0,0,0,5,0,0
+G100109,Burgenland,Weiden/See,1541,1361,664,495,121,70,6,0,0,0,0,0,5,0,0
+G100110,Burgenland,Winden/See,897,806,254,480,30,38,4,0,0,0,0,0,0,0,0
+G100111,Burgenland,Zurndorf,1571,1369,379,740,165,74,8,0,0,0,0,0,3,0,0
+G100112,Burgenland,Deutschkreutz,2610,2352,968,1032,274,68,6,0,0,0,0,0,4,0,0
+G100113,Burgenland,Drassmarkt,1131,1028,538,410,24,51,1,0,0,0,0,0,4,0,0
+G100114,Burgenland,Frankenau-Unterpullendorf,999,897,480,328,38,49,1,0,0,0,0,0,1,0,0
+G100115,Burgenland,Grosswarasdorf,1252,1092,569,438,30,53,2,0,0,0,0,0,0,0,0
+G100116,Burgenland,Horitschon,1513,1405,618,653,78,50,4,0,0,0,0,0,2,0,0
+G100117,Burgenland,Kaisersdorf,438,391,95,254,17,21,2,0,0,0,0,0,2,0,0
+G100118,Burgenland,Kobersdorf,1445,1308,462,723,67,45,10,0,0,0,0,0,1,0,0
+G100119,Burgenland,Lackenbach,825,714,282,369,48,12,0,0,0,0,0,0,3,0,0
+G100120,Burgenland,Lackendorf,468,429,147,245,18,18,1,0,0,0,0,0,0,0,0
+G100121,Burgenland,Lockenhaus,1559,1419,685,605,48,74,1,0,0,0,0,0,6,0,0
+G100122,Burgenland,Lutzmannsburg,733,642,323,204,74,40,1,0,0,0,0,0,0,0,0
+G100123,Burgenland,Mannersdorf/Rabnitz,1522,1365,552,691,71,45,5,0,0,0,0,0,1,0,0
+G100124,Burgenland,Markt St. Martin,909,798,365,356,44,28,3,0,0,0,0,0,2,0,0
+G100125,Burgenland,Neckenmarkt,1375,1253,640,525,49,33,3,0,0,0,0,0,3,0,0
+G100126,Burgenland,Neutal,847,764,188,523,27,20,6,0,0,0,0,0,0,0,0
+G100127,Burgenland,Nikitsch,1252,1130,599,466,29,33,1,0,0,0,0,0,2,0,0
+G100128,Burgenland,Oberloisdorf,625,569,250,274,19,23,2,0,0,0,0,0,1,0,0
+G100129,Burgenland,Oberpullendorf,2141,1875,929,690,119,126,6,0,0,0,0,0,5,0,0
+G100130,Burgenland,Pilgersdorf,1365,1225,790,318,65,41,6,0,0,0,0,0,5,0,0
+G100131,Burgenland,Piringsdorf,717,675,298,298,43,34,0,0,0,0,0,0,2,0,0
+G100132,Burgenland,Raiding,655,584,212,333,23,16,0,0,0,0,0,0,0,0,0
+G100133,Burgenland,Ritzing,733,673,174,421,48,25,0,0,0,0,0,0,5,0,0
+G100134,Burgenland,Steinberg-Dörfl,971,866,432,329,52,49,2,0,0,0,0,0,2,0,0
+G100135,Burgenland,Stoob,1052,962,350,520,40,41,7,0,0,0,0,0,4,0,0
+G100136,Burgenland,Unterfrauenhaid,506,465,228,217,10,8,1,0,0,0,0,0,1,0,0
+G100137,Burgenland,Unterrabnitz-Schwendgr.,499,465,247,192,15,10,0,0,0,0,0,0,1,0,0
+G100138,Burgenland,Weingraben,310,284,103,163,8,9,0,0,0,0,0,0,1,0,0
+G100139,Burgenland,Weppersdorf,1423,1313,317,852,88,50,2,0,0,0,0,0,4,0,0
+G100140,Burgenland,Bad Tatzmannsdorf,975,893,434,311,113,30,2,0,0,0,0,0,3,0,0
+G100141,Burgenland,Badersdorf,269,253,138,106,7,2,0,0,0,0,0,0,0,0,0
+G100142,Burgenland,Bernstein,1893,1665,614,887,109,45,5,0,0,0,0,0,5,0,0
+G100143,Burgenland,Deutsch Schützen-Eisenb.,958,855,527,226,74,24,3,0,0,0,0,0,1,0,0
+G100144,Burgenland,Grafenschachen,936,834,296,459,50,23,3,0,0,0,0,0,3,0,0
+G100145,Burgenland,Grosspetersdorf,2869,2461,863,1306,133,141,12,0,0,0,0,0,6,0,0
+G100146,Burgenland,Hannersdorf,681,614,261,320,20,11,2,0,0,0,0,0,0,0,0
+G100147,Burgenland,Jabing,565,516,227,251,22,14,0,0,0,0,0,0,2,0,0
+G100148,Burgenland,Kemeten,1208,1058,354,581,76,44,2,0,0,0,0,0,1,0,0
+G100149,Burgenland,Kohfidisch,1175,1054,468,482,68,32,4,0,0,0,0,0,0,0,0
+G100150,Burgenland,Litzelsdorf,895,800,286,394,59,51,5,0,0,0,0,0,5,0,0
+G100151,Burgenland,Loipersdorf-Kitzladen,937,837,345,425,51,16,0,0,0,0,0,0,0,0,0
+G100152,Burgenland,Mariasdorf,1007,847,331,431,64,19,1,0,0,0,0,0,1,0,0
+G100153,Burgenland,Markt Allhau,1351,1213,576,499,79,55,3,0,0,0,0,0,1,0,0
+G100154,Burgenland,Markt Neuhodis,600,515,199,280,21,14,1,0,0,0,0,0,0,0,0
+G100155,Burgenland,Mischendorf,1428,1297,575,638,52,30,0,0,0,0,0,0,2,0,0
+G100156,Burgenland,Neustift/Lafnitz,513,459,119,288,33,16,1,0,0,0,0,0,2,0,0
+G100157,Burgenland,Oberdorf/Burgenland,856,759,253,430,47,26,1,0,0,0,0,0,2,0,0
+G100158,Burgenland,Oberschützen,1794,1568,727,493,229,107,9,0,0,0,0,0,3,0,0
+G100159,Burgenland,Oberwart,5158,4307,1782,1967,257,270,21,0,0,0,0,0,10,0,0
+G100160,Burgenland,Pinkafeld,3890,3264,1342,1513,170,210,17,0,0,0,0,0,12,0,0
+G100161,Burgenland,Rechnitz,2505,2059,773,1037,170,59,12,0,0,0,0,0,8,0,0
+G100162,Burgenland,Riedlingsdorf,1234,1101,268,683,94,50,5,0,0,0,0,0,1,0,0
+G100163,Burgenland,Rotenturm/Pinka,1100,948,356,504,50,32,1,0,0,0,0,0,5,0,0
+G100164,Burgenland,Schachendorf,595,525,277,204,31,10,2,0,0,0,0,0,1,0,0
+G100165,Burgenland,Schandorf,268,231,98,119,7,6,1,0,0,0,0,0,0,0,0
+G100166,Burgenland,Stadtschlaining,1648,1454,580,724,89,51,4,0,0,0,0,0,6,0,0
+G100167,Burgenland,Unterkohlstätten,876,813,369,387,35,20,2,0,0,0,0,0,0,0,0
+G100168,Burgenland,Unterwart,738,636,308,265,32,27,3,0,0,0,0,0,1,0,0
+G100169,Burgenland,Weiden/Rechnitz,755,648,317,287,23,18,3,0,0,0,0,0,0,0,0
+G100170,Burgenland,Wiesfleck,919,818,419,343,26,29,1,0,0,0,0,0,0,0,0
+G100171,Burgenland,Wolfau,1036,930,413,414,50,48,4,0,0,0,0,0,1,0,0
+G200172,Kärnten,Klagenfurt (Stadt),68928,54848,18058,18843,11695,5286,671,0,0,0,0,0,295,0,0
+G200173,Kärnten,Villach (Stadt),42762,34569,8762,14899,7824,2522,336,0,0,0,0,0,226,0,0
+G200174,Kärnten,Dellach,1050,847,345,278,177,36,6,0,0,0,0,0,5,0,0
+G200175,Kärnten,Gitschtal,1021,882,272,279,285,39,7,0,0,0,0,0,0,0,0
+G200176,Kärnten,Hermagor/Pressegger See,5574,4673,1567,1791,1036,236,24,0,0,0,0,0,19,0,0
+G200177,Kärnten,Kirchbach,2165,1750,705,504,450,61,22,0,0,0,0,0,8,0,0
+G200178,Kärnten,Kötschach-Mauthen,2775,2347,980,732,494,112,21,0,0,0,0,0,8,0,0
+G200179,Kärnten,Lesachtal,1151,936,540,216,146,29,4,0,0,0,0,0,1,0,0
+G200180,Kärnten,St. Stefan/Gailtal,1407,1218,387,591,179,43,8,0,0,0,0,0,10,0,0
+G200181,Kärnten,Ebenthal/Kärnten,5685,4715,1195,2116,1029,291,51,0,0,0,0,0,33,0,0
+G200182,Kärnten,Feistritz/Rosental,2039,1692,479,752,305,144,6,0,0,0,0,0,6,0,0
+G200183,Kärnten,Ferlach,5770,4766,1201,2119,1074,293,58,0,0,0,0,0,21,0,0
+G200184,Kärnten,Grafenstein,2030,1681,634,559,395,72,17,0,0,0,0,0,4,0,0
+G200185,Kärnten,Keutschach/See,1795,1504,462,525,391,109,8,0,0,0,0,0,9,0,0
+G200186,Kärnten,Köttmannsdorf,2132,1820,608,695,334,154,17,0,0,0,0,0,12,0,0
+G200187,Kärnten,Krumpendorf/Wörther See,2252,1804,785,438,401,166,10,0,0,0,0,0,4,0,0
+G200188,Kärnten,Ludmannsdorf,1396,1169,339,444,226,139,13,0,0,0,0,0,8,0,0
+G200189,Kärnten,Magdalensberg,2327,1963,669,700,436,124,28,0,0,0,0,0,6,0,0
+G200190,Kärnten,Maria Rain,1589,1356,599,372,267,100,12,0,0,0,0,0,6,0,0
+G200191,Kärnten,Maria Saal,2936,2505,958,803,519,193,25,0,0,0,0,0,7,0,0
+G200192,Kärnten,Maria Wörth,1020,765,314,179,206,57,5,0,0,0,0,0,4,0,0
+G200193,Kärnten,Moosburg,3421,2692,945,914,636,163,22,0,0,0,0,0,12,0,0
+G200194,Kärnten,Pörtschach/Wörther See,2005,1555,684,329,442,86,8,0,0,0,0,0,6,0,0
+G200195,Kärnten,Poggersdorf,2162,1846,571,740,428,86,14,0,0,0,0,0,7,0,0
+G200196,Kärnten,Schiefling/See,1720,1349,416,516,314,89,5,0,0,0,0,0,9,0,0
+G200197,Kärnten,St. Margarethen/Rosental,854,733,231,300,153,44,2,0,0,0,0,0,3,0,0
+G200198,Kärnten,Techelsberg/Wörther See,1566,1230,370,535,241,69,8,0,0,0,0,0,7,0,0
+G200199,Kärnten,Zell,562,483,140,241,25,70,3,0,0,0,0,0,4,0,0
+G200200,Kärnten,Althofen,3638,3178,900,1318,769,147,26,0,0,0,0,0,18,0,0
+G200201,Kärnten,Brückl,2358,1937,486,896,446,84,16,0,0,0,0,0,9,0,0
+G200202,Kärnten,Deutsch-Griffen,801,661,214,196,231,15,3,0,0,0,0,0,2,0,0
+G200203,Kärnten,Eberstein,1132,897,308,265,280,37,4,0,0,0,0,0,3,0,0
+G200204,Kärnten,Frauenstein,2639,2263,690,745,661,148,14,0,0,0,0,0,5,0,0
+G200205,Kärnten,Friesach,4301,3530,1075,1299,987,133,17,0,0,0,0,0,19,0,0
+G200206,Kärnten,Glödnitz,717,626,201,250,156,18,0,0,0,0,0,0,1,0,0
+G200207,Kärnten,Gurk,992,905,281,256,334,29,3,0,0,0,0,0,2,0,0
+G200208,Kärnten,Guttaring,1177,998,317,390,232,44,9,0,0,0,0,0,6,0,0
+G200209,Kärnten,Hüttenberg,1454,1134,220,608,276,21,7,0,0,0,0,0,2,0,0
+G200210,Kärnten,Kappel/Krappfeld,1505,1250,419,454,325,37,6,0,0,0,0,0,9,0,0
+G200211,Kärnten,Klein St. Paul,1694,1369,477,499,333,42,11,0,0,0,0,0,7,0,0
+G200212,Kärnten,Liebenfels,2431,2056,615,755,549,105,20,0,0,0,0,0,12,0,0
+G200213,Kärnten,Metnitz,1829,1589,707,438,379,51,7,0,0,0,0,0,7,0,0
+G200214,Kärnten,Micheldorf,870,718,182,351,157,21,3,0,0,0,0,0,4,0,0
+G200215,Kärnten,Mölbling,986,844,251,270,278,32,9,0,0,0,0,0,4,0,0
+G200216,Kärnten,St. Georgen/Längsee,2732,2295,596,954,590,124,18,0,0,0,0,0,13,0,0
+G200217,Kärnten,St. Veit/Glan,9612,7933,2059,3610,1750,420,68,0,0,0,0,0,26,0,0
+G200218,Kärnten,Strassburg,1755,1427,525,389,460,39,10,0,0,0,0,0,4,0,0
+G200219,Kärnten,Weitensfeld/Gurktal,1861,1604,568,457,505,59,9,0,0,0,0,0,6,0,0
+G200220,Kärnten,Bad Kleinkirchheim,1405,1145,369,313,391,60,7,0,0,0,0,0,5,0,0
+G200221,Kärnten,Baldramsdorf,1432,1207,266,533,331,53,19,0,0,0,0,0,5,0,0
+G200222,Kärnten,Berg/Drautal,1057,893,392,282,152,55,6,0,0,0,0,0,6,0,0
+G200223,Kärnten,Dellach/Drautal,1399,1102,405,382,245,62,6,0,0,0,0,0,2,0,0
+G200224,Kärnten,Flattach,1033,784,243,275,229,29,4,0,0,0,0,0,4,0,0
+G200225,Kärnten,Gmünd In Kärnten,2082,1639,543,597,402,81,8,0,0,0,0,0,8,0,0
+G200226,Kärnten,Greifenburg,1421,1162,397,323,353,73,10,0,0,0,0,0,6,0,0
+G200227,Kärnten,Grosskirchheim,1186,883,405,163,269,32,11,0,0,0,0,0,3,0,0
+G200228,Kärnten,Heiligenblut,888,634,310,122,169,29,3,0,0,0,0,0,1,0,0
+G200229,Kärnten,Irschen,1569,1365,498,508,269,71,7,0,0,0,0,0,12,0,0
+G200230,Kärnten,Kleblach-Lind,952,830,264,328,191,39,5,0,0,0,0,0,3,0,0
+G200231,Kärnten,Krems/Kärnten,1612,1208,475,340,347,36,5,0,0,0,0,0,5,0,0
+G200232,Kärnten,Lendorf,1305,1126,412,391,274,36,7,0,0,0,0,0,6,0,0
+G200233,Kärnten,Lurnfeld,2034,1677,500,563,474,112,16,0,0,0,0,0,12,0,0
+G200234,Kärnten,Mallnitz,736,620,212,252,124,28,1,0,0,0,0,0,3,0,0
+G200235,Kärnten,Malta,1587,1329,380,568,317,50,8,0,0,0,0,0,6,0,0
+G200236,Kärnten,Millstadt,2581,2058,845,518,563,113,12,0,0,0,0,0,7,0,0
+G200237,Kärnten,Mörtschach,668,526,270,103,118,21,4,0,0,0,0,0,10,0,0
+G200238,Kärnten,Mühldorf,733,562,143,197,174,37,3,0,0,0,0,0,8,0,0
+G200239,Kärnten,Oberdrauburg,999,814,351,226,200,27,9,0,0,0,0,0,1,0,0
+G200240,Kärnten,Obervellach,1871,1443,574,390,405,60,8,0,0,0,0,0,6,0,0
+G200241,Kärnten,Radenthein,5209,4238,1100,1631,1242,200,36,0,0,0,0,0,29,0,0
+G200242,Kärnten,Rangersdorf,1359,1048,356,338,306,38,8,0,0,0,0,0,2,0,0
+G200243,Kärnten,Reisseck,1940,1560,440,655,384,64,9,0,0,0,0,0,8,0,0
+G200244,Kärnten,Rennweg/Katschberg,1488,1250,515,426,252,50,5,0,0,0,0,0,2,0,0
+G200245,Kärnten,Sachsenburg,1052,848,257,282,263,39,5,0,0,0,0,0,2,0,0
+G200246,Kärnten,Seeboden,4624,3713,1142,963,1346,224,24,0,0,0,0,0,14,0,0
+G200247,Kärnten,Spittal/Drau,11570,9570,2585,3686,2625,531,95,0,0,0,0,0,48,0,0
+G200248,Kärnten,Stall,1367,1113,414,373,292,24,5,0,0,0,0,0,5,0,0
+G200249,Kärnten,Steinfeld,1780,1465,360,614,416,64,10,0,0,0,0,0,1,0,0
+G200250,Kärnten,Trebesing,915,743,250,242,213,25,3,0,0,0,0,0,10,0,0
+G200251,Kärnten,Weissensee,620,495,262,90,118,19,4,0,0,0,0,0,2,0,0
+G200252,Kärnten,Winklern,878,705,209,247,206,29,10,0,0,0,0,0,4,0,0
+G200253,Kärnten,Afritz Am See,1113,929,242,356,270,50,7,0,0,0,0,0,4,0,0
+G200254,Kärnten,Arnoldstein,4985,4223,918,2135,896,199,36,0,0,0,0,0,39,0,0
+G200255,Kärnten,Arriach,1176,960,297,282,325,43,6,0,0,0,0,0,7,0,0
+G200256,Kärnten,Bad Bleiberg,2168,1798,287,970,404,99,19,0,0,0,0,0,19,0,0
+G200257,Kärnten,Feistritz/Gail,518,441,181,178,60,19,3,0,0,0,0,0,0,0,0
+G200258,Kärnten,Feld/See,927,794,239,252,254,37,7,0,0,0,0,0,5,0,0
+G200259,Kärnten,Ferndorf,1904,1627,300,782,451,70,12,0,0,0,0,0,12,0,0
+G200260,Kärnten,Finkenstein Am Faaker See,6159,5209,1309,2313,1132,386,38,0,0,0,0,0,31,0,0
+G200261,Kärnten,Fresach,1001,877,227,320,278,41,8,0,0,0,0,0,3,0,0
+G200262,Kärnten,Hohenthurn,641,556,183,221,110,36,6,0,0,0,0,0,0,0,0
+G200263,Kärnten,Nötsch/Gailtal,1845,1589,371,767,349,87,7,0,0,0,0,0,8,0,0
+G200264,Kärnten,Paternion,4562,3864,1049,1554,1019,174,34,0,0,0,0,0,34,0,0
+G200265,Kärnten,Rosegg,1368,1129,387,433,217,74,8,0,0,0,0,0,10,0,0
+G200266,Kärnten,St. Jakob/Rosental,3459,2882,596,1505,500,241,24,0,0,0,0,0,16,0,0
+G200267,Kärnten,Stockenboi,1339,1156,255,442,401,45,6,0,0,0,0,0,7,0,0
+G200268,Kärnten,Treffen,3344,2589,758,885,722,179,29,0,0,0,0,0,16,0,0
+G200269,Kärnten,Velden/Wörther See,6521,5105,1625,1833,1259,314,53,0,0,0,0,0,21,0,0
+G200270,Kärnten,Weissenstein,2395,2051,467,917,542,98,16,0,0,0,0,0,11,0,0
+G200271,Kärnten,Wernberg,3719,3128,830,1319,774,163,23,0,0,0,0,0,19,0,0
+G200272,Kärnten,Bleiburg,3081,2478,755,999,444,250,14,0,0,0,0,0,16,0,0
+G200273,Kärnten,Diex,702,593,241,173,138,31,5,0,0,0,0,0,5,0,0
+G200274,Kärnten,Eberndorf,4577,3695,1067,1641,698,245,30,0,0,0,0,0,14,0,0
+G200275,Kärnten,Eisenkappel-Vellach,2127,1871,439,1051,229,131,6,0,0,0,0,0,15,0,0
+G200276,Kärnten,Feistritz/Bleiburg,1574,1292,333,528,220,191,10,0,0,0,0,0,10,0,0
+G200277,Kärnten,Gallizien,1405,1200,377,494,247,71,8,0,0,0,0,0,3,0,0
+G200278,Kärnten,Globasnitz,1275,1031,244,441,188,149,6,0,0,0,0,0,3,0,0
+G200279,Kärnten,Griffen,2744,2172,912,678,472,81,17,0,0,0,0,0,12,0,0
+G200280,Kärnten,Neuhaus,920,768,240,344,133,45,2,0,0,0,0,0,4,0,0
+G200281,Kärnten,Ruden,1241,1014,317,451,204,38,2,0,0,0,0,0,2,0,0
+G200282,Kärnten,Sittersdorf,1667,1326,333,674,184,120,8,0,0,0,0,0,7,0,0
+G200283,Kärnten,St. Kanzian/Klopeiner See,3269,2715,870,1106,476,237,15,0,0,0,0,0,11,0,0
+G200284,Kärnten,Völkermarkt,8656,7124,2151,2921,1545,419,59,0,0,0,0,0,29,0,0
+G200285,Kärnten,Bad St. Leonhard/Lavanttal,3671,3119,1096,1264,614,117,14,0,0,0,0,0,14,0,0
+G200286,Kärnten,Frantschach-St. Gertraud,2305,1935,636,773,437,65,9,0,0,0,0,0,15,0,0
+G200287,Kärnten,Lavamünd,2665,2246,590,1088,467,74,20,0,0,0,0,0,7,0,0
+G200288,Kärnten,Preitenegg,877,749,307,245,166,23,1,0,0,0,0,0,7,0,0
+G200289,Kärnten,Reichenfels,1555,1327,521,494,259,42,10,0,0,0,0,0,1,0,0
+G200290,Kärnten,St. Andrä,8176,6759,1861,2898,1665,238,49,0,0,0,0,0,48,0,0
+G200291,Kärnten,St. Georgen/Lavanttal,1587,1318,352,585,330,35,8,0,0,0,0,0,8,0,0
+G200292,Kärnten,St. Paul/Lavanttal,2733,2354,744,829,677,85,13,0,0,0,0,0,6,0,0
+G200293,Kärnten,Wolfsberg,19474,16396,4962,6818,3666,761,116,0,0,0,0,0,73,0,0
+G200294,Kärnten,Albeck,855,669,249,189,209,16,2,0,0,0,0,0,4,0,0
+G200295,Kärnten,Feldkirchen/Kärnten,10398,8341,2380,3020,2374,464,60,0,0,0,0,0,43,0,0
+G200296,Kärnten,Glanegg,1528,1268,341,562,291,58,12,0,0,0,0,0,4,0,0
+G200297,Kärnten,Gnesau,908,743,258,207,243,22,4,0,0,0,0,0,9,0,0
+G200298,Kärnten,Himmelberg,1765,1417,481,437,428,51,14,0,0,0,0,0,6,0,0
+G200299,Kärnten,Ossiach,571,475,196,120,128,29,2,0,0,0,0,0,0,0,0
+G200300,Kärnten,Reichenau,1542,1228,348,460,378,34,5,0,0,0,0,0,3,0,0
+G200301,Kärnten,St. Urban,1079,895,293,360,194,35,8,0,0,0,0,0,5,0,0
+G200302,Kärnten,Steindorf/Ossiacher See,2710,2202,668,726,659,116,22,0,0,0,0,0,11,0,0
+G200303,Kärnten,Steuerberg,1243,965,361,358,207,35,4,0,0,0,0,0,0,0,0
+G300304,Niederösterreich,Krems/Donau (Stadt),17875,14984,6579,5653,1151,1329,137,0,0,0,0,0,135,0,0
+G300305,Niederösterreich,St. Pölten (Stadt),36937,31762,10525,15881,1868,2949,354,0,0,0,0,0,185,0,0
+G300306,Niederösterreich,Waidhofen/Ybbs (Stadt),8729,7760,4134,2456,462,591,66,0,0,0,0,0,51,0,0
+G300307,Niederösterreich,Wiener Neustadt (Stadt),28155,23610,7655,11840,1727,1980,252,0,0,0,0,0,156,0,0
+G300308,Niederösterreich,Allhartsberg,1356,1275,835,318,62,52,3,0,0,0,0,0,5,0,0
+G300309,Niederösterreich,Amstetten,17101,14845,6030,6421,1041,1186,101,0,0,0,0,0,66,0,0
+G300310,Niederösterreich,Ardagger,2403,2144,1426,446,137,113,12,0,0,0,0,0,10,0,0
+G300311,Niederösterreich,Aschbach-Markt,2486,2213,1437,495,145,121,10,0,0,0,0,0,5,0,0
+G300312,Niederösterreich,Behamberg,2296,2104,1164,632,136,154,11,0,0,0,0,0,7,0,0
+G300313,Niederösterreich,Biberbach,1513,1356,921,293,66,65,5,0,0,0,0,0,6,0,0
+G300314,Niederösterreich,Ennsdorf,1722,1521,420,848,116,117,14,0,0,0,0,0,6,0,0
+G300315,Niederösterreich,Ernsthofen,1558,1403,649,575,75,92,8,0,0,0,0,0,4,0,0
+G300316,Niederösterreich,Ertl,857,782,617,98,40,22,3,0,0,0,0,0,2,0,0
+G300317,Niederösterreich,Euratsfeld,1677,1577,1183,216,72,96,9,0,0,0,0,0,1,0,0
+G300318,Niederösterreich,Ferschnitz,1135,1051,753,193,43,55,4,0,0,0,0,0,3,0,0
+G300319,Niederösterreich,Haag,3857,3427,1820,1099,202,258,34,0,0,0,0,0,14,0,0
+G300320,Niederösterreich,Haidershofen,2504,2269,1207,754,149,140,13,0,0,0,0,0,6,0,0
+G300321,Niederösterreich,Hollenstein/Ybbs,1437,1247,580,538,72,51,3,0,0,0,0,0,3,0,0
+G300322,Niederösterreich,Kematen/Ybbs,1866,1688,637,814,114,100,14,0,0,0,0,0,9,0,0
+G300323,Niederösterreich,Neuhofen/Ybbs,1865,1681,1196,254,142,76,7,0,0,0,0,0,6,0,0
+G300324,Niederösterreich,Neustadtl/Donau,1570,1430,977,337,57,57,2,0,0,0,0,0,0,0,0
+G300325,Niederösterreich,Öd-Öhling,1096,987,603,250,66,60,5,0,0,0,0,0,3,0,0
+G300326,Niederösterreich,Opponitz,712,661,353,247,30,26,2,0,0,0,0,0,3,0,0
+G300327,Niederösterreich,Seitenstetten,2306,2108,1415,420,102,149,14,0,0,0,0,0,8,0,0
+G300328,Niederösterreich,Sonntagberg,3164,2817,943,1540,155,146,14,0,0,0,0,0,19,0,0
+G300329,Niederösterreich,St. Georgen/Reith,430,397,220,133,21,19,3,0,0,0,0,0,1,0,0
+G300330,Niederösterreich,St. Georgen/Ybbsfelde,1826,1658,957,492,115,78,10,0,0,0,0,0,6,0,0
+G300331,Niederösterreich,St. Pantaleon-Erla,1843,1675,654,765,127,107,14,0,0,0,0,0,8,0,0
+G300332,Niederösterreich,St. Peter/Au,3560,3175,2119,662,180,190,16,0,0,0,0,0,8,0,0
+G300333,Niederösterreich,St. Valentin,6904,6087,1863,3213,378,568,33,0,0,0,0,0,32,0,0
+G300334,Niederösterreich,Strengberg,1545,1369,839,399,59,63,6,0,0,0,0,0,3,0,0
+G300335,Niederösterreich,Viehdorf,890,833,552,183,49,42,5,0,0,0,0,0,2,0,0
+G300336,Niederösterreich,Wallsee-Sindelburg,1566,1371,809,385,104,67,3,0,0,0,0,0,3,0,0
+G300337,Niederösterreich,Weistrach,1631,1484,1051,249,87,85,9,0,0,0,0,0,3,0,0
+G300338,Niederösterreich,Winklarn,1093,942,509,307,51,58,14,0,0,0,0,0,3,0,0
+G300339,Niederösterreich,Wolfsbach,1334,1224,937,173,66,47,1,0,0,0,0,0,0,0,0
+G300340,Niederösterreich,Ybbsitz,2826,2509,1676,509,150,151,16,0,0,0,0,0,7,0,0
+G300341,Niederösterreich,Zeillern,1236,1145,821,189,81,42,10,0,0,0,0,0,2,0,0
+G300342,Niederösterreich,Alland,1686,1479,765,433,135,127,13,0,0,0,0,0,6,0,0
+G300343,Niederösterreich,Altenmarkt/Triesting,1386,1254,671,386,98,78,11,0,0,0,0,0,10,0,0
+G300344,Niederösterreich,Bad Vöslau,7693,6593,2605,2733,524,638,57,0,0,0,0,0,36,0,0
+G300345,Niederösterreich,Baden,18118,15172,7412,4339,1326,1890,154,0,0,0,0,0,51,0,0
+G300346,Niederösterreich,Berndorf,6065,5118,1566,2632,445,393,51,0,0,0,0,0,31,0,0
+G300347,Niederösterreich,Blumau-Neurisshof,1180,1007,363,488,70,70,10,0,0,0,0,0,6,0,0
+G300348,Niederösterreich,Ebreichsdorf,6389,5324,1811,2523,461,434,61,0,0,0,0,0,34,0,0
+G300349,Niederösterreich,Enzesfeld-Lindabrunn,2992,2631,791,1361,212,230,19,0,0,0,0,0,18,0,0
+G300350,Niederösterreich,Furth/Triesting,571,519,346,110,33,27,2,0,0,0,0,0,1,0,0
+G300351,Niederösterreich,Günseldorf,1224,1065,347,560,95,57,4,0,0,0,0,0,2,0,0
+G300352,Niederösterreich,Heiligenkreuz,954,839,455,234,60,76,8,0,0,0,0,0,6,0,0
+G300353,Niederösterreich,Hernstein,1092,1015,576,317,71,40,6,0,0,0,0,0,5,0,0
+G300354,Niederösterreich,Hirtenberg,1581,1371,353,826,106,82,3,0,0,0,0,0,1,0,0
+G300355,Niederösterreich,Klausen-Leopoldsdorf,1035,870,409,344,52,58,4,0,0,0,0,0,3,0,0
+G300356,Niederösterreich,Kottingbrunn,4732,4088,1431,1901,347,327,63,0,0,0,0,0,19,0,0
+G300357,Niederösterreich,Leobersdorf,2747,2366,799,1154,209,167,25,0,0,0,0,0,12,0,0
+G300358,Niederösterreich,Mitterndorf/Fischa,1122,937,233,546,92,51,13,0,0,0,0,0,2,0,0
+G300359,Niederösterreich,Oberwaltersdorf,2355,2071,742,981,161,158,20,0,0,0,0,0,9,0,0
+G300360,Niederösterreich,Pfaffstätten,1930,1730,815,588,116,187,20,0,0,0,0,0,4,0,0
+G300361,Niederösterreich,Pottendorf,4346,3740,1332,1844,273,242,26,0,0,0,0,0,23,0,0
+G300362,Niederösterreich,Pottenstein,2069,1773,653,849,122,117,16,0,0,0,0,0,16,0,0
+G300363,Niederösterreich,Reisenberg,1029,938,350,476,67,37,8,0,0,0,0,0,0,0,0
+G300364,Niederösterreich,Schönau/Triesting,1269,1111,390,526,97,76,16,0,0,0,0,0,6,0,0
+G300365,Niederösterreich,Seibersdorf,975,879,490,274,66,41,4,0,0,0,0,0,4,0,0
+G300366,Niederösterreich,Sooss,781,686,364,197,42,78,5,0,0,0,0,0,0,0,0
+G300367,Niederösterreich,Tattendorf,863,763,356,289,60,48,7,0,0,0,0,0,3,0,0
+G300368,Niederösterreich,Teesdorf,1012,893,340,459,35,52,6,0,0,0,0,0,1,0,0
+G300369,Niederösterreich,Traiskirchen,10664,9214,2900,4670,801,672,123,0,0,0,0,0,48,0,0
+G300370,Niederösterreich,Trumau,1804,1653,477,950,106,99,12,0,0,0,0,0,9,0,0
+G300371,Niederösterreich,Weissenbach/Triesting,1198,1027,440,434,78,67,1,0,0,0,0,0,7,0,0
+G300372,Niederösterreich,Au/Leithaberge,691,622,366,181,54,14,2,0,0,0,0,0,5,0,0
+G300373,Niederösterreich,Bad Deutsch-Altenburg,1021,917,365,350,142,48,5,0,0,0,0,0,7,0,0
+G300374,Niederösterreich,Berg,508,451,200,195,30,19,6,0,0,0,0,0,1,0,0
+G300375,Niederösterreich,Bruck/Leitha,5630,4737,1758,2197,339,378,42,0,0,0,0,0,23,0,0
+G300376,Niederösterreich,Enzersdorf/Fischa,2086,1835,719,844,124,129,13,0,0,0,0,0,6,0,0
+G300377,Niederösterreich,Göttlesbrunn-Arbesthal,1016,924,581,228,63,41,5,0,0,0,0,0,6,0,0
+G300378,Niederösterreich,Götzendorf/Leitha,1323,1185,449,607,58,55,12,0,0,0,0,0,4,0,0
+G300379,Niederösterreich,Hainburg/Donau,4021,3332,1321,1447,302,184,35,0,0,0,0,0,43,0,0
+G300380,Niederösterreich,Haslau-Maria Ellend,1018,941,392,405,64,69,8,0,0,0,0,0,3,0,0
+G300381,Niederösterreich,Höflein,832,766,455,213,64,27,4,0,0,0,0,0,3,0,0
+G300382,Niederösterreich,Hof/Leithaberge,1031,967,463,393,66,34,8,0,0,0,0,0,3,0,0
+G300383,Niederösterreich,Hundsheim,442,416,154,202,36,21,2,0,0,0,0,0,1,0,0
+G300384,Niederösterreich,Mannersdorf/Leithagebirge,2763,2490,642,1556,135,133,16,0,0,0,0,0,8,0,0
+G300385,Niederösterreich,Petronell-Carnuntum,927,806,322,344,67,65,3,0,0,0,0,0,5,0,0
+G300386,Niederösterreich,Prellenkirchen,1000,921,544,259,81,29,2,0,0,0,0,0,6,0,0
+G300387,Niederösterreich,Rohrau,1024,897,443,352,56,44,1,0,0,0,0,0,1,0,0
+G300388,Niederösterreich,Scharndorf,838,748,416,223,51,51,1,0,0,0,0,0,6,0,0
+G300389,Niederösterreich,Sommerein,1372,1223,446,606,95,60,9,0,0,0,0,0,7,0,0
+G300390,Niederösterreich,Trautmannsdorf/Leitha,2069,1875,919,702,113,124,11,0,0,0,0,0,6,0,0
+G300391,Niederösterreich,Wolfsthal,564,489,236,202,34,15,0,0,0,0,0,0,2,0,0
+G300392,Niederösterreich,Aderklaa,135,127,101,7,9,10,0,0,0,0,0,0,0,0,0
+G300393,Niederösterreich,Andlersdorf,86,79,49,24,3,3,0,0,0,0,0,0,0,0,0
+G300394,Niederösterreich,Angern/March,2303,2086,754,1075,137,98,16,0,0,0,0,0,6,0,0
+G300395,Niederösterreich,Auersthal,1345,1226,573,496,68,73,12,0,0,0,0,0,4,0,0
+G300396,Niederösterreich,Bad Pirawarth,1188,1067,592,364,62,40,5,0,0,0,0,0,4,0,0
+G300397,Niederösterreich,Deutsch-Wagram,5017,4275,1634,1781,348,438,48,0,0,0,0,0,26,0,0
+G300398,Niederösterreich,Drösing,879,773,346,354,41,26,1,0,0,0,0,0,5,0,0
+G300399,Niederösterreich,Dürnkrut,1758,1505,514,802,106,56,15,0,0,0,0,0,12,0,0
+G300400,Niederösterreich,Ebenthal,584,518,258,197,25,32,1,0,0,0,0,0,5,0,0
+G300401,Niederösterreich,Eckartsau,852,740,456,200,49,31,2,0,0,0,0,0,2,0,0
+G300402,Niederösterreich,Engelhartstetten,1410,1280,555,533,120,52,12,0,0,0,0,0,8,0,0
+G300403,Niederösterreich,Gänserndorf,5937,5016,1806,2254,390,498,36,0,0,0,0,0,32,0,0
+G300404,Niederösterreich,Glinzendorf,183,159,91,32,24,10,2,0,0,0,0,0,0,0,0
+G300405,Niederösterreich,Gross-Enzersdorf,6057,5279,2168,2268,389,379,57,0,0,0,0,0,18,0,0
+G300406,Niederösterreich,Grosshofen,59,55,32,16,2,5,0,0,0,0,0,0,0,0,0
+G300407,Niederösterreich,Gross-Schweinbarth,906,843,428,324,42,43,3,0,0,0,0,0,3,0,0
+G300408,Niederösterreich,Haringsee,867,761,424,240,47,43,5,0,0,0,0,0,2,0,0
+G300409,Niederösterreich,Hauskirchen,978,844,452,297,60,23,6,0,0,0,0,0,6,0,0
+G300410,Niederösterreich,Hohenau/March,2201,1990,509,1269,106,81,19,0,0,0,0,0,6,0,0
+G300411,Niederösterreich,Hohenruppersdorf,734,650,446,136,26,38,2,0,0,0,0,0,2,0,0
+G300412,Niederösterreich,Jedenspeigen,897,815,398,349,25,33,7,0,0,0,0,0,3,0,0
+G300413,Niederösterreich,Lassee,1592,1367,665,506,137,48,7,0,0,0,0,0,4,0,0
+G300414,Niederösterreich,Leopoldsdorf/Marchfelde,1702,1547,498,861,96,79,12,0,0,0,0,0,1,0,0
+G300415,Niederösterreich,Mannsdorf/Donau,286,249,124,76,28,10,10,0,0,0,0,0,1,0,0
+G300416,Niederösterreich,Marchegg,2061,1794,586,952,150,81,16,0,0,0,0,0,9,0,0
+G300417,Niederösterreich,Markgrafneusiedl,548,481,213,213,29,23,1,0,0,0,0,0,2,0,0
+G300418,Niederösterreich,Matzen-Raggendorf,1883,1712,812,661,117,99,15,0,0,0,0,0,8,0,0
+G300419,Niederösterreich,Neusiedl/Zaya,1003,913,482,332,57,33,4,0,0,0,0,0,5,0,0
+G300420,Niederösterreich,Obersiebenbrunn,1084,978,358,448,94,71,6,0,0,0,0,0,1,0,0
+G300421,Niederösterreich,Orth/Donau,1504,1284,573,503,116,78,11,0,0,0,0,0,3,0,0
+G300422,Niederösterreich,Palterndorf-Dobermannsd.,1000,863,489,271,66,24,6,0,0,0,0,0,7,0,0
+G300423,Niederösterreich,Parbasdorf,105,91,71,9,7,4,0,0,0,0,0,0,0,0,0
+G300424,Niederösterreich,Prottes,963,856,365,365,76,41,4,0,0,0,0,0,5,0,0
+G300425,Niederösterreich,Raasdorf,346,313,177,101,19,15,1,0,0,0,0,0,0,0,0
+G300426,Niederösterreich,Ringelsdorf-Niederabsdorf,1098,970,353,533,42,29,3,0,0,0,0,0,10,0,0
+G300427,Niederösterreich,Schönkirchen-Reyersdorf,1397,1248,531,534,85,79,12,0,0,0,0,0,7,0,0
+G300428,Niederösterreich,Spannberg,712,640,387,164,58,22,6,0,0,0,0,0,3,0,0
+G300429,Niederösterreich,Strasshof/Nordbahn,5412,4625,1388,2366,399,366,57,0,0,0,0,0,49,0,0
+G300430,Niederösterreich,Sulz/Weinviertel,942,843,491,244,60,37,6,0,0,0,0,0,5,0,0
+G300431,Niederösterreich,Untersiebenbrunn,1062,921,279,508,86,34,8,0,0,0,0,0,6,0,0
+G300432,Niederösterreich,Velm-Götzendorf,613,570,317,204,26,16,3,0,0,0,0,0,4,0,0
+G300433,Niederösterreich,Weiden/March,653,594,390,134,42,22,3,0,0,0,0,0,3,0,0
+G300434,Niederösterreich,Weikendorf,1471,1309,585,478,133,94,12,0,0,0,0,0,7,0,0
+G300435,Niederösterreich,Zistersdorf,4284,3837,2241,1117,257,181,24,0,0,0,0,0,17,0,0
+G300436,Niederösterreich,Amaliendorf-Aalfang,927,834,220,515,64,22,6,0,0,0,0,0,7,0,0
+G300437,Niederösterreich,Bad Grosspertholz,1197,1024,541,397,45,35,4,0,0,0,0,0,2,0,0
+G300438,Niederösterreich,Brand-Nagelberg,1444,1300,346,861,52,35,5,0,0,0,0,0,1,0,0
+G300439,Niederösterreich,Eggern,605,541,295,179,45,18,3,0,0,0,0,0,1,0,0
+G300440,Niederösterreich,Eisgarn,552,488,268,186,16,14,3,0,0,0,0,0,1,0,0
+G300441,Niederösterreich,Gmünd,4541,3998,1546,1978,235,204,22,0,0,0,0,0,13,0,0
+G300442,Niederösterreich,Grossdietmanns,1686,1467,791,515,86,60,11,0,0,0,0,0,4,0,0
+G300443,Niederösterreich,Grossschönau,932,818,588,139,49,33,2,0,0,0,0,0,7,0,0
+G300444,Niederösterreich,Haugschlag,420,370,175,144,28,20,3,0,0,0,0,0,0,0,0
+G300445,Niederösterreich,Heidenreichstein,3659,3245,1355,1525,185,147,13,0,0,0,0,0,20,0,0
+G300446,Niederösterreich,Hirschbach,457,414,200,165,28,17,3,0,0,0,0,0,1,0,0
+G300447,Niederösterreich,Hoheneich,1184,1051,463,451,74,55,5,0,0,0,0,0,3,0,0
+G300448,Niederösterreich,Kirchberg/Walde,1111,977,589,271,72,39,5,0,0,0,0,0,1,0,0
+G300449,Niederösterreich,Litschau,2025,1675,807,637,145,65,6,0,0,0,0,0,15,0,0
+G300450,Niederösterreich,Moorbad Harbach,531,549,294,197,31,22,5,0,0,0,0,0,0,0,0
+G300451,Niederösterreich,Reingers,570,467,311,120,27,8,1,0,0,0,0,0,0,0,0
+G300452,Niederösterreich,Schrems,4494,3947,1414,2052,249,189,21,0,0,0,0,0,22,0,0
+G300453,Niederösterreich,St. Martin,931,774,421,258,49,40,4,0,0,0,0,0,2,0,0
+G300454,Niederösterreich,Unserfrau-Altweitra,778,701,483,141,46,21,7,0,0,0,0,0,3,0,0
+G300455,Niederösterreich,Waldenstein,890,806,547,176,45,26,3,0,0,0,0,0,9,0,0
+G300456,Niederösterreich,Weitra,2303,1991,1163,595,123,95,13,0,0,0,0,0,2,0,0
+G300457,Niederösterreich,Alberndorf/Pulkautal,570,461,215,166,48,31,1,0,0,0,0,0,0,0,0
+G300458,Niederösterreich,Göllersdorf,2110,1912,1103,532,137,125,8,0,0,0,0,0,7,0,0
+G300459,Niederösterreich,Grabern,1015,901,575,197,47,68,13,0,0,0,0,0,1,0,0
+G300460,Niederösterreich,Guntersdorf,862,789,494,214,49,28,1,0,0,0,0,0,3,0,0
+G300461,Niederösterreich,Hadres,1351,1210,656,385,105,54,7,0,0,0,0,0,3,0,0
+G300462,Niederösterreich,Hardegg,1146,1033,669,289,42,29,2,0,0,0,0,0,2,0,0
+G300463,Niederösterreich,Haugsdorf,1365,1154,536,460,105,43,2,0,0,0,0,0,8,0,0
+G300464,Niederösterreich,Heldenberg,840,753,507,174,41,27,4,0,0,0,0,0,0,0,0
+G300465,Niederösterreich,Hohenwarth-Mühlbach/M.,1019,872,555,222,49,36,3,0,0,0,0,0,7,0,0
+G300466,Niederösterreich,Hollabrunn,8164,7202,4009,2142,487,478,50,0,0,0,0,0,36,0,0
+G300467,Niederösterreich,Mailberg,462,413,182,178,37,9,6,0,0,0,0,0,1,0,0
+G300468,Niederösterreich,Maissau,1465,1271,778,380,58,46,6,0,0,0,0,0,3,0,0
+G300469,Niederösterreich,Nappersdorf-Kammersdorf,1030,912,562,220,84,38,6,0,0,0,0,0,2,0,0
+G300470,Niederösterreich,Pernersdorf,814,715,355,284,42,25,7,0,0,0,0,0,2,0,0
+G300471,Niederösterreich,Pulkau,1242,1124,658,371,52,35,4,0,0,0,0,0,4,0,0
+G300472,Niederösterreich,Ravelsbach,1318,1126,659,357,51,52,5,0,0,0,0,0,2,0,0
+G300473,Niederösterreich,Retz,3374,2841,1540,904,182,185,20,0,0,0,0,0,10,0,0
+G300474,Niederösterreich,Retzbach,847,744,466,197,42,37,2,0,0,0,0,0,0,0,0
+G300475,Niederösterreich,Schrattenthal,713,653,375,214,31,29,3,0,0,0,0,0,1,0,0
+G300476,Niederösterreich,Seefeld-Kadolz,767,692,267,343,54,18,9,0,0,0,0,0,1,0,0
+G300477,Niederösterreich,Sitzendorf/Schmida,1725,1500,988,381,67,51,8,0,0,0,0,0,5,0,0
+G300478,Niederösterreich,Wullersdorf,1824,1584,923,438,133,79,9,0,0,0,0,0,2,0,0
+G300479,Niederösterreich,Zellerndorf,2059,1794,898,714,70,92,16,0,0,0,0,0,4,0,0
+G300480,Niederösterreich,Ziersdorf,2514,2197,1176,751,143,111,10,0,0,0,0,0,6,0,0
+G300481,Niederösterreich,Altenburg,586,536,333,135,44,24,0,0,0,0,0,0,0,0,0
+G300482,Niederösterreich,Brunn/Wild,656,586,459,72,38,14,3,0,0,0,0,0,0,0,0
+G300483,Niederösterreich,Burgschleinitz-Kühnring,1048,915,592,225,41,42,9,0,0,0,0,0,6,0,0
+G300484,Niederösterreich,Drosendorf-Zissersdorf,1035,886,544,224,76,37,3,0,0,0,0,0,2,0,0
+G300485,Niederösterreich,Eggenburg,2676,2298,1108,839,164,157,23,0,0,0,0,0,7,0,0
+G300486,Niederösterreich,Gars/Kamp,2764,2407,1315,718,195,151,14,0,0,0,0,0,14,0,0
+G300487,Niederösterreich,Geras,1130,1005,674,222,59,36,13,0,0,0,0,0,1,0,0
+G300488,Niederösterreich,Horn,4891,4289,2460,1201,262,323,29,0,0,0,0,0,14,0,0
+G300489,Niederösterreich,Irnfritz-Messern,1081,990,672,224,60,28,5,0,0,0,0,0,1,0,0
+G300490,Niederösterreich,Japons,611,559,467,60,15,15,2,0,0,0,0,0,0,0,0
+G300491,Niederösterreich,Langau,593,538,336,138,34,27,2,0,0,0,0,0,1,0,0
+G300492,Niederösterreich,Meiseldorf,718,655,356,234,29,31,2,0,0,0,0,0,3,0,0
+G300493,Niederösterreich,Pernegg,565,532,386,104,23,14,4,0,0,0,0,0,1,0,0
+G300494,Niederösterreich,Röhrenbach,459,403,322,41,16,19,4,0,0,0,0,0,1,0,0
+G300495,Niederösterreich,Röschitz,816,729,421,247,31,25,4,0,0,0,0,0,1,0,0
+G300496,Niederösterreich,Rosenburg-Mold,721,622,394,149,40,34,3,0,0,0,0,0,2,0,0
+G300497,Niederösterreich,Sigmundsherberg,1410,1270,618,555,43,44,6,0,0,0,0,0,4,0,0
+G300498,Niederösterreich,St. Bernhard-Frauenhofen,953,890,668,158,29,30,2,0,0,0,0,0,3,0,0
+G300499,Niederösterreich,Straning-Grafenberg,627,544,340,156,25,20,3,0,0,0,0,0,0,0,0
+G300500,Niederösterreich,Weitersfeld,1360,1222,939,191,50,35,1,0,0,0,0,0,6,0,0
+G300501,Niederösterreich,Bisamberg,3082,2663,1396,745,156,317,43,0,0,0,0,0,6,0,0
+G300502,Niederösterreich,Enzersfeld,1115,1012,503,368,69,61,6,0,0,0,0,0,5,0,0
+G300503,Niederösterreich,Ernstbrunn,2352,2043,1219,557,137,101,16,0,0,0,0,0,13,0,0
+G300504,Niederösterreich,Grossmugl,1189,1035,680,230,53,60,8,0,0,0,0,0,4,0,0
+G300505,Niederösterreich,Grossrussbach,1459,1339,868,278,93,85,7,0,0,0,0,0,8,0,0
+G300506,Niederösterreich,Hagenbrunn,1208,1078,588,306,84,87,7,0,0,0,0,0,6,0,0
+G300507,Niederösterreich,Harmannsdorf,2720,2456,1349,705,213,159,21,0,0,0,0,0,9,0,0
+G300508,Niederösterreich,Hausleiten,2208,2002,1170,587,128,96,18,0,0,0,0,0,3,0,0
+G300509,Niederösterreich,Korneuburg,8054,6708,2809,2617,496,683,80,0,0,0,0,0,23,0,0
+G300510,Niederösterreich,Langenzersdorf,5602,4837,2325,1484,368,582,61,0,0,0,0,0,17,0,0
+G300511,Niederösterreich,Leitzersdorf,859,761,457,177,71,48,2,0,0,0,0,0,6,0,0
+G300512,Niederösterreich,Leobendorf,3249,2854,1364,986,181,282,27,0,0,0,0,0,14,0,0
+G300513,Niederösterreich,Niederhollabrunn,1112,999,594,246,59,91,3,0,0,0,0,0,6,0,0
+G300514,Niederösterreich,Russbach,1021,933,553,271,66,30,8,0,0,0,0,0,5,0,0
+G300515,Niederösterreich,Sierndorf,2484,2220,1305,599,124,153,22,0,0,0,0,0,17,0,0
+G300516,Niederösterreich,Spillern,1297,1183,404,605,81,80,7,0,0,0,0,0,6,0,0
+G300517,Niederösterreich,Stetteldorf/Wagram,781,726,451,174,59,36,2,0,0,0,0,0,4,0,0
+G300518,Niederösterreich,Stetten,822,748,298,335,36,68,6,0,0,0,0,0,5,0,0
+G300519,Niederösterreich,Stockerau,10903,9346,3402,4356,646,795,100,0,0,0,0,0,47,0,0
+G300520,Niederösterreich,Aggsbach,570,491,219,228,17,20,5,0,0,0,0,0,2,0,0
+G300521,Niederösterreich,Albrechtsberg/Gr.Krems,892,780,449,257,45,19,7,0,0,0,0,0,3,0,0
+G300522,Niederösterreich,Bergern/Dunkelsteinerwald,966,885,520,265,45,44,5,0,0,0,0,0,6,0,0
+G300523,Niederösterreich,Dross,587,530,284,133,57,46,3,0,0,0,0,0,7,0,0
+G300524,Niederösterreich,Dürnstein,740,652,413,171,30,32,2,0,0,0,0,0,4,0,0
+G300525,Niederösterreich,Etsdorf-Haitzendorf,2151,1907,1107,517,112,147,19,0,0,0,0,0,5,0,0
+G300526,Niederösterreich,Furth/Göttweig,2053,1786,833,693,121,128,6,0,0,0,0,0,5,0,0
+G300527,Niederösterreich,Gedersdorf,1580,1399,674,532,99,82,8,0,0,0,0,0,4,0,0
+G300528,Niederösterreich,Gföhl,2963,2605,1556,747,164,119,12,0,0,0,0,0,7,0,0
+G300529,Niederösterreich,Hadersdorf-Kammern,1509,1316,631,493,96,73,11,0,0,0,0,0,12,0,0
+G300530,Niederösterreich,Jaidhof,824,750,518,148,45,32,3,0,0,0,0,0,4,0,0
+G300531,Niederösterreich,Krumau/Kamp,636,543,333,140,46,18,3,0,0,0,0,0,3,0,0
+G300532,Niederösterreich,Langenlois,5287,4629,2538,1291,403,336,39,0,0,0,0,0,22,0,0
+G300533,Niederösterreich,Lengenfeld,1006,929,564,246,60,50,9,0,0,0,0,0,0,0,0
+G300534,Niederösterreich,Lichtenau/Waldviertel,1596,1416,1005,284,93,30,3,0,0,0,0,0,1,0,0
+G300535,Niederösterreich,Maria Laach/Jauerling,746,668,467,126,39,29,3,0,0,0,0,0,4,0,0
+G300536,Niederösterreich,Mautern/Donau,2459,2174,1137,695,142,175,19,0,0,0,0,0,6,0,0
+G300537,Niederösterreich,Mühldorf,1114,995,548,363,43,32,5,0,0,0,0,0,4,0,0
+G300538,Niederösterreich,Paudorf,1835,1632,628,785,90,108,16,0,0,0,0,0,5,0,0
+G300539,Niederösterreich,Rastenfeld,1055,937,641,181,55,47,9,0,0,0,0,0,4,0,0
+G300540,Niederösterreich,Rohrendorf/Krems,1316,1169,603,392,77,88,4,0,0,0,0,0,5,0,0
+G300541,Niederösterreich,Rossatz-Arnsdorf,909,777,451,239,44,38,3,0,0,0,0,0,2,0,0
+G300542,Niederösterreich,Schönberg/Kamp,1419,1228,777,266,85,86,7,0,0,0,0,0,7,0,0
+G300543,Niederösterreich,Senftenberg,1526,1329,626,512,97,75,10,0,0,0,0,0,9,0,0
+G300544,Niederösterreich,Spitz,1379,1221,769,324,81,41,5,0,0,0,0,0,1,0,0
+G300545,Niederösterreich,St. Leonhard/Hornerwald,938,847,575,184,52,23,6,0,0,0,0,0,7,0,0
+G300546,Niederösterreich,Strass/Strassertale,1092,987,625,245,57,48,6,0,0,0,0,0,6,0,0
+G300547,Niederösterreich,Stratzing,590,531,336,126,27,39,2,0,0,0,0,0,1,0,0
+G300548,Niederösterreich,Weinzierl/Walde,1032,933,694,168,39,24,7,0,0,0,0,0,1,0,0
+G300549,Niederösterreich,Weissenkirchen/Wachau,1157,1071,641,318,49,54,7,0,0,0,0,0,2,0,0
+G300550,Niederösterreich,Annaberg,532,482,273,141,50,17,0,0,0,0,0,0,1,0,0
+G300551,Niederösterreich,Eschenau,895,766,429,241,43,46,5,0,0,0,0,0,2,0,0
+G300552,Niederösterreich,Hainfeld,2830,2551,1032,1178,171,144,16,0,0,0,0,0,10,0,0
+G300553,Niederösterreich,Hohenberg,1235,1138,395,603,66,62,7,0,0,0,0,0,5,0,0
+G300554,Niederösterreich,Kaumberg,737,649,405,166,49,26,2,0,0,0,0,0,1,0,0
+G300555,Niederösterreich,Kleinzell,632,578,369,127,55,24,2,0,0,0,0,0,1,0,0
+G300556,Niederösterreich,Lilienfeld,2174,2019,903,761,141,165,28,0,0,0,0,0,21,0,0
+G300557,Niederösterreich,Mitterbach/Erlaufsee,472,401,250,115,23,8,4,0,0,0,0,0,1,0,0
+G300558,Niederösterreich,Ramsau,618,524,316,145,37,15,5,0,0,0,0,0,6,0,0
+G300559,Niederösterreich,Rohrbach/Gölsen,1133,1044,531,383,56,67,6,0,0,0,0,0,1,0,0
+G300560,Niederösterreich,St. Aegyd/Neuwalde,1884,1660,570,898,87,69,16,0,0,0,0,0,20,0,0
+G300561,Niederösterreich,St. Veit/Gölsen,2919,2684,1169,1192,157,128,11,0,0,0,0,0,27,0,0
+G300562,Niederösterreich,Traisen,2628,2362,542,1465,151,134,22,0,0,0,0,0,48,0,0
+G300563,Niederösterreich,Türnitz,1588,1423,729,513,111,58,7,0,0,0,0,0,5,0,0
+G300564,Niederösterreich,Artstetten-Pöbring,876,795,532,184,41,32,2,0,0,0,0,0,4,0,0
+G300565,Niederösterreich,Bergland,1285,1162,767,275,58,56,4,0,0,0,0,0,2,0,0
+G300566,Niederösterreich,Bischofstetten,861,803,441,269,48,39,3,0,0,0,0,0,3,0,0
+G300567,Niederösterreich,Blindenmarkt,1684,1513,797,464,153,82,11,0,0,0,0,0,6,0,0
+G300568,Niederösterreich,Dorfstetten,460,417,218,151,36,9,1,0,0,0,0,0,2,0,0
+G300569,Niederösterreich,Dunkelsteinerwald,1678,1484,895,384,102,82,9,0,0,0,0,0,12,0,0
+G300570,Niederösterreich,Emmersdorf/Donau,1287,1115,617,354,60,74,5,0,0,0,0,0,5,0,0
+G300571,Niederösterreich,Erlauf,831,762,343,276,94,44,0,0,0,0,0,0,5,0,0
+G300572,Niederösterreich,Golling/Erlauf,1162,1026,153,733,79,49,7,0,0,0,0,0,5,0,0
+G300573,Niederösterreich,Hofamt Priel,1277,1184,583,484,59,48,3,0,0,0,0,0,7,0,0
+G300574,Niederösterreich,Hürm,1233,1095,818,144,72,51,5,0,0,0,0,0,5,0,0
+G300575,Niederösterreich,Kilb,1884,1690,1118,325,113,115,12,0,0,0,0,0,7,0,0
+G300576,Niederösterreich,Kirnberg/Mank,723,677,523,79,37,33,4,0,0,0,0,0,1,0,0
+G300577,Niederösterreich,Klein-Pöchlarn,749,653,236,336,43,31,7,0,0,0,0,0,0,0,0
+G300578,Niederösterreich,Krummnussbaum,1016,920,361,430,63,52,9,0,0,0,0,0,5,0,0
+G300579,Niederösterreich,Leiben,1034,900,365,429,50,42,7,0,0,0,0,0,7,0,0
+G300580,Niederösterreich,Loosdorf,2638,2301,827,1138,158,143,26,0,0,0,0,0,9,0,0
+G300581,Niederösterreich,Mank,2204,1935,1267,365,129,149,18,0,0,0,0,0,7,0,0
+G300582,Niederösterreich,Marbach/Donau,1261,1103,438,557,63,40,0,0,0,0,0,0,5,0,0
+G300583,Niederösterreich,Maria Taferl,661,609,298,252,37,20,2,0,0,0,0,0,0,0,0
+G300584,Niederösterreich,Melk,4008,3442,1782,1091,232,291,36,0,0,0,0,0,10,0,0
+G300585,Niederösterreich,Münichreith-Laimbach,1264,1116,616,403,66,21,6,0,0,0,0,0,4,0,0
+G300586,Niederösterreich,Neumarkt/Ybbs,1375,1232,540,520,103,57,8,0,0,0,0,0,4,0,0
+G300587,Niederösterreich,Nöchling,738,672,366,217,54,28,6,0,0,0,0,0,1,0,0
+G300588,Niederösterreich,Persenbeug-Gottsdorf,1647,1470,472,829,69,82,10,0,0,0,0,0,8,0,0
+G300589,Niederösterreich,Petzenkirchen,974,870,332,421,49,55,6,0,0,0,0,0,7,0,0
+G300590,Niederösterreich,Pöchlarn,2650,2325,980,983,181,153,20,0,0,0,0,0,8,0,0
+G300591,Niederösterreich,Pöggstall,1969,1755,1083,494,118,46,11,0,0,0,0,0,3,0,0
+G300592,Niederösterreich,Raxendorf,855,779,513,195,45,22,0,0,0,0,0,0,4,0,0
+G300593,Niederösterreich,Ruprechtshofen,1634,1484,997,243,143,89,8,0,0,0,0,0,4,0,0
+G300594,Niederösterreich,Schönbühel-Aggsbach,800,719,407,235,38,27,6,0,0,0,0,0,6,0,0
+G300595,Niederösterreich,Schollach,689,612,346,207,28,27,4,0,0,0,0,0,0,0,0
+G300596,Niederösterreich,St. Leonhard/Forst,2284,1998,1224,432,190,123,21,0,0,0,0,0,8,0,0
+G300597,Niederösterreich,St. Martin-Karlsbach,1257,1142,598,416,47,72,6,0,0,0,0,0,3,0,0
+G300598,Niederösterreich,St. Oswald,814,728,481,197,22,26,2,0,0,0,0,0,0,0,0
+G300599,Niederösterreich,Texingtal,1119,1024,798,115,45,59,6,0,0,0,0,0,1,0,0
+G300600,Niederösterreich,Weiten,863,757,493,182,50,25,5,0,0,0,0,0,2,0,0
+G300601,Niederösterreich,Ybbs/Donau,4267,3451,1173,1819,242,188,19,0,0,0,0,0,10,0,0
+G300602,Niederösterreich,Yspertal,1417,1267,670,464,70,55,6,0,0,0,0,0,2,0,0
+G300603,Niederösterreich,Zelking-Matzleinsdorf,923,824,500,235,43,42,3,0,0,0,0,0,1,0,0
+G300604,Niederösterreich,Altlichtenwarth,633,529,325,163,27,12,1,0,0,0,0,0,1,0,0
+G300605,Niederösterreich,Asparn/Zaya,1324,1187,660,372,97,47,6,0,0,0,0,0,5,0,0
+G300606,Niederösterreich,Bernhardsthal,1381,1214,580,519,69,39,2,0,0,0,0,0,5,0,0
+G300607,Niederösterreich,Bockfliess,961,857,431,317,56,46,6,0,0,0,0,0,1,0,0
+G300608,Niederösterreich,Drasenhofen,832,750,560,120,54,12,3,0,0,0,0,0,1,0,0
+G300609,Niederösterreich,Falkenstein,357,332,257,36,17,20,2,0,0,0,0,0,0,0,0
+G300610,Niederösterreich,Fallbach,652,584,418,117,26,19,3,0,0,0,0,0,1,0,0
+G300611,Niederösterreich,Gaubitsch,676,619,504,66,29,17,2,0,0,0,0,0,1,0,0
+G300612,Niederösterreich,Gaweinstal,2544,2227,1198,755,154,99,11,0,0,0,0,0,10,0,0
+G300613,Niederösterreich,Gnadendorf,940,843,630,146,31,30,2,0,0,0,0,0,4,0,0
+G300614,Niederösterreich,Grossebersdorf,1623,1479,823,436,120,76,16,0,0,0,0,0,8,0,0
+G300615,Niederösterreich,Gross-Engersdorf,1035,959,443,398,54,56,4,0,0,0,0,0,4,0,0
+G300616,Niederösterreich,Grossharras,931,840,517,216,70,32,3,0,0,0,0,0,2,0,0
+G300617,Niederösterreich,Grosskrut,1288,1164,672,339,87,49,15,0,0,0,0,0,2,0,0
+G300618,Niederösterreich,Hausbrunn,711,628,232,355,26,9,2,0,0,0,0,0,4,0,0
+G300619,Niederösterreich,Herrnbaumgarten,761,666,450,135,52,25,2,0,0,0,0,0,2,0,0
+G300620,Niederösterreich,Hochleithen,852,775,395,269,54,53,3,0,0,0,0,0,1,0,0
+G300621,Niederösterreich,Kreuttal,1013,915,435,345,47,76,6,0,0,0,0,0,6,0,0
+G300622,Niederösterreich,Kreuzstetten,1157,1053,524,365,67,84,9,0,0,0,0,0,4,0,0
+G300623,Niederösterreich,Laa/Thaya,4740,4161,2029,1586,253,247,32,0,0,0,0,0,14,0,0
+G300624,Niederösterreich,Ladendorf,1582,1414,720,460,132,87,9,0,0,0,0,0,6,0,0
+G300625,Niederösterreich,Mistelbach,8191,7274,3876,2336,458,527,50,0,0,0,0,0,27,0,0
+G300626,Niederösterreich,Neudorf/Staatz,1037,903,489,300,62,38,5,0,0,0,0,0,9,0,0
+G300627,Niederösterreich,Niederleis,589,555,279,223,29,20,2,0,0,0,0,0,2,0,0
+G300628,Niederösterreich,Ottenthal,477,460,353,72,22,10,3,0,0,0,0,0,0,0,0
+G300629,Niederösterreich,Pillichsdorf,821,746,419,205,36,76,9,0,0,0,0,0,1,0,0
+G300630,Niederösterreich,Poysdorf,4176,3705,2385,912,247,126,25,0,0,0,0,0,10,0,0
+G300631,Niederösterreich,Rabensburg,878,772,204,494,53,15,3,0,0,0,0,0,3,0,0
+G300632,Niederösterreich,Schrattenberg,718,640,498,102,30,8,2,0,0,0,0,0,0,0,0
+G300633,Niederösterreich,Staatz,1582,1391,858,394,76,55,5,0,0,0,0,0,3,0,0
+G300634,Niederösterreich,Stronsdorf,1292,1183,865,205,75,33,3,0,0,0,0,0,2,0,0
+G300635,Niederösterreich,Ulrichskirchen-Schleinb.,1753,1561,676,606,103,156,11,0,0,0,0,0,9,0,0
+G300636,Niederösterreich,Unterstinkenbrunn,440,397,297,69,20,10,1,0,0,0,0,0,0,0,0
+G300637,Niederösterreich,Wildendürnbach,1186,1053,795,177,48,28,2,0,0,0,0,0,3,0,0
+G300638,Niederösterreich,Wilfersdorf,1549,1390,728,498,89,61,12,0,0,0,0,0,2,0,0
+G300639,Niederösterreich,Wolkersdorf/Weinviertel,4619,4148,2090,1220,268,509,44,0,0,0,0,0,17,0,0
+G300640,Niederösterreich,Achau,863,751,292,320,52,74,11,0,0,0,0,0,2,0,0
+G300641,Niederösterreich,Biedermannsdorf,2101,1830,902,536,113,249,23,0,0,0,0,0,7,0,0
+G300642,Niederösterreich,Breitenfurt/Wien,4142,3618,1682,1178,253,455,40,0,0,0,0,0,10,0,0
+G300643,Niederösterreich,Brunn/Gebirge,7195,6167,2656,2228,417,758,68,0,0,0,0,0,40,0,0
+G300644,Niederösterreich,Gaaden,1094,968,547,242,52,115,8,0,0,0,0,0,4,0,0
+G300645,Niederösterreich,Giesshübl,1192,1048,583,240,71,139,11,0,0,0,0,0,4,0,0
+G300646,Niederösterreich,Gumpoldskirchen,2443,2137,935,684,215,263,31,0,0,0,0,0,9,0,0
+G300647,Niederösterreich,Guntramsdorf,5988,5340,1872,2470,424,470,83,0,0,0,0,0,21,0,0
+G300648,Niederösterreich,Hennersdorf,1088,1015,380,468,49,99,12,0,0,0,0,0,7,0,0
+G300649,Niederösterreich,Hinterbrühl,2917,2481,1404,536,146,347,36,0,0,0,0,0,12,0,0
+G300650,Niederösterreich,Kaltenleutgeben,2215,1961,779,787,133,226,28,0,0,0,0,0,8,0,0
+G300651,Niederösterreich,Laab/Walde,834,749,370,203,38,130,6,0,0,0,0,0,2,0,0
+G300652,Niederösterreich,Laxenburg,1941,1672,882,472,91,204,20,0,0,0,0,0,3,0,0
+G300653,Niederösterreich,Maria Enzersdorf,6201,5183,2989,1043,341,752,47,0,0,0,0,0,11,0,0
+G300654,Niederösterreich,Mödling,14702,12217,5479,3841,809,1892,149,0,0,0,0,0,47,0,0
+G300655,Niederösterreich,Münchendorf,1643,1466,596,604,108,146,10,0,0,0,0,0,2,0,0
+G300656,Niederösterreich,Perchtoldsdorf,10775,9302,4735,2412,704,1290,117,0,0,0,0,0,44,0,0
+G300657,Niederösterreich,Vösendorf,3831,3198,980,1605,283,271,40,0,0,0,0,0,19,0,0
+G300658,Niederösterreich,Wiener Neudorf,6545,5518,1937,2359,429,697,75,0,0,0,0,0,21,0,0
+G300659,Niederösterreich,Wienerwald,1766,1595,821,489,95,171,9,0,0,0,0,0,10,0,0
+G300660,Niederösterreich,Altendorf,257,221,144,54,14,6,2,0,0,0,0,0,1,0,0
+G300661,Niederösterreich,Aspangberg/St. Peter,1526,1345,808,388,86,58,4,0,0,0,0,0,1,0,0
+G300662,Niederösterreich,Aspang-Markt,1546,1329,717,461,84,60,5,0,0,0,0,0,2,0,0
+G300663,Niederösterreich,Breitenau,946,875,288,503,35,43,3,0,0,0,0,0,3,0,0
+G300664,Niederösterreich,Breitenstein,293,249,128,93,16,12,0,0,0,0,0,0,0,0,0
+G300665,Niederösterreich,Buchbach,283,254,104,124,8,16,1,0,0,0,0,0,1,0,0
+G300666,Niederösterreich,Bürg-Vöstenhof,146,128,70,45,8,5,0,0,0,0,0,0,0,0,0
+G300667,Niederösterreich,Edlitz,745,645,388,193,31,29,3,0,0,0,0,0,1,0,0
+G300668,Niederösterreich,Enzenreith,1521,1373,543,606,112,97,11,0,0,0,0,0,4,0,0
+G300669,Niederösterreich,Feistritz/Wechsel,844,773,475,194,62,34,8,0,0,0,0,0,0,0,0
+G300670,Niederösterreich,Gloggnitz,4630,3903,1382,1922,314,242,26,0,0,0,0,0,17,0,0
+G300671,Niederösterreich,Grafenbach-St. Valentin,1676,1533,552,772,108,89,7,0,0,0,0,0,5,0,0
+G300672,Niederösterreich,Grimmenstein,1053,1008,504,388,54,49,4,0,0,0,0,0,9,0,0
+G300673,Niederösterreich,Grünbach/Schneeberg,1317,1093,341,602,58,73,9,0,0,0,0,0,10,0,0
+G300674,Niederösterreich,Höflein/Hohen Wand,631,542,179,277,33,51,1,0,0,0,0,0,1,0,0
+G300675,Niederösterreich,Kirchberg/Wechsel,1747,1556,1017,299,153,72,7,0,0,0,0,0,8,0,0
+G300676,Niederösterreich,Mönichkirchen,509,449,295,102,33,15,3,0,0,0,0,0,1,0,0
+G300677,Niederösterreich,Natschbach-Loipersbach,1169,1051,576,340,56,72,5,0,0,0,0,0,2,0,0
+G300678,Niederösterreich,Neunkirchen,8081,7017,2296,3466,550,618,54,0,0,0,0,0,33,0,0
+G300679,Niederösterreich,Otterthal,419,380,196,149,25,10,0,0,0,0,0,0,0,0,0
+G300680,Niederösterreich,Payerbach,1803,1556,605,710,126,98,11,0,0,0,0,0,6,0,0
+G300681,Niederösterreich,Pitten,1903,1727,750,718,119,123,12,0,0,0,0,0,5,0,0
+G300682,Niederösterreich,Prigglitz,382,328,165,119,19,23,2,0,0,0,0,0,0,0,0
+G300683,Niederösterreich,Puchberg/Schneeberg,2283,2027,845,966,100,96,10,0,0,0,0,0,10,0,0
+G300684,Niederösterreich,Raach/Hochgebirge,236,215,142,59,8,4,2,0,0,0,0,0,0,0,0
+G300685,Niederösterreich,Reichenau/Rax,2249,1944,864,779,157,128,9,0,0,0,0,0,7,0,0
+G300686,Niederösterreich,Scheiblingkirchen-Thernb.,1398,1281,796,338,62,71,10,0,0,0,0,0,4,0,0
+G300687,Niederösterreich,Schottwien,519,445,235,139,33,30,4,0,0,0,0,0,4,0,0
+G300688,Niederösterreich,Schrattenbach,306,252,149,69,22,8,2,0,0,0,0,0,2,0,0
+G300689,Niederösterreich,Schwarzau/Gebirge,598,522,196,275,35,14,0,0,0,0,0,0,2,0,0
+G300690,Niederösterreich,Schwarzau/Steinfelde,1286,1135,462,537,69,60,4,0,0,0,0,0,3,0,0
+G300691,Niederösterreich,Seebenstein,964,854,352,398,64,34,4,0,0,0,0,0,2,0,0
+G300692,Niederösterreich,Semmering,508,413,196,164,31,18,2,0,0,0,0,0,2,0,0
+G300693,Niederösterreich,St. Corona/Wechsel,285,250,212,11,20,7,0,0,0,0,0,0,0,0,0
+G300694,Niederösterreich,St. Egyden/Steinfeld,1355,1187,547,472,103,56,8,0,0,0,0,0,1,0,0
+G300695,Niederösterreich,Ternitz,11448,9886,2475,5793,668,805,69,0,0,0,0,0,76,0,0
+G300696,Niederösterreich,Thomasberg,950,849,530,224,57,30,5,0,0,0,0,0,3,0,0
+G300697,Niederösterreich,Trattenbach,456,396,260,85,38,11,2,0,0,0,0,0,0,0,0
+G300698,Niederösterreich,Warth,1238,1148,671,331,65,70,4,0,0,0,0,0,7,0,0
+G300699,Niederösterreich,Wartmannstetten,1247,1145,685,327,59,66,6,0,0,0,0,0,2,0,0
+G300700,Niederösterreich,Willendorf,633,557,238,234,32,48,3,0,0,0,0,0,2,0,0
+G300701,Niederösterreich,Wimpassing/Schwarzatale,1345,1136,283,674,72,77,14,0,0,0,0,0,16,0,0
+G300702,Niederösterreich,Würflach,1200,1086,477,451,70,77,9,0,0,0,0,0,2,0,0
+G300703,Niederösterreich,Zöbern,1095,1026,734,183,58,39,7,0,0,0,0,0,5,0,0
+G300704,Niederösterreich,Altlengbach,2004,1721,847,578,137,141,10,0,0,0,0,0,8,0,0
+G300705,Niederösterreich,Asperhofen,1345,1189,786,230,104,50,8,0,0,0,0,0,11,0,0
+G300706,Niederösterreich,Böheimkirchen,3417,3016,1546,922,221,290,23,0,0,0,0,0,14,0,0
+G300707,Niederösterreich,Brand-Laaben,884,756,451,180,71,49,3,0,0,0,0,0,2,0,0
+G300708,Niederösterreich,Eichgraben,2855,2442,1027,838,190,354,27,0,0,0,0,0,6,0,0
+G300709,Niederösterreich,Frankenfels,1645,1503,849,502,64,75,9,0,0,0,0,0,4,0,0
+G300710,Niederösterreich,Gerersdorf,689,631,380,162,36,47,4,0,0,0,0,0,2,0,0
+G300711,Niederösterreich,Hafnerbach,1180,1069,607,343,50,61,6,0,0,0,0,0,2,0,0
+G300712,Niederösterreich,Haunoldstein,671,581,271,227,48,27,7,0,0,0,0,0,1,0,0
+G300713,Niederösterreich,Herzogenburg,5794,5103,1741,2627,334,340,41,0,0,0,0,0,20,0,0
+G300714,Niederösterreich,Hofstetten-Grünau,1887,1731,1054,455,109,99,4,0,0,0,0,0,10,0,0
+G300715,Niederösterreich,Inzersdorf-Getzersdorf,1016,909,432,350,64,52,5,0,0,0,0,0,6,0,0
+G300716,Niederösterreich,Kapelln,901,824,537,180,68,31,3,0,0,0,0,0,5,0,0
+G300717,Niederösterreich,Karlstetten,1503,1346,693,465,70,104,14,0,0,0,0,0,0,0,0
+G300718,Niederösterreich,Kasten/Böheimkirchen,919,808,460,186,71,82,6,0,0,0,0,0,3,0,0
+G300719,Niederösterreich,Kirchberg/Pielach,2340,2065,1124,587,166,155,18,0,0,0,0,0,15,0,0
+G300720,Niederösterreich,Kirchstetten,1378,1226,657,396,87,77,7,0,0,0,0,0,2,0,0
+G300721,Niederösterreich,Loich,488,445,239,152,31,18,2,0,0,0,0,0,3,0,0
+G300722,Niederösterreich,Maria-Anzbach,1960,1744,872,483,140,216,22,0,0,0,0,0,11,0,0
+G300723,Niederösterreich,Markersdorf-Haindorf,1343,1160,580,373,118,73,14,0,0,0,0,0,2,0,0
+G300724,Niederösterreich,Michelbach,662,602,434,85,51,28,3,0,0,0,0,0,1,0,0
+G300725,Niederösterreich,Neidling,1058,979,516,309,60,77,10,0,0,0,0,0,7,0,0
+G300726,Niederösterreich,Neulengbach,5292,4457,2273,1342,337,434,47,0,0,0,0,0,24,0,0
+G300727,Niederösterreich,Neustift-Innermanzing,968,807,424,261,63,49,6,0,0,0,0,0,4,0,0
+G300728,Niederösterreich,Nussdorf/Traisen,1138,1047,560,358,70,48,6,0,0,0,0,0,5,0,0
+G300729,Niederösterreich,Ober-Grafendorf,3437,3073,1256,1351,208,213,34,0,0,0,0,0,11,0,0
+G300730,Niederösterreich,Obritzberg-Rust,1666,1491,924,341,120,94,7,0,0,0,0,0,5,0,0
+G300731,Niederösterreich,Prinzersdorf,1091,969,441,362,63,96,7,0,0,0,0,0,0,0,0
+G300732,Niederösterreich,Pyhra,2519,2264,1310,603,141,176,18,0,0,0,0,0,16,0,0
+G300733,Niederösterreich,Rabenstein/Pielach,1804,1581,818,569,103,72,10,0,0,0,0,0,9,0,0
+G300734,Niederösterreich,Schwarzenbach/Pielach,328,302,185,85,21,9,1,0,0,0,0,0,1,0,0
+G300735,Niederösterreich,St. Margarethen/Sierning,742,702,452,175,23,45,4,0,0,0,0,0,3,0,0
+G300736,Niederösterreich,Statzendorf,971,877,358,401,64,42,11,0,0,0,0,0,1,0,0
+G300737,Niederösterreich,Stössing,566,508,353,92,35,27,0,0,0,0,0,0,1,0,0
+G300738,Niederösterreich,Traismauer,4130,3619,1386,1672,300,207,28,0,0,0,0,0,26,0,0
+G300739,Niederösterreich,Weinburg,987,901,344,453,56,38,8,0,0,0,0,0,2,0,0
+G300740,Niederösterreich,Weissenkirchen/Perschling,982,868,594,153,77,32,5,0,0,0,0,0,7,0,0
+G300741,Niederösterreich,Wilhelmsburg,4892,4240,1475,2073,315,324,37,0,0,0,0,0,16,0,0
+G300742,Niederösterreich,Wölbling,1805,1582,697,645,113,112,10,0,0,0,0,0,5,0,0
+G300743,Niederösterreich,Gaming,2750,2415,978,1154,150,102,20,0,0,0,0,0,11,0,0
+G300744,Niederösterreich,Göstling/Ybbs,1640,1498,851,521,68,50,5,0,0,0,0,0,3,0,0
+G300745,Niederösterreich,Gresten,1405,1178,554,436,77,97,4,0,0,0,0,0,10,0,0
+G300746,Niederösterreich,Gresten-Land,1115,994,758,153,35,42,4,0,0,0,0,0,2,0,0
+G300747,Niederösterreich,Lunz/See,1589,1428,713,551,75,76,9,0,0,0,0,0,4,0,0
+G300748,Niederösterreich,Oberndorf/Melk,2187,1984,1496,238,130,108,8,0,0,0,0,0,4,0,0
+G300749,Niederösterreich,Puchenstuben,240,238,114,107,6,9,0,0,0,0,0,0,2,0,0
+G300750,Niederösterreich,Purgstall/Erlauf,3958,3524,2116,939,226,203,24,0,0,0,0,0,16,0,0
+G300751,Niederösterreich,Randegg,1416,1283,969,189,66,53,1,0,0,0,0,0,5,0,0
+G300752,Niederösterreich,Reinsberg,727,660,521,81,28,23,3,0,0,0,0,0,4,0,0
+G300753,Niederösterreich,Scheibbs,3369,3074,1642,924,165,324,15,0,0,0,0,0,4,0,0
+G300754,Niederösterreich,St. Anton/Jessnitz,944,852,546,230,42,31,1,0,0,0,0,0,2,0,0
+G300755,Niederösterreich,St. Georgen/Leys,932,854,658,101,57,32,4,0,0,0,0,0,2,0,0
+G300756,Niederösterreich,Steinakirchen/Forst,1747,1590,1109,254,95,114,7,0,0,0,0,0,11,0,0
+G300757,Niederösterreich,Wang,918,818,565,153,54,34,8,0,0,0,0,0,4,0,0
+G300758,Niederösterreich,Wieselburg,2694,2351,892,1095,168,176,13,0,0,0,0,0,7,0,0
+G300759,Niederösterreich,Wieselburg-Land,2266,2021,1138,610,139,108,17,0,0,0,0,0,9,0,0
+G300760,Niederösterreich,Wolfpassing,979,897,635,142,51,58,7,0,0,0,0,0,4,0,0
+G300761,Niederösterreich,Absdorf,1207,1086,487,472,57,62,5,0,0,0,0,0,3,0,0
+G300762,Niederösterreich,Atzenbrugg,1848,1681,977,479,131,80,7,0,0,0,0,0,7,0,0
+G300763,Niederösterreich,Fels/Wagram,1495,1335,679,436,137,66,9,0,0,0,0,0,8,0,0
+G300764,Niederösterreich,Grafenwörth,2086,1864,1012,651,112,74,12,0,0,0,0,0,3,0,0
+G300765,Niederösterreich,Grossriedenthal,750,671,394,184,65,23,2,0,0,0,0,0,3,0,0
+G300766,Niederösterreich,Grossweikersdorf,2241,2066,1045,680,208,109,16,0,0,0,0,0,8,0,0
+G300767,Niederösterreich,Judenau-Baumgarten,1390,1220,693,334,100,82,3,0,0,0,0,0,8,0,0
+G300768,Niederösterreich,Kirchberg/Wagram,2535,2302,1309,686,166,120,16,0,0,0,0,0,5,0,0
+G300769,Niederösterreich,Königsbrunn/Wagram,951,845,477,285,45,32,4,0,0,0,0,0,2,0,0
+G300770,Niederösterreich,Königstetten,1371,1218,575,436,84,100,16,0,0,0,0,0,7,0,0
+G300771,Niederösterreich,Langenrohr,1500,1332,891,282,77,67,11,0,0,0,0,0,4,0,0
+G300772,Niederösterreich,Michelhausen,1864,1677,1073,403,89,95,12,0,0,0,0,0,5,0,0
+G300773,Niederösterreich,Muckendorf-Wipfing,786,698,310,273,53,50,6,0,0,0,0,0,6,0,0
+G300774,Niederösterreich,Sieghartskirchen,4741,4159,2141,1376,315,282,32,0,0,0,0,0,13,0,0
+G300775,Niederösterreich,Sitzenberg-Reidling,1461,1321,756,380,91,80,12,0,0,0,0,0,2,0,0
+G300776,Niederösterreich,St. Andrä-Wördern,4856,4259,1864,1499,315,516,48,0,0,0,0,0,17,0,0
+G300777,Niederösterreich,Tulbing,1945,1761,931,560,114,125,23,0,0,0,0,0,8,0,0
+G300778,Niederösterreich,Tulln/Donau,9868,8671,4493,2633,593,830,88,0,0,0,0,0,34,0,0
+G300779,Niederösterreich,Würmla,919,838,568,148,62,52,4,0,0,0,0,0,4,0,0
+G300780,Niederösterreich,Zeiselmauer-Wolfpassing,1512,1328,539,519,95,149,17,0,0,0,0,0,9,0,0
+G300781,Niederösterreich,Zwentendorf/Donau,2682,2357,1020,957,203,93,29,0,0,0,0,0,55,0,0
+G300782,Niederösterreich,Dietmanns,981,808,204,470,84,37,8,0,0,0,0,0,5,0,0
+G300783,Niederösterreich,Dobersberg,1354,1184,834,234,57,44,10,0,0,0,0,0,5,0,0
+G300784,Niederösterreich,Gastern,1073,936,557,256,78,35,1,0,0,0,0,0,9,0,0
+G300785,Niederösterreich,Gross-Siegharts,2447,2051,892,888,170,79,13,0,0,0,0,0,9,0,0
+G300786,Niederösterreich,Karlstein/Thaya,1238,1077,642,318,70,40,2,0,0,0,0,0,5,0,0
+G300787,Niederösterreich,Kautzen,984,881,549,211,66,48,3,0,0,0,0,0,4,0,0
+G300788,Niederösterreich,Ludweis-Aigen,824,736,496,165,43,25,5,0,0,0,0,0,2,0,0
+G300789,Niederösterreich,Pfaffenschlag/Waidhofen,749,644,429,127,65,19,3,0,0,0,0,0,1,0,0
+G300790,Niederösterreich,Raabs/Thaya,2452,2151,1472,453,118,87,15,0,0,0,0,0,6,0,0
+G300791,Niederösterreich,Thaya,1120,965,627,213,81,29,11,0,0,0,0,0,4,0,0
+G300792,Niederösterreich,Vitis,1958,1780,1056,552,102,55,13,0,0,0,0,0,2,0,0
+G300793,Niederösterreich,Waidhofen/Thaya,4467,3865,2331,886,314,286,33,0,0,0,0,0,15,0,0
+G300794,Niederösterreich,Waidhofen/Thaya-Land,870,793,542,129,69,42,5,0,0,0,0,0,6,0,0
+G300795,Niederösterreich,Waldkirchen/Thaya,550,483,342,86,40,13,2,0,0,0,0,0,0,0,0
+G300796,Niederösterreich,Windigsteig,842,740,437,230,37,31,4,0,0,0,0,0,1,0,0
+G300797,Niederösterreich,Bad Fischau-Brunn,2074,1835,768,782,121,143,18,0,0,0,0,0,3,0,0
+G300798,Niederösterreich,Bad Schönau,545,504,341,114,35,7,3,0,0,0,0,0,4,0,0
+G300799,Niederösterreich,Bromberg,912,867,583,198,48,34,4,0,0,0,0,0,0,0,0
+G300800,Niederösterreich,Ebenfurth,1838,1598,417,937,114,116,10,0,0,0,0,0,4,0,0
+G300801,Niederösterreich,Eggendorf,3080,2632,846,1343,248,150,32,0,0,0,0,0,13,0,0
+G300802,Niederösterreich,Erlach,1937,1756,824,750,73,91,11,0,0,0,0,0,7,0,0
+G300803,Niederösterreich,Felixdorf,2976,2543,779,1344,194,175,36,0,0,0,0,0,15,0,0
+G300804,Niederösterreich,Gutenstein,1040,921,508,293,55,57,6,0,0,0,0,0,2,0,0
+G300805,Niederösterreich,Hochneukirchen-Gschaidt,1356,1262,899,238,79,42,3,0,0,0,0,0,1,0,0
+G300806,Niederösterreich,Hochwolkersdorf,832,783,379,347,29,22,5,0,0,0,0,0,1,0,0
+G300807,Niederösterreich,Hohe Wand,1014,905,491,265,76,70,1,0,0,0,0,0,2,0,0
+G300808,Niederösterreich,Hollenthon,781,692,464,159,47,17,4,0,0,0,0,0,1,0,0
+G300809,Niederösterreich,Katzelsdorf,2076,1826,823,683,115,177,22,0,0,0,0,0,6,0,0
+G300810,Niederösterreich,Kirchschlag/Buckl. Welt,2228,2017,1473,329,137,59,10,0,0,0,0,0,9,0,0
+G300811,Niederösterreich,Krumbach,1672,1489,1006,325,90,54,9,0,0,0,0,0,5,0,0
+G300812,Niederösterreich,Lanzenkirchen,2580,2252,933,1026,158,115,12,0,0,0,0,0,8,0,0
+G300813,Niederösterreich,Lichtenegg,782,729,576,74,35,38,3,0,0,0,0,0,3,0,0
+G300814,Niederösterreich,Lichtenwörth,2049,1814,641,897,130,116,13,0,0,0,0,0,17,0,0
+G300815,Niederösterreich,Markt Piesting,1900,1699,931,497,127,120,18,0,0,0,0,0,6,0,0
+G300816,Niederösterreich,Matzendorf-Hölles,1331,1211,604,445,83,60,16,0,0,0,0,0,3,0,0
+G300817,Niederösterreich,Miesenbach,556,491,312,130,27,18,3,0,0,0,0,0,1,0,0
+G300818,Niederösterreich,Muggendorf,362,317,175,97,26,12,5,0,0,0,0,0,2,0,0
+G300819,Niederösterreich,Pernitz,1898,1671,553,810,151,132,13,0,0,0,0,0,12,0,0
+G300820,Niederösterreich,Rohr/Gebirge,371,337,212,85,29,11,0,0,0,0,0,0,0,0,0
+G300821,Niederösterreich,Schwarzenbach,840,792,308,431,36,12,3,0,0,0,0,0,2,0,0
+G300822,Niederösterreich,Sollenau,3315,2843,862,1511,277,164,16,0,0,0,0,0,13,0,0
+G300823,Niederösterreich,Theresienfeld,1732,1481,505,719,129,103,15,0,0,0,0,0,10,0,0
+G300824,Niederösterreich,Waidmannsfeld,1326,1208,343,670,78,97,8,0,0,0,0,0,12,0,0
+G300825,Niederösterreich,Waldegg,1344,1171,437,562,88,75,7,0,0,0,0,0,2,0,0
+G300826,Niederösterreich,Walpersbach,795,723,373,282,27,35,5,0,0,0,0,0,1,0,0
+G300827,Niederösterreich,Weikersdorf/Steinfelde,729,663,442,145,41,31,3,0,0,0,0,0,1,0,0
+G300828,Niederösterreich,Wiesmath,1210,1095,637,341,65,43,3,0,0,0,0,0,6,0,0
+G300829,Niederösterreich,Winzendorf-Muthmannsdorf,1307,1144,517,439,89,86,2,0,0,0,0,0,11,0,0
+G300830,Niederösterreich,Wöllersdorf-Steinab.,2784,2391,815,1187,204,159,20,0,0,0,0,0,6,0,0
+G300831,Niederösterreich,Zillingdorf,1358,1202,462,598,64,68,5,0,0,0,0,0,5,0,0
+G300832,Niederösterreich,Ebergassing,2283,2017,536,1125,162,159,12,0,0,0,0,0,23,0,0
+G300833,Niederösterreich,Fischamend,3316,2802,801,1419,325,210,17,0,0,0,0,0,30,0,0
+G300834,Niederösterreich,Gablitz,3208,2801,1353,863,200,352,27,0,0,0,0,0,6,0,0
+G300835,Niederösterreich,Gerasdorf/Wien,6417,5588,2062,2442,563,431,61,0,0,0,0,0,29,0,0
+G300836,Niederösterreich,Gramatneusiedl,1497,1302,384,743,86,81,6,0,0,0,0,0,2,0,0
+G300837,Niederösterreich,Himberg,4145,3698,1252,1807,318,268,35,0,0,0,0,0,18,0,0
+G300838,Niederösterreich,Klein-Neusiedl,672,568,132,361,41,27,3,0,0,0,0,0,4,0,0
+G300839,Niederösterreich,Klosterneuburg,18469,15506,7800,4143,1131,2210,154,0,0,0,0,0,68,0,0
+G300840,Niederösterreich,Lanzendorf,1126,931,287,495,81,59,6,0,0,0,0,0,3,0,0
+G300841,Niederösterreich,Leopoldsdorf,2688,2358,884,1051,164,218,26,0,0,0,0,0,15,0,0
+G300842,Niederösterreich,Maria-Lanzendorf,1429,1217,445,549,87,119,11,0,0,0,0,0,6,0,0
+G300843,Niederösterreich,Mauerbach,2583,2268,1073,677,147,341,22,0,0,0,0,0,8,0,0
+G300844,Niederösterreich,Moosbrunn,1128,1029,463,429,64,58,12,0,0,0,0,0,3,0,0
+G300845,Niederösterreich,Pressbaum,4297,3564,1541,1107,314,549,43,0,0,0,0,0,10,0,0
+G300846,Niederösterreich,Purkersdorf,5544,4736,1852,1726,296,780,58,0,0,0,0,0,24,0,0
+G300847,Niederösterreich,Rauchenwarth,410,358,224,101,14,17,1,0,0,0,0,0,1,0,0
+G300848,Niederösterreich,Schwadorf,1277,1168,375,651,63,68,7,0,0,0,0,0,4,0,0
+G300849,Niederösterreich,Schwechat,11233,9515,2376,5426,721,852,96,0,0,0,0,0,44,0,0
+G300850,Niederösterreich,Tullnerbach,1751,1542,705,469,113,224,23,0,0,0,0,0,8,0,0
+G300851,Niederösterreich,Wolfsgraben,1044,957,485,252,86,119,13,0,0,0,0,0,2,0,0
+G300852,Niederösterreich,Zwölfaxing,1080,924,347,409,84,74,7,0,0,0,0,0,3,0,0
+G300853,Niederösterreich,Allentsteig,1715,1500,880,431,130,47,8,0,0,0,0,0,4,0,0
+G300854,Niederösterreich,Altmelon,710,627,417,127,59,16,6,0,0,0,0,0,2,0,0
+G300855,Niederösterreich,Arbesbach,1289,1137,919,136,50,25,5,0,0,0,0,0,2,0,0
+G300856,Niederösterreich,Bärnkopf,293,270,83,177,2,8,0,0,0,0,0,0,0,0,0
+G300857,Niederösterreich,Echsenbach,948,843,594,161,49,33,6,0,0,0,0,0,0,0,0
+G300858,Niederösterreich,Göpfritz/Wild,1425,1264,712,409,79,51,4,0,0,0,0,0,9,0,0
+G300859,Niederösterreich,Grafenschlag,683,612,423,131,31,21,3,0,0,0,0,0,3,0,0
+G300860,Niederösterreich,Gross-Gerungs,3616,3161,2178,607,189,156,15,0,0,0,0,0,16,0,0
+G300861,Niederösterreich,Grossgöttfritz,1064,961,655,168,89,31,3,0,0,0,0,0,15,0,0
+G300862,Niederösterreich,Gutenbrunn,479,427,177,208,20,20,2,0,0,0,0,0,0,0,0
+G300863,Niederösterreich,Kirchschlag,543,509,375,90,32,9,2,0,0,0,0,0,1,0,0
+G300864,Niederösterreich,Kottes-Purk,1243,1152,821,235,59,33,3,0,0,0,0,0,1,0,0
+G300865,Niederösterreich,Langschlag,1394,1202,798,296,63,38,4,0,0,0,0,0,3,0,0
+G300866,Niederösterreich,Martinsberg,897,815,524,232,36,18,1,0,0,0,0,0,4,0,0
+G300867,Niederösterreich,Ottenschlag,811,746,477,181,44,38,4,0,0,0,0,0,2,0,0
+G300868,Niederösterreich,Pölla,826,700,459,168,45,23,2,0,0,0,0,0,3,0,0
+G300869,Niederösterreich,Rappottenstein,1359,1181,809,225,83,57,4,0,0,0,0,0,3,0,0
+G300870,Niederösterreich,Sallingberg,1073,983,703,155,90,27,6,0,0,0,0,0,2,0,0
+G300871,Niederösterreich,Schönbach,696,641,477,109,33,20,2,0,0,0,0,0,0,0,0
+G300872,Niederösterreich,Schwarzenau,1232,1104,567,411,74,46,2,0,0,0,0,0,4,0,0
+G300873,Niederösterreich,Schweiggers,1566,1436,1173,153,61,38,3,0,0,0,0,0,8,0,0
+G300874,Niederösterreich,Traunstein,835,735,528,135,49,14,7,0,0,0,0,0,2,0,0
+G300875,Niederösterreich,Waldhausen,998,878,571,228,43,33,2,0,0,0,0,0,1,0,0
+G300876,Niederösterreich,Zwettl/Niederösterreich,8871,8036,5308,1635,517,499,46,0,0,0,0,0,31,0,0
+G400877,Oberösterreich,Linz (Stadt),136449,107508,31936,49877,10703,13131,1231,0,0,0,0,0,630,0,0
+G400878,Oberösterreich,Steyr (Stadt),28244,23143,6483,11773,2278,2246,239,0,0,0,0,0,124,0,0
+G400879,Oberösterreich,Wels (Stadt),38829,31562,10180,13651,3865,3321,364,0,0,0,0,0,181,0,0
+G400880,Oberösterreich,Altheim,3622,3040,1149,1200,446,213,16,0,0,0,0,0,16,0,0
+G400881,Oberösterreich,Aspach,1729,1442,874,316,165,73,8,0,0,0,0,0,6,0,0
+G400882,Oberösterreich,Auerbach,379,323,212,49,33,23,4,0,0,0,0,0,2,0,0
+G400883,Oberösterreich,Braunau/Inn,11812,9217,2948,3895,1221,993,104,0,0,0,0,0,56,0,0
+G400884,Oberösterreich,Burgkirchen,1836,1529,847,401,174,94,7,0,0,0,0,0,6,0,0
+G400885,Oberösterreich,Eggelsberg,1509,1176,602,253,179,123,11,0,0,0,0,0,8,0,0
+G400886,Oberösterreich,Feldkirchen/Mattinghofen,1345,1092,616,210,199,56,6,0,0,0,0,0,5,0,0
+G400887,Oberösterreich,Franking,589,526,315,108,59,30,11,0,0,0,0,0,3,0,0
+G400888,Oberösterreich,Geretsberg,762,612,351,114,107,30,7,0,0,0,0,0,3,0,0
+G400889,Oberösterreich,Gilgenberg/Weilhart,888,694,437,109,109,27,5,0,0,0,0,0,7,0,0
+G400890,Oberösterreich,Haigermoos,415,343,192,71,54,24,1,0,0,0,0,0,1,0,0
+G400891,Oberösterreich,Handenberg,978,824,507,144,114,50,6,0,0,0,0,0,3,0,0
+G400892,Oberösterreich,Helpfau-Uttendorf,2238,1841,882,577,262,100,13,0,0,0,0,0,7,0,0
+G400893,Oberösterreich,Hochburg-Ach,2207,1758,1055,360,172,147,17,0,0,0,0,0,7,0,0
+G400894,Oberösterreich,Höhnhart,1065,867,452,245,125,39,1,0,0,0,0,0,5,0,0
+G400895,Oberösterreich,Jeging,421,362,182,129,22,21,2,0,0,0,0,0,6,0,0
+G400896,Oberösterreich,Kirchberg/Mattinghofen,759,651,401,102,110,30,4,0,0,0,0,0,4,0,0
+G400897,Oberösterreich,Lengau,3147,2542,971,1087,249,201,18,0,0,0,0,0,16,0,0
+G400898,Oberösterreich,Lochen,1738,1399,811,304,160,102,13,0,0,0,0,0,9,0,0
+G400899,Oberösterreich,Maria Schmolln,994,863,558,178,89,33,2,0,0,0,0,0,3,0,0
+G400900,Oberösterreich,Mattighofen,3371,2698,940,1181,328,206,26,0,0,0,0,0,17,0,0
+G400901,Oberösterreich,Mauerkirchen,1527,1199,436,458,204,88,10,0,0,0,0,0,3,0,0
+G400902,Oberösterreich,Mining,876,743,359,236,96,49,1,0,0,0,0,0,2,0,0
+G400903,Oberösterreich,Moosbach,645,534,284,101,112,29,6,0,0,0,0,0,2,0,0
+G400904,Oberösterreich,Moosdorf,1040,847,350,346,80,67,2,0,0,0,0,0,2,0,0
+G400905,Oberösterreich,Munderfing,1921,1616,726,608,129,131,18,0,0,0,0,0,4,0,0
+G400906,Oberösterreich,Neukirchen/Enknach,1551,1322,686,352,186,84,11,0,0,0,0,0,3,0,0
+G400907,Oberösterreich,Ostermiething,2074,1611,872,451,151,118,14,0,0,0,0,0,5,0,0
+G400908,Oberösterreich,Palting,627,525,328,107,50,30,7,0,0,0,0,0,3,0,0
+G400909,Oberösterreich,Perwang/Grabensee,527,441,277,89,35,36,1,0,0,0,0,0,3,0,0
+G400910,Oberösterreich,Pfaffstätt,666,527,256,153,78,34,4,0,0,0,0,0,2,0,0
+G400911,Oberösterreich,Pischelsdorf/Engelbach,1201,977,548,190,182,39,13,0,0,0,0,0,5,0,0
+G400912,Oberösterreich,Polling/Innkreis,698,616,343,163,84,19,4,0,0,0,0,0,3,0,0
+G400913,Oberösterreich,Rossbach,706,608,277,193,103,31,1,0,0,0,0,0,3,0,0
+G400914,Oberösterreich,Schalchen,2578,2103,811,834,230,189,29,0,0,0,0,0,10,0,0
+G400915,Oberösterreich,Schwand/Innkreis,647,559,361,116,63,17,1,0,0,0,0,0,1,0,0
+G400916,Oberösterreich,St. Georgen/Fillmannsbach,291,239,112,29,92,6,0,0,0,0,0,0,0,0,0
+G400917,Oberösterreich,St. Johann/Walde,1517,1290,566,542,110,64,3,0,0,0,0,0,5,0,0
+G400918,Oberösterreich,St. Pantaleon,2171,1793,690,773,160,135,19,0,0,0,0,0,16,0,0
+G400919,Oberösterreich,St. Peter/Hart,1681,1406,634,477,154,117,18,0,0,0,0,0,6,0,0
+G400920,Oberösterreich,St. Radegund,438,371,279,41,25,21,2,0,0,0,0,0,3,0,0
+G400921,Oberösterreich,St. Veit/Innkreis,297,274,156,79,31,7,1,0,0,0,0,0,0,0,0
+G400922,Oberösterreich,Tarsdorf,1384,1152,716,216,131,77,10,0,0,0,0,0,2,0,0
+G400923,Oberösterreich,Treubach,546,462,294,77,72,14,2,0,0,0,0,0,3,0,0
+G400924,Oberösterreich,Überackern,431,324,191,77,42,12,1,0,0,0,0,0,1,0,0
+G400925,Oberösterreich,Weng/Innkreis,1043,869,420,255,144,40,7,0,0,0,0,0,3,0,0
+G400926,Oberösterreich,Alkoven,3867,3337,1105,1611,330,257,22,0,0,0,0,0,12,0,0
+G400927,Oberösterreich,Aschach/Donau,1558,1397,484,603,180,118,8,0,0,0,0,0,4,0,0
+G400928,Oberösterreich,Eferding,2507,2156,852,821,254,190,30,0,0,0,0,0,9,0,0
+G400929,Oberösterreich,Fraham,1488,1349,485,577,165,104,11,0,0,0,0,0,7,0,0
+G400930,Oberösterreich,Haibach/Donau,978,854,419,277,66,79,5,0,0,0,0,0,8,0,0
+G400931,Oberösterreich,Hartkirchen,3006,2676,1344,865,276,168,15,0,0,0,0,0,8,0,0
+G400932,Oberösterreich,Hinzenbach,1423,1299,591,507,111,80,7,0,0,0,0,0,3,0,0
+G400933,Oberösterreich,Prambachkirchen,2056,1824,1025,521,140,127,6,0,0,0,0,0,5,0,0
+G400934,Oberösterreich,Pupping,1370,1226,560,409,154,89,13,0,0,0,0,0,1,0,0
+G400935,Oberösterreich,Scharten,1503,1328,508,473,207,127,7,0,0,0,0,0,6,0,0
+G400936,Oberösterreich,St. Marienkirchen/Polsenz,1636,1456,682,496,164,92,13,0,0,0,0,0,9,0,0
+G400937,Oberösterreich,Stroheim,1182,1040,692,205,79,50,5,0,0,0,0,0,9,0,0
+G400938,Oberösterreich,Bad Zell,1968,1760,977,436,134,193,13,0,0,0,0,0,7,0,0
+G400939,Oberösterreich,Freistadt,5428,4764,1964,1758,359,611,48,0,0,0,0,0,24,0,0
+G400940,Oberösterreich,Grünbach,1285,1165,661,308,113,67,11,0,0,0,0,0,5,0,0
+G400941,Oberösterreich,Gutau,1937,1742,918,570,123,124,4,0,0,0,0,0,3,0,0
+G400942,Oberösterreich,Hagenberg/Mühlkreis,1873,1660,644,654,159,176,17,0,0,0,0,0,10,0,0
+G400943,Oberösterreich,Hirschbach/Mühlkreis,869,800,453,215,50,77,4,0,0,0,0,0,1,0,0
+G400944,Oberösterreich,Kaltenberg,465,443,363,37,27,13,3,0,0,0,0,0,0,0,0
+G400945,Oberösterreich,Kefermarkt,1513,1383,703,488,89,89,10,0,0,0,0,0,4,0,0
+G400946,Oberösterreich,Königswiesen,2312,2060,1222,571,134,119,9,0,0,0,0,0,5,0,0
+G400947,Oberösterreich,Lasberg,2022,1805,1059,468,112,144,17,0,0,0,0,0,5,0,0
+G400948,Oberösterreich,Leopoldschlag,755,679,445,145,45,38,5,0,0,0,0,0,1,0,0
+G400949,Oberösterreich,Liebenau,1359,1226,716,403,60,41,4,0,0,0,0,0,2,0,0
+G400950,Oberösterreich,Neumarkt/Mühlkreis,2251,1988,1038,616,142,173,10,0,0,0,0,0,9,0,0
+G400951,Oberösterreich,Pierbach,715,603,378,151,41,29,2,0,0,0,0,0,2,0,0
+G400952,Oberösterreich,Pregarten,3615,3251,1352,1385,227,248,30,0,0,0,0,0,9,0,0
+G400953,Oberösterreich,Rainbach/Mühlkreis,2115,1878,1026,589,109,134,15,0,0,0,0,0,5,0,0
+G400954,Oberösterreich,Sandl,1089,967,402,451,43,54,7,0,0,0,0,0,10,0,0
+G400955,Oberösterreich,Schönau/Mühlkreis,1355,1265,780,337,80,61,4,0,0,0,0,0,3,0,0
+G400956,Oberösterreich,St. Leonhard/Freistadt,1097,1014,573,334,59,37,3,0,0,0,0,0,8,0,0
+G400957,Oberösterreich,St. Oswald/Freistadt,1922,1713,840,644,123,90,6,0,0,0,0,0,10,0,0
+G400958,Oberösterreich,Tragwein,2174,2024,929,847,106,130,8,0,0,0,0,0,4,0,0
+G400959,Oberösterreich,Unterweissenbach,1753,1538,946,399,110,70,8,0,0,0,0,0,5,0,0
+G400960,Oberösterreich,Unterweitersdorf,1264,1177,473,521,68,108,3,0,0,0,0,0,4,0,0
+G400961,Oberösterreich,Waldburg,1014,909,534,259,48,66,2,0,0,0,0,0,0,0,0
+G400962,Oberösterreich,Wartberg/Aist,2830,2540,932,1055,265,252,20,0,0,0,0,0,16,0,0
+G400963,Oberösterreich,Weitersfelden,815,742,465,201,30,40,2,0,0,0,0,0,4,0,0
+G400964,Oberösterreich,Windhaag/Freistadt,1255,1143,649,328,98,51,9,0,0,0,0,0,8,0,0
+G400965,Oberösterreich,Altmünster,7170,6067,2652,2184,534,597,68,0,0,0,0,0,32,0,0
+G400966,Oberösterreich,Bad Goisern,5635,4725,1266,2359,651,379,29,0,0,0,0,0,41,0,0
+G400967,Oberösterreich,Bad Ischl,10404,8284,3104,3217,968,837,99,0,0,0,0,0,59,0,0
+G400968,Oberösterreich,Ebensee,6403,5599,1724,2876,415,479,56,0,0,0,0,0,49,0,0
+G400969,Oberösterreich,Gmunden,9638,7881,3408,2541,851,967,79,0,0,0,0,0,35,0,0
+G400970,Oberösterreich,Gosau,1454,1240,393,687,77,72,4,0,0,0,0,0,7,0,0
+G400971,Oberösterreich,Grünau/Almtal,1605,1375,571,553,162,73,8,0,0,0,0,0,8,0,0
+G400972,Oberösterreich,Gschwandt,1770,1561,750,526,141,126,14,0,0,0,0,0,4,0,0
+G400973,Oberösterreich,Hallstatt,747,630,158,355,43,67,3,0,0,0,0,0,4,0,0
+G400974,Oberösterreich,Kirchham,1362,1162,715,232,118,81,12,0,0,0,0,0,4,0,0
+G400975,Oberösterreich,Laakirchen,6292,5474,1629,2848,491,450,23,0,0,0,0,0,33,0,0
+G400976,Oberösterreich,Obertraun,597,517,161,280,27,41,4,0,0,0,0,0,4,0,0
+G400977,Oberösterreich,Ohlsdorf,3321,2897,1111,1265,244,240,30,0,0,0,0,0,7,0,0
+G400978,Oberösterreich,Pinsdorf,2562,2254,801,1024,229,174,17,0,0,0,0,0,9,0,0
+G400979,Oberösterreich,Roitham,1472,1304,570,465,161,90,13,0,0,0,0,0,5,0,0
+G400980,Oberösterreich,Scharnstein,3366,2889,1083,1174,348,242,30,0,0,0,0,0,12,0,0
+G400981,Oberösterreich,St. Konrad,758,670,357,206,49,51,0,0,0,0,0,0,7,0,0
+G400982,Oberösterreich,St. Wolgang/Salzkammergut,2022,1660,819,537,181,96,21,0,0,0,0,0,6,0,0
+G400983,Oberösterreich,Traunkirchen,1330,1141,540,376,79,135,9,0,0,0,0,0,2,0,0
+G400984,Oberösterreich,Vorchdorf,5065,4356,1789,1628,555,333,32,0,0,0,0,0,19,0,0
+G400985,Oberösterreich,Aistersheim,568,492,267,122,67,31,4,0,0,0,0,0,1,0,0
+G400986,Oberösterreich,Bad Schallerbach,2544,2244,991,807,246,174,22,0,0,0,0,0,4,0,0
+G400987,Oberösterreich,Bruck-Waasen,1693,1480,913,343,131,78,10,0,0,0,0,0,5,0,0
+G400988,Oberösterreich,Eschenau/Hausruckkreis,831,717,478,116,78,34,3,0,0,0,0,0,8,0,0
+G400989,Oberösterreich,Gallspach,1775,1451,651,503,194,91,6,0,0,0,0,0,6,0,0
+G400990,Oberösterreich,Gaspoltshofen,2650,2214,1032,661,320,181,10,0,0,0,0,0,10,0,0
+G400991,Oberösterreich,Geboltskirchen,1017,870,377,320,100,67,5,0,0,0,0,0,1,0,0
+G400992,Oberösterreich,Grieskirchen,3454,2991,1425,931,323,267,38,0,0,0,0,0,7,0,0
+G400993,Oberösterreich,Haag/Hausruck,1496,1296,573,459,148,97,10,0,0,0,0,0,9,0,0
+G400994,Oberösterreich,Heiligenberg,510,469,348,33,63,21,3,0,0,0,0,0,1,0,0
+G400995,Oberösterreich,Hofkirchen/Trattnach,1053,899,493,239,113,45,3,0,0,0,0,0,6,0,0
+G400996,Oberösterreich,Kallham,1914,1669,813,511,227,93,15,0,0,0,0,0,10,0,0
+G400997,Oberösterreich,Kematen/Innbach,900,769,346,244,113,57,3,0,0,0,0,0,6,0,0
+G400998,Oberösterreich,Meggenhofen,900,801,503,161,68,61,6,0,0,0,0,0,2,0,0
+G400999,Oberösterreich,Michaelnbach,953,827,517,148,109,46,2,0,0,0,0,0,5,0,0
+G401000,Oberösterreich,Natternbach,1742,1520,790,495,136,81,8,0,0,0,0,0,10,0,0
+G401001,Oberösterreich,Neukirchen/Walde,1237,1097,666,222,114,71,13,0,0,0,0,0,11,0,0
+G401002,Oberösterreich,Neumarkt/Hausruckkreis,1065,909,372,336,146,47,4,0,0,0,0,0,4,0,0
+G401003,Oberösterreich,Peuerbach,1644,1343,728,330,155,121,5,0,0,0,0,0,4,0,0
+G401004,Oberösterreich,Pötting,399,363,266,64,18,15,0,0,0,0,0,0,0,0,0
+G401005,Oberösterreich,Pollham,654,568,360,107,59,36,5,0,0,0,0,0,1,0,0
+G401006,Oberösterreich,Pram,1316,1086,532,275,183,85,9,0,0,0,0,0,2,0,0
+G401007,Oberösterreich,Rottenbach,755,683,328,183,123,38,8,0,0,0,0,0,3,0,0
+G401008,Oberösterreich,Schlüsslberg,2208,1923,740,809,203,141,26,0,0,0,0,0,4,0,0
+G401009,Oberösterreich,St. Agatha,1576,1405,916,324,100,55,7,0,0,0,0,0,3,0,0
+G401010,Oberösterreich,St. Georgen/Grieskirchen,741,647,342,183,61,56,2,0,0,0,0,0,3,0,0
+G401011,Oberösterreich,St. Thomas,316,297,198,45,30,20,2,0,0,0,0,0,2,0,0
+G401012,Oberösterreich,Steegen,835,700,414,184,49,45,2,0,0,0,0,0,6,0,0
+G401013,Oberösterreich,Taufkirchen/Trattnach,1492,1254,637,329,196,72,9,0,0,0,0,0,11,0,0
+G401014,Oberösterreich,Tollet,632,570,277,187,40,59,2,0,0,0,0,0,5,0,0
+G401015,Oberösterreich,Waizenkirchen,2762,2459,1418,602,235,190,5,0,0,0,0,0,9,0,0
+G401016,Oberösterreich,Wallern/Trattnach,2197,1947,817,712,249,151,11,0,0,0,0,0,7,0,0
+G401017,Oberösterreich,Weibern,1122,946,524,233,91,80,11,0,0,0,0,0,7,0,0
+G401018,Oberösterreich,Wendling,581,511,313,80,83,31,1,0,0,0,0,0,3,0,0
+G401019,Oberösterreich,Edlbach,458,412,231,122,38,19,1,0,0,0,0,0,1,0,0
+G401020,Oberösterreich,Grünburg,2699,2340,1010,940,245,128,14,0,0,0,0,0,3,0,0
+G401021,Oberösterreich,Hinterstoder,786,601,315,139,106,38,3,0,0,0,0,0,0,0,0
+G401022,Oberösterreich,Inzersdorf/Kremstal,1304,1115,579,308,134,87,2,0,0,0,0,0,5,0,0
+G401023,Oberösterreich,Kirchdorf/Krems,2975,2598,977,1038,267,281,28,0,0,0,0,0,7,0,0
+G401024,Oberösterreich,Klaus/Pyhrnbahn,844,716,228,366,81,33,6,0,0,0,0,0,2,0,0
+G401025,Oberösterreich,Kremsmünster,4483,3792,1936,1087,436,277,40,0,0,0,0,0,16,0,0
+G401026,Oberösterreich,Micheldorf/Oberöster.,4107,3534,1201,1586,382,324,24,0,0,0,0,0,17,0,0
+G401027,Oberösterreich,Molln,2657,2330,909,1008,249,149,10,0,0,0,0,0,5,0,0
+G401028,Oberösterreich,Nussbach,1626,1386,821,369,100,85,8,0,0,0,0,0,3,0,0
+G401029,Oberösterreich,Oberschlierbach,335,293,147,103,16,27,0,0,0,0,0,0,0,0,0
+G401030,Oberösterreich,Pettenbach,3276,2799,1293,867,367,229,19,0,0,0,0,0,24,0,0
+G401031,Oberösterreich,Ried/Traunkreis,1818,1570,870,427,178,84,6,0,0,0,0,0,5,0,0
+G401032,Oberösterreich,Rosenau/Hengstpass,534,451,147,251,37,13,0,0,0,0,0,0,3,0,0
+G401033,Oberösterreich,Rossleithen,1335,1163,491,453,130,82,5,0,0,0,0,0,2,0,0
+G401034,Oberösterreich,Schlierbach,1943,1668,791,491,154,215,12,0,0,0,0,0,5,0,0
+G401035,Oberösterreich,Spital/Pyhrn,1694,1493,640,623,172,47,8,0,0,0,0,0,3,0,0
+G401036,Oberösterreich,St. Pankraz,269,235,78,102,51,2,0,0,0,0,0,0,2,0,0
+G401037,Oberösterreich,Steinbach/Steyr,1505,1349,722,449,94,74,4,0,0,0,0,0,6,0,0
+G401038,Oberösterreich,Steinbach/Ziehberg,632,537,286,140,75,32,2,0,0,0,0,0,2,0,0
+G401039,Oberösterreich,Vorderstoder,613,491,277,129,64,19,2,0,0,0,0,0,0,0,0
+G401040,Oberösterreich,Wartberg/Krems,2106,1804,1009,464,192,119,10,0,0,0,0,0,10,0,0
+G401041,Oberösterreich,Windischgarsten,1731,1443,624,573,159,74,5,0,0,0,0,0,8,0,0
+G401042,Oberösterreich,Allhaming,737,670,342,217,52,43,12,0,0,0,0,0,4,0,0
+G401043,Oberösterreich,Ansfelden,10520,8955,2405,4527,1140,724,109,0,0,0,0,0,50,0,0
+G401044,Oberösterreich,Asten,4365,3689,1043,1913,374,291,47,0,0,0,0,0,21,0,0
+G401045,Oberösterreich,Eggendorf/Traunkreis,527,462,228,154,43,29,5,0,0,0,0,0,3,0,0
+G401046,Oberösterreich,Enns,7501,6413,2095,3012,614,617,60,0,0,0,0,0,15,0,0
+G401047,Oberösterreich,Hargelsberg,836,757,372,282,55,43,3,0,0,0,0,0,2,0,0
+G401048,Oberösterreich,Hörsching,4039,3565,1328,1470,421,280,41,0,0,0,0,0,25,0,0
+G401049,Oberösterreich,Hofkirchen/Traunkreis,1047,925,427,326,80,83,5,0,0,0,0,0,4,0,0
+G401050,Oberösterreich,Kematen/Krems,1544,1355,634,517,115,74,14,0,0,0,0,0,1,0,0
+G401051,Oberösterreich,Kirchberg-Thening,1650,1475,440,711,171,136,14,0,0,0,0,0,3,0,0
+G401052,Oberösterreich,Kronstorf,2192,1965,717,892,210,128,15,0,0,0,0,0,3,0,0
+G401053,Oberösterreich,Leonding,16502,13980,4911,5876,1345,1658,144,0,0,0,0,0,46,0,0
+G401054,Oberösterreich,Markt St. Florian,4249,3746,1714,1326,277,388,32,0,0,0,0,0,9,0,0
+G401055,Oberösterreich,Neuhofen/Krems,3990,3444,1383,1328,281,397,41,0,0,0,0,0,14,0,0
+G401056,Oberösterreich,Niederneukirchen,1322,1208,599,407,84,100,11,0,0,0,0,0,7,0,0
+G401057,Oberösterreich,Oftering,1405,1257,452,576,141,75,9,0,0,0,0,0,4,0,0
+G401058,Oberösterreich,Pasching,4665,3981,1244,1894,430,363,43,0,0,0,0,0,7,0,0
+G401059,Oberösterreich,Piberbach,1241,1105,449,470,103,68,9,0,0,0,0,0,6,0,0
+G401060,Oberösterreich,Pucking,2538,2231,870,915,241,179,19,0,0,0,0,0,7,0,0
+G401061,Oberösterreich,St. Marien,3073,2744,1126,1142,199,241,21,0,0,0,0,0,15,0,0
+G401062,Oberösterreich,Traun,16124,13293,3923,6571,1437,1135,155,0,0,0,0,0,72,0,0
+G401063,Oberösterreich,Wilhering,3945,3474,1515,1177,301,421,47,0,0,0,0,0,13,0,0
+G401064,Oberösterreich,Allerheiligen/Mühlkreis,842,792,422,272,50,42,5,0,0,0,0,0,1,0,0
+G401065,Oberösterreich,Arbing,949,884,459,279,68,74,4,0,0,0,0,0,0,0,0
+G401066,Oberösterreich,Bad Kreuzen,1530,1410,1070,177,99,46,14,0,0,0,0,0,4,0,0
+G401067,Oberösterreich,Baumgartenberg,1067,990,562,272,93,54,8,0,0,0,0,0,1,0,0
+G401068,Oberösterreich,Dimbach,795,712,414,214,45,33,5,0,0,0,0,0,1,0,0
+G401069,Oberösterreich,Grein,2328,1990,884,794,164,138,9,0,0,0,0,0,1,0,0
+G401070,Oberösterreich,Katsdorf,1997,1807,743,787,101,163,9,0,0,0,0,0,4,0,0
+G401071,Oberösterreich,Klam,574,501,281,118,80,19,2,0,0,0,0,0,1,0,0
+G401072,Oberösterreich,Langenstein,1890,1711,476,999,101,108,13,0,0,0,0,0,14,0,0
+G401073,Oberösterreich,Luftenberg/Donau,2843,2584,732,1375,232,212,24,0,0,0,0,0,9,0,0
+G401074,Oberösterreich,Mauthausen,3506,3073,915,1668,218,246,17,0,0,0,0,0,9,0,0
+G401075,Oberösterreich,Mitterkirchen/Machland,1311,1151,624,380,79,64,4,0,0,0,0,0,0,0,0
+G401076,Oberösterreich,Münzbach,1188,1061,713,218,83,37,5,0,0,0,0,0,5,0,0
+G401077,Oberösterreich,Naarn/Machlande,2451,2213,1070,862,143,120,12,0,0,0,0,0,6,0,0
+G401078,Oberösterreich,Pabneukirchen,1228,1095,733,236,73,43,6,0,0,0,0,0,4,0,0
+G401079,Oberösterreich,Perg,5107,4505,1996,1660,376,426,31,0,0,0,0,0,16,0,0
+G401080,Oberösterreich,Rechberg,576,519,363,114,16,26,0,0,0,0,0,0,0,0,0
+G401081,Oberösterreich,Ried/Riedmark,2784,2526,1026,1163,120,192,16,0,0,0,0,0,9,0,0
+G401082,Oberösterreich,Saxen,1291,1211,528,376,228,68,11,0,0,0,0,0,0,0,0
+G401083,Oberösterreich,Schwertberg,3731,3309,1066,1703,232,275,18,0,0,0,0,0,15,0,0
+G401084,Oberösterreich,St. Georgen/Gusen,2693,2421,768,1280,145,200,18,0,0,0,0,0,10,0,0
+G401085,Oberösterreich,St. Georgen/Walde,1606,1430,710,574,84,56,3,0,0,0,0,0,3,0,0
+G401086,Oberösterreich,St. Nikola/Donau,603,527,293,185,19,27,1,0,0,0,0,0,2,0,0
+G401087,Oberösterreich,St. Thomas/Blasenstein,650,568,407,111,29,18,3,0,0,0,0,0,0,0,0
+G401088,Oberösterreich,Waldhausen/Strudengau,2084,1900,914,741,109,121,10,0,0,0,0,0,5,0,0
+G401089,Oberösterreich,Windhaag/Perg,930,857,538,204,58,54,1,0,0,0,0,0,2,0,0
+G401090,Oberösterreich,Andrichsfurt,549,439,269,67,83,15,2,0,0,0,0,0,3,0,0
+G401091,Oberösterreich,Antiesenhofen,769,676,297,240,98,39,2,0,0,0,0,0,0,0,0
+G401092,Oberösterreich,Aurolzmünster,2071,1652,697,543,301,97,11,0,0,0,0,0,3,0,0
+G401093,Oberösterreich,Eberschwang,2521,2204,814,867,348,156,11,0,0,0,0,0,8,0,0
+G401094,Oberösterreich,Eitzing,526,455,263,107,63,17,3,0,0,0,0,0,2,0,0
+G401095,Oberösterreich,Geiersberg,392,340,187,87,41,21,3,0,0,0,0,0,1,0,0
+G401096,Oberösterreich,Geinberg,953,810,363,198,189,50,6,0,0,0,0,0,4,0,0
+G401097,Oberösterreich,Gurten,855,737,387,183,109,48,8,0,0,0,0,0,2,0,0
+G401098,Oberösterreich,Hohenzell,1507,1278,780,256,127,101,13,0,0,0,0,0,1,0,0
+G401099,Oberösterreich,Kirchdorf/Inn,462,402,245,89,48,20,0,0,0,0,0,0,0,0,0
+G401100,Oberösterreich,Kirchheim/Innkreis,507,435,254,91,66,20,2,0,0,0,0,0,2,0,0
+G401101,Oberösterreich,Lambrechten,969,846,511,140,151,39,2,0,0,0,0,0,3,0,0
+G401102,Oberösterreich,Lohnsburg/Kobernausserw.,1720,1459,765,302,297,78,12,0,0,0,0,0,5,0,0
+G401103,Oberösterreich,Mehrnbach,1745,1446,735,343,259,92,10,0,0,0,0,0,7,0,0
+G401104,Oberösterreich,Mettmach,1849,1523,701,460,271,72,3,0,0,0,0,0,16,0,0
+G401105,Oberösterreich,Mörschwang,225,205,145,27,14,15,2,0,0,0,0,0,2,0,0
+G401106,Oberösterreich,Mühlheim/Inn,501,447,195,156,59,33,3,0,0,0,0,0,1,0,0
+G401107,Oberösterreich,Neuhofen/Innkreis,1516,1317,632,398,150,124,8,0,0,0,0,0,5,0,0
+G401108,Oberösterreich,Obernberg/Inn,1247,940,435,269,157,63,9,0,0,0,0,0,7,0,0
+G401109,Oberösterreich,Ort/Innkreis,870,754,399,158,150,34,10,0,0,0,0,0,3,0,0
+G401110,Oberösterreich,Pattigham,631,535,332,106,52,38,1,0,0,0,0,0,6,0,0
+G401111,Oberösterreich,Peterskirchen,519,465,321,47,58,35,2,0,0,0,0,0,2,0,0
+G401112,Oberösterreich,Pramet,732,629,282,193,112,35,5,0,0,0,0,0,2,0,0
+G401113,Oberösterreich,Reichersberg,1011,868,460,231,113,53,7,0,0,0,0,0,4,0,0
+G401114,Oberösterreich,Ried/Innkreis,8308,6712,2761,1989,1107,763,54,0,0,0,0,0,38,0,0
+G401115,Oberösterreich,Schildorn,737,630,320,208,56,41,2,0,0,0,0,0,3,0,0
+G401116,Oberösterreich,Senftenbach,525,460,260,101,68,31,0,0,0,0,0,0,0,0,0
+G401117,Oberösterreich,St. Georgen/Obernberg/Inn,431,378,271,49,28,26,3,0,0,0,0,0,1,0,0
+G401118,Oberösterreich,St. Marienkirchen/Hausruck,511,458,297,51,81,20,6,0,0,0,0,0,3,0,0
+G401119,Oberösterreich,St. Martin/Innkreis,1146,933,444,250,182,53,3,0,0,0,0,0,1,0,0
+G401120,Oberösterreich,Taiskirchen/Innkreis,1753,1522,912,332,155,108,7,0,0,0,0,0,8,0,0
+G401121,Oberösterreich,Tumeltsham,1034,909,504,177,132,87,4,0,0,0,0,0,5,0,0
+G401122,Oberösterreich,Utzenaich,1051,911,483,235,130,54,2,0,0,0,0,0,7,0,0
+G401123,Oberösterreich,Waldzell,1556,1336,647,429,185,67,3,0,0,0,0,0,5,0,0
+G401124,Oberösterreich,Weilbach,465,416,261,81,57,16,1,0,0,0,0,0,0,0,0
+G401125,Oberösterreich,Wippenham,425,376,184,133,34,20,2,0,0,0,0,0,3,0,0
+G401126,Oberösterreich,Afiesl,304,280,172,75,16,13,2,0,0,0,0,0,2,0,0
+G401127,Oberösterreich,Ahorn,370,330,189,73,36,19,3,0,0,0,0,0,10,0,0
+G401128,Oberösterreich,Aigen/Mühlkreis,1453,1205,648,347,100,95,10,0,0,0,0,0,5,0,0
+G401129,Oberösterreich,Altenfelden,1618,1359,711,354,174,110,7,0,0,0,0,0,3,0,0
+G401130,Oberösterreich,Arnreit,793,722,507,114,61,34,4,0,0,0,0,0,2,0,0
+G401131,Oberösterreich,Atzesberg,346,311,243,29,20,14,2,0,0,0,0,0,3,0,0
+G401132,Oberösterreich,Auberg,389,347,216,64,42,23,2,0,0,0,0,0,0,0,0
+G401133,Oberösterreich,Berg/Rohrbach,1966,1681,1002,400,112,153,11,0,0,0,0,0,3,0,0
+G401134,Oberösterreich,Haslach/Mühl,1987,1673,746,636,118,164,7,0,0,0,0,0,2,0,0
+G401135,Oberösterreich,Helfenberg,760,675,419,157,49,37,4,0,0,0,0,0,9,0,0
+G401136,Oberösterreich,Hörbich,302,269,201,34,25,7,2,0,0,0,0,0,0,0,0
+G401137,Oberösterreich,Hofkirchen/Mühlkreis,1077,909,568,202,50,77,2,0,0,0,0,0,10,0,0
+G401138,Oberösterreich,Julbach,1199,1034,528,376,72,45,5,0,0,0,0,0,8,0,0
+G401139,Oberösterreich,Kirchberg/Donau,818,722,382,223,66,37,8,0,0,0,0,0,6,0,0
+G401140,Oberösterreich,Klaffer/Hochficht,994,867,371,357,92,42,2,0,0,0,0,0,3,0,0
+G401141,Oberösterreich,Kleinzell/Mühlkreis,1064,921,465,320,73,53,6,0,0,0,0,0,4,0,0
+G401142,Oberösterreich,Kollerschlag,1078,936,613,212,73,36,0,0,0,0,0,0,2,0,0
+G401143,Oberösterreich,Lembach/Mühlkreis,1147,966,540,248,87,82,4,0,0,0,0,0,5,0,0
+G401144,Oberösterreich,Lichtenau/Mühlkreis,416,368,236,87,29,12,4,0,0,0,0,0,0,0,0
+G401145,Oberösterreich,Nebelberg,454,422,302,82,24,14,0,0,0,0,0,0,0,0,0
+G401146,Oberösterreich,Neufelden,907,763,438,198,55,68,2,0,0,0,0,0,2,0,0
+G401147,Oberösterreich,Neustift/Mühlkreis,1060,945,648,193,63,38,2,0,0,0,0,0,1,0,0
+G401148,Oberösterreich,Niederkappel,770,683,470,138,47,20,3,0,0,0,0,0,5,0,0
+G401149,Oberösterreich,Niederwaldkirchen,1305,1153,742,239,89,73,8,0,0,0,0,0,2,0,0
+G401150,Oberösterreich,Oberkappel,508,407,282,82,24,16,2,0,0,0,0,0,1,0,0
+G401151,Oberösterreich,Öpping,1181,1027,637,252,61,69,6,0,0,0,0,0,2,0,0
+G401152,Oberösterreich,Peilstein/Mühlviertel,1202,1076,674,269,83,44,5,0,0,0,0,0,1,0,0
+G401153,Oberösterreich,Pfarrkirchen/Mühlkreis,1072,910,635,153,62,50,3,0,0,0,0,0,7,0,0
+G401154,Oberösterreich,Putzleinsdorf,1116,933,644,159,85,38,2,0,0,0,0,0,5,0,0
+G401155,Oberösterreich,Rohrbach/Oberösterreich,1741,1599,925,371,98,189,15,0,0,0,0,0,1,0,0
+G401156,Oberösterreich,Sarleinsbach,1664,1482,1045,229,124,76,5,0,0,0,0,0,3,0,0
+G401157,Oberösterreich,Schlägl,1036,891,488,278,55,63,3,0,0,0,0,0,4,0,0
+G401158,Oberösterreich,Schönegg,401,376,227,117,15,14,1,0,0,0,0,0,2,0,0
+G401159,Oberösterreich,Schwarzenberg/Böhmerwald,493,416,255,100,43,15,0,0,0,0,0,0,3,0,0
+G401160,Oberösterreich,St. Johann/Wimberg,741,660,419,148,63,29,0,0,0,0,0,0,1,0,0
+G401161,Oberösterreich,St. Martin/Mühlkreis,2534,2238,1186,631,176,219,22,0,0,0,0,0,4,0,0
+G401162,Oberösterreich,St. Oswald/Haslach,413,379,213,110,29,27,0,0,0,0,0,0,0,0,0
+G401163,Oberösterreich,St. Peter/Wimberg,1268,1118,798,188,67,60,5,0,0,0,0,0,0,0,0
+G401164,Oberösterreich,St. Stefan/Walde,615,559,347,125,36,42,2,0,0,0,0,0,7,0,0
+G401165,Oberösterreich,St. Ulrich/Mühlkreis,439,401,286,59,19,34,3,0,0,0,0,0,0,0,0
+G401166,Oberösterreich,St. Veit/Mühlkreis,876,758,459,177,70,45,5,0,0,0,0,0,2,0,0
+G401167,Oberösterreich,Ulrichsberg,2276,1948,1036,546,195,143,6,0,0,0,0,0,22,0,0
+G401168,Oberösterreich,Altschwendt,495,446,256,92,69,26,2,0,0,0,0,0,1,0,0
+G401169,Oberösterreich,Andorf,3594,3048,1411,1009,451,147,15,0,0,0,0,0,15,0,0
+G401170,Oberösterreich,Brunnenthal,1417,1215,589,339,182,92,7,0,0,0,0,0,6,0,0
+G401171,Oberösterreich,Diersbach,1216,1037,569,224,172,59,7,0,0,0,0,0,6,0,0
+G401172,Oberösterreich,Dorf/Pram,717,639,396,149,59,33,0,0,0,0,0,0,2,0,0
+G401173,Oberösterreich,Eggerding,967,826,491,164,126,40,3,0,0,0,0,0,2,0,0
+G401174,Oberösterreich,Engelhartszell,850,696,405,153,87,46,1,0,0,0,0,0,4,0,0
+G401175,Oberösterreich,Enzenkirchen,1296,1113,532,359,186,31,3,0,0,0,0,0,2,0,0
+G401176,Oberösterreich,Esternberg,2015,1709,1077,263,282,73,8,0,0,0,0,0,6,0,0
+G401177,Oberösterreich,Freinberg,996,816,458,239,85,26,4,0,0,0,0,0,4,0,0
+G401178,Oberösterreich,Kopfing/Innkreis,1537,1296,701,313,196,61,12,0,0,0,0,0,13,0,0
+G401179,Oberösterreich,Mayrhof,193,176,142,15,11,7,0,0,0,0,0,0,1,0,0
+G401180,Oberösterreich,Münzkirchen,1892,1605,911,358,224,97,7,0,0,0,0,0,8,0,0
+G401181,Oberösterreich,Raab,1716,1451,734,301,289,113,8,0,0,0,0,0,6,0,0
+G401182,Oberösterreich,Rainbach/Innkreis,1121,988,577,235,125,43,5,0,0,0,0,0,3,0,0
+G401183,Oberösterreich,Riedau,1453,1249,519,453,167,96,12,0,0,0,0,0,2,0,0
+G401184,Oberösterreich,Schärding,3920,3196,1247,1171,435,311,25,0,0,0,0,0,7,0,0
+G401185,Oberösterreich,Schardenberg,1619,1379,904,249,150,66,7,0,0,0,0,0,3,0,0
+G401186,Oberösterreich,Sigharting,568,508,291,113,75,25,3,0,0,0,0,0,1,0,0
+G401187,Oberösterreich,St. Ägidi,1230,1108,766,161,120,50,9,0,0,0,0,0,2,0,0
+G401188,Oberösterreich,St. Florian/Inn,2208,1904,819,713,219,128,16,0,0,0,0,0,9,0,0
+G401189,Oberösterreich,St. Marienkrchen/Schärd.,1349,1154,652,216,208,69,6,0,0,0,0,0,3,0,0
+G401190,Oberösterreich,St. Roman,1268,1129,798,133,137,43,8,0,0,0,0,0,10,0,0
+G401191,Oberösterreich,St. Willibald,847,744,355,217,140,25,6,0,0,0,0,0,1,0,0
+G401192,Oberösterreich,Suben,869,770,396,209,111,43,8,0,0,0,0,0,3,0,0
+G401193,Oberösterreich,Taufkirchen/Pram,2110,1851,824,670,237,107,6,0,0,0,0,0,7,0,0
+G401194,Oberösterreich,Vichtenstein,463,405,243,68,68,19,1,0,0,0,0,0,6,0,0
+G401195,Oberösterreich,Waldkirchen/Wesen,992,876,514,208,109,37,8,0,0,0,0,0,0,0,0
+G401196,Oberösterreich,Wernstein/Inn,1190,1021,531,313,118,49,6,0,0,0,0,0,4,0,0
+G401197,Oberösterreich,Zell/Pram,1443,1210,722,246,132,97,10,0,0,0,0,0,3,0,0
+G401198,Oberösterreich,Adlwang,1117,980,538,217,136,70,7,0,0,0,0,0,12,0,0
+G401199,Oberösterreich,Aschach/Steyr,1549,1361,687,418,109,128,9,0,0,0,0,0,10,0,0
+G401200,Oberösterreich,Bad Hall,3479,2877,1225,1035,349,237,20,0,0,0,0,0,11,0,0
+G401201,Oberösterreich,Dietach,1841,1629,762,572,122,144,20,0,0,0,0,0,9,0,0
+G401202,Oberösterreich,Gaflenz,1352,1211,651,390,93,73,4,0,0,0,0,0,0,0,0
+G401203,Oberösterreich,Garsten,4705,4175,1867,1476,340,437,36,0,0,0,0,0,19,0,0
+G401204,Oberösterreich,Grossraming,2127,1945,905,724,151,146,14,0,0,0,0,0,5,0,0
+G401205,Oberösterreich,Laussa,959,843,449,231,91,62,6,0,0,0,0,0,4,0,0
+G401206,Oberösterreich,Losenstein,1324,1159,501,456,105,83,8,0,0,0,0,0,6,0,0
+G401207,Oberösterreich,Maria Neustift,1150,1048,713,215,71,43,3,0,0,0,0,0,3,0,0
+G401208,Oberösterreich,Pfarrkirchen/Bad Hall,1552,1355,587,500,156,99,10,0,0,0,0,0,3,0,0
+G401209,Oberösterreich,Reichraming,1436,1316,344,785,102,75,6,0,0,0,0,0,4,0,0
+G401210,Oberösterreich,Rohr/Kremstal,850,758,405,234,69,46,4,0,0,0,0,0,0,0,0
+G401211,Oberösterreich,Schiedlberg,917,807,518,203,51,30,1,0,0,0,0,0,4,0,0
+G401212,Oberösterreich,Sierning,6499,5787,2133,2717,512,355,46,0,0,0,0,0,24,0,0
+G401213,Oberösterreich,St. Ulrich/Steyr,2286,2046,1080,587,156,191,26,0,0,0,0,0,6,0,0
+G401214,Oberösterreich,Ternberg,2498,2225,1088,741,211,166,13,0,0,0,0,0,6,0,0
+G401215,Oberösterreich,Waldneukirchen,1589,1414,780,377,168,71,10,0,0,0,0,0,8,0,0
+G401216,Oberösterreich,Weyer Land,1805,1626,601,795,118,97,13,0,0,0,0,0,2,0,0
+G401217,Oberösterreich,Weyer Markt,1789,1522,562,688,119,131,15,0,0,0,0,0,7,0,0
+G401218,Oberösterreich,Wolfern,2162,1944,991,640,163,128,13,0,0,0,0,0,9,0,0
+G401219,Oberösterreich,Alberndorf/Riedmark,2629,2319,1229,668,185,223,9,0,0,0,0,0,5,0,0
+G401220,Oberösterreich,Altenberg/Linz,3048,2706,1601,631,183,267,19,0,0,0,0,0,5,0,0
+G401221,Oberösterreich,Bad Leonfelden,2869,2499,1554,548,170,202,15,0,0,0,0,0,10,0,0
+G401222,Oberösterreich,Eidenberg,1321,1183,768,253,64,85,9,0,0,0,0,0,4,0,0
+G401223,Oberösterreich,Engerwitzdorf,5740,4905,2096,1801,401,548,45,0,0,0,0,0,14,0,0
+G401224,Oberösterreich,Feldkirchen/Donau,3813,3408,1503,1241,339,273,30,0,0,0,0,0,22,0,0
+G401225,Oberösterreich,Gallneukirchen,4436,3856,1485,1370,241,702,39,0,0,0,0,0,19,0,0
+G401226,Oberösterreich,Goldwörth,652,579,291,187,36,57,4,0,0,0,0,0,4,0,0
+G401227,Oberösterreich,Gramastetten,3485,3092,1679,770,227,368,36,0,0,0,0,0,12,0,0
+G401228,Oberösterreich,Haibach/Mühlkreis,589,530,285,160,37,43,4,0,0,0,0,0,1,0,0
+G401229,Oberösterreich,Hellmonsödt,1534,1342,623,415,130,148,16,0,0,0,0,0,10,0,0
+G401230,Oberösterreich,Herzogsdorf,1742,1539,953,359,133,76,14,0,0,0,0,0,4,0,0
+G401231,Oberösterreich,Kirchschlag/Linz,1422,1226,643,335,91,138,15,0,0,0,0,0,4,0,0
+G401232,Oberösterreich,Lichtenberg,1812,1630,805,481,112,213,16,0,0,0,0,0,3,0,0
+G401233,Oberösterreich,Oberneukirchen,2277,1977,1094,492,171,192,18,0,0,0,0,0,10,0,0
+G401234,Oberösterreich,Ottenschlag/Mühlkreis,361,322,189,103,20,9,0,0,0,0,0,0,1,0,0
+G401235,Oberösterreich,Ottensheim,3228,2835,1213,884,217,477,33,0,0,0,0,0,11,0,0
+G401236,Oberösterreich,Puchenau,3630,3061,1199,964,300,552,33,0,0,0,0,0,13,0,0
+G401237,Oberösterreich,Reichenau/Mühlkreis,827,729,395,203,61,58,8,0,0,0,0,0,4,0,0
+G401238,Oberösterreich,Reichenthal,1028,926,555,250,56,55,4,0,0,0,0,0,6,0,0
+G401239,Oberösterreich,Schenkenfelden,1113,986,563,237,94,74,9,0,0,0,0,0,9,0,0
+G401240,Oberösterreich,Sonnberg/Mühlkreis,572,505,294,137,36,29,4,0,0,0,0,0,5,0,0
+G401241,Oberösterreich,St. Gotthard/Mühlkreis,991,876,422,277,76,87,10,0,0,0,0,0,4,0,0
+G401242,Oberösterreich,Steyregg,3714,3263,1130,1497,273,330,25,0,0,0,0,0,8,0,0
+G401243,Oberösterreich,Vorderweissenbach,1508,1349,921,245,86,78,9,0,0,0,0,0,10,0,0
+G401244,Oberösterreich,Walding,2821,2505,1067,999,146,278,12,0,0,0,0,0,3,0,0
+G401245,Oberösterreich,Zwettl/Rodl,1284,1112,640,253,69,128,11,0,0,0,0,0,11,0,0
+G401246,Oberösterreich,Ampflwang/Hausruckwald,2728,2414,565,1444,235,139,15,0,0,0,0,0,16,0,0
+G401247,Oberösterreich,Attersee,1134,923,463,282,87,80,8,0,0,0,0,0,3,0,0
+G401248,Oberösterreich,Attnang-Puchheim,6069,4949,1446,2403,532,492,42,0,0,0,0,0,34,0,0
+G401249,Oberösterreich,Atzbach,846,750,446,147,94,53,5,0,0,0,0,0,5,0,0
+G401250,Oberösterreich,Aurach Am Hongar,1105,978,398,416,85,71,7,0,0,0,0,0,1,0,0
+G401251,Oberösterreich,Berg/Attergau,713,633,450,92,64,22,4,0,0,0,0,0,1,0,0
+G401252,Oberösterreich,Desselbrunn,1144,1039,475,387,93,70,5,0,0,0,0,0,9,0,0
+G401253,Oberösterreich,Fornach,612,552,359,82,74,28,4,0,0,0,0,0,5,0,0
+G401254,Oberösterreich,Frankenburg/Hausruck,3670,3138,1274,1247,358,215,25,0,0,0,0,0,19,0,0
+G401255,Oberösterreich,Frankenmarkt,2527,2097,990,691,209,166,30,0,0,0,0,0,11,0,0
+G401256,Oberösterreich,Gampern,1829,1575,859,425,122,151,13,0,0,0,0,0,5,0,0
+G401257,Oberösterreich,Innerschwand,738,625,444,90,35,44,8,0,0,0,0,0,4,0,0
+G401258,Oberösterreich,Lenzig,3805,3192,657,1852,373,260,36,0,0,0,0,0,14,0,0
+G401259,Oberösterreich,Manning,609,543,294,162,35,43,9,0,0,0,0,0,0,0,0
+G401260,Oberösterreich,Mondsee,2179,1766,878,399,265,184,31,0,0,0,0,0,9,0,0
+G401261,Oberösterreich,Neukirchen/Vöckla,1868,1590,765,505,164,137,13,0,0,0,0,0,6,0,0
+G401262,Oberösterreich,Niederthalheim,768,689,401,137,102,41,6,0,0,0,0,0,2,0,0
+G401263,Oberösterreich,Nussdorf/Attersee,773,628,345,129,113,34,5,0,0,0,0,0,2,0,0
+G401264,Oberösterreich,Oberhofen/Irrsee,963,823,457,228,77,57,3,0,0,0,0,0,1,0,0
+G401265,Oberösterreich,Oberndorf/Schwanenstadt,1032,902,393,289,123,89,5,0,0,0,0,0,3,0,0
+G401266,Oberösterreich,Oberwang,1107,980,751,114,77,29,6,0,0,0,0,0,3,0,0
+G401267,Oberösterreich,Ottnang/Hausruck,2804,2446,990,1033,251,148,16,0,0,0,0,0,8,0,0
+G401268,Oberösterreich,Pfaffing,1007,865,411,290,75,75,7,0,0,0,0,0,7,0,0
+G401269,Oberösterreich,Pilsbach,443,406,226,119,30,30,1,0,0,0,0,0,0,0,0
+G401270,Oberösterreich,Pitzenberg,359,313,155,82,43,28,2,0,0,0,0,0,3,0,0
+G401271,Oberösterreich,Pöndorf,1655,1420,725,439,160,80,11,0,0,0,0,0,5,0,0
+G401272,Oberösterreich,Puchkirchen/Trattberg,650,577,319,161,24,69,4,0,0,0,0,0,0,0,0
+G401273,Oberösterreich,Pühret,433,388,219,87,40,36,3,0,0,0,0,0,3,0,0
+G401274,Oberösterreich,Redleiten,325,279,136,97,34,11,0,0,0,0,0,0,1,0,0
+G401275,Oberösterreich,Redlham,974,826,364,300,78,73,6,0,0,0,0,0,5,0,0
+G401276,Oberösterreich,Regau,4067,3491,1356,1302,462,309,49,0,0,0,0,0,13,0,0
+G401277,Oberösterreich,Rüstorf,1420,1202,435,480,148,118,10,0,0,0,0,0,11,0,0
+G401278,Oberösterreich,Rutzenham,176,162,102,15,18,25,1,0,0,0,0,0,1,0,0
+G401279,Oberösterreich,Schlatt,942,796,370,254,92,69,6,0,0,0,0,0,5,0,0
+G401280,Oberösterreich,Schörfling/Attersee,2345,1926,704,718,269,197,20,0,0,0,0,0,18,0,0
+G401281,Oberösterreich,Schwanenstadt,2855,2361,866,871,309,274,31,0,0,0,0,0,10,0,0
+G401282,Oberösterreich,Seewalchen/Attersee,3651,3082,1159,1104,420,345,31,0,0,0,0,0,23,0,0
+G401283,Oberösterreich,St. Georgen/Attergau,2653,2286,1122,666,308,167,17,0,0,0,0,0,6,0,0
+G401284,Oberösterreich,St. Lorenz,1398,1208,737,260,94,106,7,0,0,0,0,0,4,0,0
+G401285,Oberösterreich,Steinbach/Attersee,645,543,313,137,58,28,4,0,0,0,0,0,3,0,0
+G401286,Oberösterreich,Strass/Attergau,1014,880,535,188,113,43,1,0,0,0,0,0,0,0,0
+G401287,Oberösterreich,Tiefgraben,2202,1866,1159,353,199,141,9,0,0,0,0,0,5,0,0
+G401288,Oberösterreich,Timelkam,4242,3621,1186,1673,371,336,40,0,0,0,0,0,15,0,0
+G401289,Oberösterreich,Ungenach,971,849,504,197,80,59,7,0,0,0,0,0,2,0,0
+G401290,Oberösterreich,Unterach/Attersee,1071,850,395,299,81,62,8,0,0,0,0,0,5,0,0
+G401291,Oberösterreich,Vöcklabruck,8603,7187,2782,2695,726,884,66,0,0,0,0,0,34,0,0
+G401292,Oberösterreich,Vöcklamarkt,3357,2828,1433,856,262,244,25,0,0,0,0,0,8,0,0
+G401293,Oberösterreich,Weissenkirchen/Attergau,704,580,399,104,45,28,1,0,0,0,0,0,3,0,0
+G401294,Oberösterreich,Weyregg/Attersee,1141,969,503,293,84,81,6,0,0,0,0,0,2,0,0
+G401295,Oberösterreich,Wolfsegg/Hausruck,1487,1296,470,559,126,113,13,0,0,0,0,0,15,0,0
+G401296,Oberösterreich,Zell/Moos,981,839,516,172,69,76,5,0,0,0,0,0,1,0,0
+G401297,Oberösterreich,Zell/Pettenfirst,866,779,381,254,65,71,4,0,0,0,0,0,4,0,0
+G401298,Oberösterreich,Aichkirchen,370,322,201,54,53,13,0,0,0,0,0,0,1,0,0
+G401299,Oberösterreich,Bachmanning,435,376,165,124,60,25,2,0,0,0,0,0,0,0,0
+G401300,Oberösterreich,Bad Wimsbach-Neydharting,1724,1504,734,516,141,93,10,0,0,0,0,0,10,0,0
+G401301,Oberösterreich,Buchkirchen,2686,2352,886,1021,230,190,19,0,0,0,0,0,6,0,0
+G401302,Oberösterreich,Eberstallzell,1564,1338,870,222,157,76,13,0,0,0,0,0,0,0,0
+G401303,Oberösterreich,Edt/Lambach,1521,1311,572,446,186,93,10,0,0,0,0,0,4,0,0
+G401304,Oberösterreich,Fischlham,929,864,498,235,73,50,7,0,0,0,0,0,1,0,0
+G401305,Oberösterreich,Gunskirchen,3847,3428,1380,1300,470,243,22,0,0,0,0,0,13,0,0
+G401306,Oberösterreich,Holzhausen,469,432,172,175,43,31,9,0,0,0,0,0,2,0,0
+G401307,Oberösterreich,Krenglbach,2006,1799,695,741,189,153,13,0,0,0,0,0,8,0,0
+G401308,Oberösterreich,Lambach,2259,1791,685,697,223,168,12,0,0,0,0,0,6,0,0
+G401309,Oberösterreich,Marchtrenk,8128,7072,2030,3501,832,594,78,0,0,0,0,0,37,0,0
+G401310,Oberösterreich,Neukirchen/Lambach,620,572,307,124,89,45,3,0,0,0,0,0,4,0,0
+G401311,Oberösterreich,Offenhausen,1039,921,468,229,155,58,7,0,0,0,0,0,4,0,0
+G401312,Oberösterreich,Pennewang,617,556,361,88,52,51,4,0,0,0,0,0,0,0,0
+G401313,Oberösterreich,Pichl/Wels,1948,1724,816,526,199,165,8,0,0,0,0,0,10,0,0
+G401314,Oberösterreich,Sattledt,1588,1423,727,434,170,73,12,0,0,0,0,0,7,0,0
+G401315,Oberösterreich,Schleissheim,713,637,283,199,79,60,13,0,0,0,0,0,3,0,0
+G401316,Oberösterreich,Sipbachzell,1247,1138,599,304,138,87,7,0,0,0,0,0,3,0,0
+G401317,Oberösterreich,Stadl-Paura,3369,2739,739,1338,366,250,22,0,0,0,0,0,24,0,0
+G401318,Oberösterreich,Steinerkirchen/Traun,1585,1425,929,262,131,93,9,0,0,0,0,0,1,0,0
+G401319,Oberösterreich,Steinhaus,1392,1247,549,353,258,77,7,0,0,0,0,0,3,0,0
+G401320,Oberösterreich,Thalheim/Wels,3675,3179,1338,1053,357,393,30,0,0,0,0,0,8,0,0
+G401321,Oberösterreich,Weisskirchen/Traun,1932,1687,735,664,135,132,14,0,0,0,0,0,7,0,0
+G501322,Salzburg,Salzburg (Stadt),100082,74504,29431,23553,8407,11741,964,0,0,0,0,0,408,0,0
+G501323,Salzburg,Abtenau,4108,3579,1826,1197,288,230,20,0,0,0,0,0,18,0,0
+G501324,Salzburg,Adnet,2421,2177,1191,615,183,170,12,0,0,0,0,0,6,0,0
+G501325,Salzburg,Annaberg-Lungötz,1600,1417,838,397,122,49,9,0,0,0,0,0,2,0,0
+G501326,Salzburg,Bad Vigaun,1348,1233,647,350,127,90,12,0,0,0,0,0,7,0,0
+G501327,Salzburg,Golling/Salzach,2775,2413,1102,754,287,225,37,0,0,0,0,0,8,0,0
+G501328,Salzburg,Hallein,12040,9909,3433,4012,1055,1190,135,0,0,0,0,0,84,0,0
+G501329,Salzburg,Krispl,624,567,297,176,65,25,2,0,0,0,0,0,2,0,0
+G501330,Salzburg,Kuchl,4460,3947,2154,917,381,445,34,0,0,0,0,0,16,0,0
+G501331,Salzburg,Oberalm,2660,2275,990,727,223,306,19,0,0,0,0,0,10,0,0
+G501332,Salzburg,Puch/Hallein,2844,2495,1200,771,206,286,24,0,0,0,0,0,8,0,0
+G501333,Salzburg,Russbach/Pass Gschütt,596,544,276,209,33,20,5,0,0,0,0,0,1,0,0
+G501334,Salzburg,Scheffau/Tennengebirge,976,905,561,212,72,52,3,0,0,0,0,0,5,0,0
+G501335,Salzburg,St. Koloman,1098,1008,724,141,97,39,5,0,0,0,0,0,2,0,0
+G501336,Salzburg,Anif,2930,2457,1228,611,276,308,32,0,0,0,0,0,2,0,0
+G501337,Salzburg,Anthering,2312,2024,1173,409,162,241,31,0,0,0,0,0,8,0,0
+G501338,Salzburg,Bergheim,3479,3001,1616,668,292,373,42,0,0,0,0,0,10,0,0
+G501339,Salzburg,Berndorf/Salzburg,1120,1012,551,251,115,80,12,0,0,0,0,0,3,0,0
+G501340,Salzburg,Bürmoos,3139,2685,618,1495,233,288,33,0,0,0,0,0,18,0,0
+G501341,Salzburg,Dorfbeuern,1004,865,551,150,108,48,5,0,0,0,0,0,3,0,0
+G501342,Salzburg,Ebenau,983,860,492,170,94,89,11,0,0,0,0,0,4,0,0
+G501343,Salzburg,Elixhausen,1997,1731,878,468,151,203,29,0,0,0,0,0,2,0,0
+G501344,Salzburg,Elsbethen,3687,3157,1647,695,305,458,43,0,0,0,0,0,9,0,0
+G501345,Salzburg,Eugendorf,4345,3785,2004,890,410,420,46,0,0,0,0,0,15,0,0
+G501346,Salzburg,Faistenau,1953,1739,1000,308,277,136,10,0,0,0,0,0,8,0,0
+G501347,Salzburg,Fuschl/See,930,780,475,137,81,73,13,0,0,0,0,0,1,0,0
+G501348,Salzburg,Göming,448,407,290,60,23,30,4,0,0,0,0,0,0,0,0
+G501349,Salzburg,Grödig,4658,3996,1546,1552,374,448,55,0,0,0,0,0,21,0,0
+G501350,Salzburg,Grossgmain,1642,1309,666,285,194,141,20,0,0,0,0,0,3,0,0
+G501351,Salzburg,Hallwang,2638,2270,1161,577,213,277,31,0,0,0,0,0,11,0,0
+G501352,Salzburg,Henndorf/Wallersee,3296,2783,1364,716,346,314,39,0,0,0,0,0,4,0,0
+G501353,Salzburg,Hintersee,323,276,151,66,43,14,2,0,0,0,0,0,0,0,0
+G501354,Salzburg,Hof/Salzburg,2336,2009,1125,459,191,194,33,0,0,0,0,0,7,0,0
+G501355,Salzburg,Köstendorf,1798,1541,937,287,128,169,8,0,0,0,0,0,12,0,0
+G501356,Salzburg,Koppl,2176,1912,1048,415,199,219,24,0,0,0,0,0,7,0,0
+G501357,Salzburg,Lamprechtshausen,2227,1928,1051,445,220,170,36,0,0,0,0,0,6,0,0
+G501358,Salzburg,Mattsee,2039,1755,1063,307,144,213,21,0,0,0,0,0,7,0,0
+G501359,Salzburg,Neumarkt/Wallersee,3700,3007,1362,880,393,322,28,0,0,0,0,0,22,0,0
+G501360,Salzburg,Nussdorf/Haunsberg,1533,1323,746,323,121,121,12,0,0,0,0,0,0,0,0
+G501361,Salzburg,Oberndorf/Salzburg,3762,3115,1328,969,337,423,45,0,0,0,0,0,13,0,0
+G501362,Salzburg,Obertrum/See,3071,2667,1543,516,276,291,29,0,0,0,0,0,12,0,0
+G501363,Salzburg,Plainfeld,785,673,379,143,70,67,11,0,0,0,0,0,3,0,0
+G501364,Salzburg,Schleedorf,607,518,309,102,46,49,10,0,0,0,0,0,2,0,0
+G501365,Salzburg,Seeham,1231,1080,675,200,98,83,19,0,0,0,0,0,5,0,0
+G501366,Salzburg,Seekirchen/Wallersee,6634,5685,2937,1219,722,716,68,0,0,0,0,0,23,0,0
+G501367,Salzburg,St. Georgen/Salzburg,1945,1684,920,395,178,153,23,0,0,0,0,0,15,0,0
+G501368,Salzburg,St. Gilgen,2575,2100,1159,547,207,162,18,0,0,0,0,0,7,0,0
+G501369,Salzburg,Strasswalchen,4705,4000,2052,1174,415,310,34,0,0,0,0,0,15,0,0
+G501370,Salzburg,Strobl,2518,2080,1036,619,229,169,18,0,0,0,0,0,9,0,0
+G501371,Salzburg,Thalgau,3624,3159,1850,682,302,272,39,0,0,0,0,0,14,0,0
+G501372,Salzburg,Wals-Siezenheim,8106,6982,3439,1854,814,783,69,0,0,0,0,0,23,0,0
+G501373,Salzburg,Altenmarkt/Pongau,2295,2007,1205,426,216,135,20,0,0,0,0,0,5,0,0
+G501374,Salzburg,Bad Gastein,3303,2607,991,1019,400,163,24,0,0,0,0,0,10,0,0
+G501375,Salzburg,Bad Hofgastein,4688,3867,1689,1477,431,231,28,0,0,0,0,0,11,0,0
+G501376,Salzburg,Bischofshofen,7017,6008,2093,2908,544,389,54,0,0,0,0,0,20,0,0
+G501377,Salzburg,Dorfgastein,1182,1052,524,331,106,81,5,0,0,0,0,0,5,0,0
+G501378,Salzburg,Eben/Pongau,1387,1244,749,280,122,81,6,0,0,0,0,0,6,0,0
+G501379,Salzburg,Filzmoos,890,733,516,100,83,29,3,0,0,0,0,0,2,0,0
+G501380,Salzburg,Flachau,1743,1570,976,283,200,97,13,0,0,0,0,0,1,0,0
+G501381,Salzburg,Forstau,380,349,200,104,35,8,2,0,0,0,0,0,0,0,0
+G501382,Salzburg,Goldegg,1595,1408,752,363,147,137,5,0,0,0,0,0,4,0,0
+G501383,Salzburg,Grossarl,2483,2220,1430,593,101,89,6,0,0,0,0,0,1,0,0
+G501384,Salzburg,Hüttau,1073,919,466,320,91,34,4,0,0,0,0,0,4,0,0
+G501385,Salzburg,Hüttschlag,703,571,354,167,22,25,2,0,0,0,0,0,1,0,0
+G501386,Salzburg,Kleinarl,547,505,298,135,52,19,0,0,0,0,0,0,1,0,0
+G501387,Salzburg,Mühlbach/Hochkönig,1227,1040,344,554,76,49,13,0,0,0,0,0,4,0,0
+G501388,Salzburg,Pfarrwerfen,1542,1406,847,350,104,81,13,0,0,0,0,0,11,0,0
+G501389,Salzburg,Radstadt,3131,2621,1395,681,364,153,15,0,0,0,0,0,13,0,0
+G501390,Salzburg,Schwarzach/Pongau,2496,2169,575,1242,162,158,24,0,0,0,0,0,8,0,0
+G501391,Salzburg,St. Johann/Pongau,6972,6012,3004,1875,601,476,38,0,0,0,0,0,18,0,0
+G501392,Salzburg,St. Martin/Tennengebirge,1006,914,445,334,97,30,3,0,0,0,0,0,5,0,0
+G501393,Salzburg,St. Veit/Pongau,2405,2114,1024,713,201,155,16,0,0,0,0,0,5,0,0
+G501394,Salzburg,Untertauern,300,249,145,56,41,7,0,0,0,0,0,0,0,0,0
+G501395,Salzburg,Wagrain,2162,1767,964,397,268,112,12,0,0,0,0,0,14,0,0
+G501396,Salzburg,Werfen,2224,1884,718,783,233,138,10,0,0,0,0,0,2,0,0
+G501397,Salzburg,Werfenweng,504,460,307,73,53,26,1,0,0,0,0,0,0,0,0
+G501398,Salzburg,Göriach,252,229,141,57,20,8,3,0,0,0,0,0,0,0,0
+G501399,Salzburg,Lessach,448,376,258,80,27,9,1,0,0,0,0,0,1,0,0
+G501400,Salzburg,Mariapfarr,1695,1393,702,408,162,101,16,0,0,0,0,0,4,0,0
+G501401,Salzburg,Mauterndorf,1318,1053,579,250,148,63,10,0,0,0,0,0,3,0,0
+G501402,Salzburg,Muhr,477,410,199,128,68,8,2,0,0,0,0,0,5,0,0
+G501403,Salzburg,Ramingstein,1042,805,340,338,82,36,4,0,0,0,0,0,5,0,0
+G501404,Salzburg,St. Andrä/Lungau,584,491,270,140,58,20,3,0,0,0,0,0,0,0,0
+G501405,Salzburg,St. Margarethen/Lungau,526,463,201,161,70,30,0,0,0,0,0,0,1,0,0
+G501406,Salzburg,St. Michael/Lungau,2646,2171,926,726,364,126,14,0,0,0,0,0,15,0,0
+G501407,Salzburg,Tamsweg,4279,3508,1920,892,426,225,31,0,0,0,0,0,14,0,0
+G501408,Salzburg,Thomatal,262,217,93,53,53,15,1,0,0,0,0,0,2,0,0
+G501409,Salzburg,Tweng,209,173,99,32,37,3,1,0,0,0,0,0,1,0,0
+G501410,Salzburg,Unternberg,717,624,316,184,85,32,4,0,0,0,0,0,3,0,0
+G501411,Salzburg,Weisspriach,249,221,117,64,30,9,1,0,0,0,0,0,0,0,0
+G501412,Salzburg,Zederhaus,896,793,487,154,110,40,0,0,0,0,0,0,2,0,0
+G501413,Salzburg,Bramberg/Wildkogel,2817,2438,1145,928,210,130,16,0,0,0,0,0,9,0,0
+G501414,Salzburg,Bruck/Grossglocknerstr.,3093,2545,1036,977,282,218,26,0,0,0,0,0,6,0,0
+G501415,Salzburg,Dienten/Hochkönig,598,545,272,218,32,22,0,0,0,0,0,0,1,0,0
+G501416,Salzburg,Fusch/Grossglocknerstr.,556,458,263,111,47,31,6,0,0,0,0,0,0,0,0
+G501417,Salzburg,Hollersbach/Pinzgau,859,730,376,239,67,43,2,0,0,0,0,0,3,0,0
+G501418,Salzburg,Kaprun,2089,1752,702,741,157,122,21,0,0,0,0,0,9,0,0
+G501419,Salzburg,Krimml,637,543,297,182,36,26,2,0,0,0,0,0,0,0,0
+G501420,Salzburg,Lend,1188,1069,326,612,77,42,7,0,0,0,0,0,5,0,0
+G501421,Salzburg,Leogang,2190,1910,930,721,114,128,14,0,0,0,0,0,3,0,0
+G501422,Salzburg,Lofer,1432,1216,714,255,144,93,8,0,0,0,0,0,2,0,0
+G501423,Salzburg,Maishofen,2150,1873,979,582,185,104,16,0,0,0,0,0,7,0,0
+G501424,Salzburg,Maria Alm/Steinernen Meer,1446,1232,753,279,117,72,5,0,0,0,0,0,6,0,0
+G501425,Salzburg,Mittersill,3673,3029,1355,987,456,208,19,0,0,0,0,0,4,0,0
+G501426,Salzburg,Neukirchen/Grossvenediger,1859,1588,784,553,115,115,14,0,0,0,0,0,7,0,0
+G501427,Salzburg,Niedernsill,1730,1518,655,576,166,96,23,0,0,0,0,0,2,0,0
+G501428,Salzburg,Piesendorf,2476,2115,1044,594,299,143,29,0,0,0,0,0,6,0,0
+G501429,Salzburg,Rauris,2222,1890,1141,453,197,80,14,0,0,0,0,0,5,0,0
+G501430,Salzburg,Saalbach-Hinterglemm,2006,1654,1034,334,190,73,22,0,0,0,0,0,1,0,0
+G501431,Salzburg,Saalfelden/Stein. Meer,10446,8775,3582,3434,828,811,103,0,0,0,0,0,17,0,0
+G501432,Salzburg,St. Martin/Lofer,767,667,393,163,41,62,4,0,0,0,0,0,4,0,0
+G501433,Salzburg,Stuhlfelden,1084,969,463,332,111,58,4,0,0,0,0,0,1,0,0
+G501434,Salzburg,Taxenbach,2026,1777,875,596,164,117,19,0,0,0,0,0,6,0,0
+G501435,Salzburg,Unken,1357,1179,581,339,198,54,7,0,0,0,0,0,0,0,0
+G501436,Salzburg,Uttendorf,2071,1763,704,781,133,129,13,0,0,0,0,0,3,0,0
+G501437,Salzburg,Viehhofen,439,371,161,123,63,21,1,0,0,0,0,0,2,0,0
+G501438,Salzburg,Wald/Pinzgau,782,695,358,215,73,38,6,0,0,0,0,0,5,0,0
+G501439,Salzburg,Weissbach/Lofer,286,254,175,41,19,14,3,0,0,0,0,0,2,0,0
+G501440,Salzburg,Zell/See,6581,5289,2131,2004,606,475,57,0,0,0,0,0,16,0,0
+G601441,Steiermark,Graz (Stadt),182121,135628,54774,42526,13879,19805,1804,0,0,0,0,0,2840,0,0
+G601442,Steiermark,Aflenz Kurort,829,698,330,201,76,78,10,0,0,0,0,0,3,0,0
+G601443,Steiermark,Aflenz Land,1271,1098,457,444,105,75,12,0,0,0,0,0,5,0,0
+G601444,Steiermark,Breitenau/Hochlantsch,1719,1518,551,816,83,51,13,0,0,0,0,0,4,0,0
+G601445,Steiermark,Bruck/Mur,10718,8821,2553,4851,665,625,73,0,0,0,0,0,54,0,0
+G601446,Steiermark,Etmissl,420,356,146,140,48,18,2,0,0,0,0,0,2,0,0
+G601447,Steiermark,Frauenberg,134,123,78,34,9,2,0,0,0,0,0,0,0,0,0
+G601448,Steiermark,Gusswerk,1234,1124,308,729,42,34,4,0,0,0,0,0,7,0,0
+G601449,Steiermark,Halltal,278,254,124,100,21,8,0,0,0,0,0,0,1,0,0
+G601450,Steiermark,Kapfenberg,16882,13546,2876,8550,1088,790,116,0,0,0,0,0,126,0,0
+G601451,Steiermark,Mariazell,1285,1094,590,334,115,43,8,0,0,0,0,0,4,0,0
+G601452,Steiermark,Oberaich,2290,1973,746,927,148,125,19,0,0,0,0,0,8,0,0
+G601453,Steiermark,Parschlug,1380,1217,437,574,102,80,13,0,0,0,0,0,11,0,0
+G601454,Steiermark,Pernegg/Mur,2033,1789,547,974,146,92,12,0,0,0,0,0,18,0,0
+G601455,Steiermark,St. Ilgen,238,216,79,115,10,10,0,0,0,0,0,0,2,0,0
+G601456,Steiermark,St. Katharein/Laming,963,832,266,457,62,34,6,0,0,0,0,0,7,0,0
+G601457,Steiermark,St. Lorenzen/Mürztal,2590,2190,789,1025,201,135,24,0,0,0,0,0,16,0,0
+G601458,Steiermark,St. Marein/Mürztal,1813,1531,438,810,172,86,15,0,0,0,0,0,10,0,0
+G601459,Steiermark,St. Sebastian,910,782,244,449,48,37,4,0,0,0,0,0,0,0,0
+G601460,Steiermark,Thörl,1530,1338,313,777,128,88,16,0,0,0,0,0,16,0,0
+G601461,Steiermark,Tragöss,893,781,360,302,89,26,3,0,0,0,0,0,1,0,0
+G601462,Steiermark,Turnau,1265,1127,464,443,150,58,6,0,0,0,0,0,6,0,0
+G601463,Steiermark,Aibl,1162,970,573,261,101,31,0,0,0,0,0,0,4,0,0
+G601464,Steiermark,Bad Gams,1818,1459,603,578,175,77,12,0,0,0,0,0,14,0,0
+G601465,Steiermark,Deutschlandsberg,6331,5160,1779,2495,410,402,47,0,0,0,0,0,27,0,0
+G601466,Steiermark,Eibiswald,1192,962,524,283,103,44,4,0,0,0,0,0,4,0,0
+G601467,Steiermark,Frauental/Lassnitz,2328,1944,642,1005,178,104,9,0,0,0,0,0,6,0,0
+G601468,Steiermark,Freiland/Deutschlandsberg,97,84,57,7,15,3,0,0,0,0,0,0,2,0,0
+G601469,Steiermark,Garanas,243,226,170,33,15,5,1,0,0,0,0,0,2,0,0
+G601470,Steiermark,Georgsberg,1120,937,610,195,86,35,5,0,0,0,0,0,6,0,0
+G601471,Steiermark,Greisdorf,809,714,436,187,64,20,3,0,0,0,0,0,4,0,0
+G601472,Steiermark,Gressenberg,264,225,137,60,22,4,1,0,0,0,0,0,1,0,0
+G601473,Steiermark,Gross St. Florian,2279,1914,1008,619,150,116,10,0,0,0,0,0,11,0,0
+G601474,Steiermark,Grossradl,1130,915,526,278,84,22,2,0,0,0,0,0,3,0,0
+G601475,Steiermark,Gundersdorf,309,271,157,53,48,10,1,0,0,0,0,0,2,0,0
+G601476,Steiermark,Hollenegg,1730,1466,634,602,152,59,11,0,0,0,0,0,8,0,0
+G601477,Steiermark,Kloster,190,163,88,50,20,4,0,0,0,0,0,0,1,0,0
+G601478,Steiermark,Lannach,2385,1974,923,675,225,115,26,0,0,0,0,0,10,0,0
+G601479,Steiermark,Limberg/Wies,722,608,175,372,46,15,0,0,0,0,0,0,0,0,0
+G601480,Steiermark,Marhof,831,694,340,247,67,32,6,0,0,0,0,0,2,0,0
+G601481,Steiermark,Osterwitz,127,111,72,27,9,1,0,0,0,0,0,0,2,0,0
+G601482,Steiermark,Pitschgau,1260,1043,378,549,79,29,7,0,0,0,0,0,1,0,0
+G601483,Steiermark,Pölfing-Brunn,1346,1149,367,630,113,29,8,0,0,0,0,0,2,0,0
+G601484,Steiermark,Preding,1236,1013,461,381,98,60,7,0,0,0,0,0,6,0,0
+G601485,Steiermark,Rassach,1072,914,538,220,96,49,6,0,0,0,0,0,5,0,0
+G601486,Steiermark,Schwanberg,1699,1347,522,591,150,70,9,0,0,0,0,0,5,0,0
+G601487,Steiermark,Soboth,331,306,112,167,17,10,0,0,0,0,0,0,0,0,0
+G601488,Steiermark,St. Josef (Weststeiermark),1015,889,438,302,85,42,10,0,0,0,0,0,12,0,0
+G601489,Steiermark,St. Martin/Sulmtal,1478,1300,662,399,182,45,11,0,0,0,0,0,1,0,0
+G601490,Steiermark,St. Oswald/Eibiswald,478,395,165,169,51,9,0,0,0,0,0,0,1,0,0
+G601491,Steiermark,St. Peter/Sulmtal,1000,841,423,282,86,42,6,0,0,0,0,0,2,0,0
+G601492,Steiermark,St. Stefan/Stainz,1684,1431,803,356,169,70,17,0,0,0,0,0,16,0,0
+G601493,Steiermark,Stainz,1797,1453,756,396,147,118,20,0,0,0,0,0,16,0,0
+G601494,Steiermark,Stainztal,1127,997,505,296,104,64,19,0,0,0,0,0,9,0,0
+G601495,Steiermark,Stallhof,393,327,86,185,23,25,5,0,0,0,0,0,3,0,0
+G601496,Steiermark,Sulmeck-Greith,1142,977,487,375,75,31,5,0,0,0,0,0,4,0,0
+G601497,Steiermark,Trahütten,305,256,152,62,29,12,0,0,0,0,0,0,1,0,0
+G601498,Steiermark,Unterbergla,1090,911,523,246,105,23,9,0,0,0,0,0,5,0,0
+G601499,Steiermark,Wernersdorf,522,467,231,165,53,14,0,0,0,0,0,0,4,0,0
+G601500,Steiermark,Wettmannstätten,1133,953,495,310,107,34,4,0,0,0,0,0,3,0,0
+G601501,Steiermark,Wielfresen,545,466,283,129,33,17,3,0,0,0,0,0,1,0,0
+G601502,Steiermark,Wies,1911,1617,795,593,166,47,11,0,0,0,0,0,5,0,0
+G601503,Steiermark,Auersbach,652,588,413,100,52,19,2,0,0,0,0,0,2,0,0
+G601504,Steiermark,Aug-Radisch,232,198,157,21,17,2,0,0,0,0,0,0,1,0,0
+G601505,Steiermark,Bad Gleichenberg,1630,1276,746,293,137,91,6,0,0,0,0,0,3,0,0
+G601506,Steiermark,Bairisch Kölldorf,718,648,258,307,46,31,3,0,0,0,0,0,3,0,0
+G601507,Steiermark,Baumgarten/Gnas,484,397,246,92,37,15,4,0,0,0,0,0,3,0,0
+G601508,Steiermark,Breitenfeld/Rittschein,631,560,349,120,68,17,2,0,0,0,0,0,4,0,0
+G601509,Steiermark,Edelsbach/Feldbach,1036,869,543,218,56,41,4,0,0,0,0,0,7,0,0
+G601510,Steiermark,Edelstauden,335,286,198,50,26,10,1,0,0,0,0,0,1,0,0
+G601511,Steiermark,Eichkögl,958,816,452,217,106,32,5,0,0,0,0,0,4,0,0
+G601512,Steiermark,Fehring,2435,2006,1082,578,210,109,15,0,0,0,0,0,12,0,0
+G601513,Steiermark,Feldbach,3533,2918,1312,1063,277,224,26,0,0,0,0,0,16,0,0
+G601514,Steiermark,Fladnitz/Raabtal,566,503,262,161,57,19,2,0,0,0,0,0,2,0,0
+G601515,Steiermark,Frannach,413,380,249,67,30,27,5,0,0,0,0,0,2,0,0
+G601516,Steiermark,Frutten-Giesselsdorf,532,457,335,69,44,7,0,0,0,0,0,0,2,0,0
+G601517,Steiermark,Glojach,188,168,120,26,15,6,0,0,0,0,0,0,1,0,0
+G601518,Steiermark,Gnas,1407,1208,824,183,123,68,6,0,0,0,0,0,4,0,0
+G601519,Steiermark,Gniebing-Weissenbach,1645,1430,836,372,133,70,7,0,0,0,0,0,12,0,0
+G601520,Steiermark,Gossendorf,710,609,390,133,61,20,5,0,0,0,0,0,0,0,0
+G601521,Steiermark,Grabersdorf,289,267,204,26,23,11,1,0,0,0,0,0,2,0,0
+G601522,Steiermark,Hatzendorf,1435,1182,733,242,137,58,7,0,0,0,0,0,5,0,0
+G601523,Steiermark,Hohenbrugg-Weinberg,861,761,393,237,83,40,4,0,0,0,0,0,4,0,0
+G601524,Steiermark,Jagerberg,1394,1217,885,150,118,33,14,0,0,0,0,0,17,0,0
+G601525,Steiermark,Johnsdorf-Brunn,566,478,256,163,37,20,2,0,0,0,0,0,0,0,0
+G601526,Steiermark,Kapfenstein,1317,1154,774,255,87,28,6,0,0,0,0,0,4,0,0
+G601527,Steiermark,Kirchbach/Steiermark,1242,1086,732,176,108,48,13,0,0,0,0,0,9,0,0
+G601528,Steiermark,Kirchberg/Raab,1445,1241,672,320,178,64,5,0,0,0,0,0,2,0,0
+G601529,Steiermark,Kohlberg,420,375,262,74,31,7,0,0,0,0,0,0,1,0,0
+G601530,Steiermark,Kornberg/Riegersburg,901,787,529,173,52,28,3,0,0,0,0,0,2,0,0
+G601531,Steiermark,Krusdorf,294,258,194,33,21,6,0,0,0,0,0,0,4,0,0
+G601532,Steiermark,Leitersdorf/Raabtal,441,400,186,159,38,14,0,0,0,0,0,0,3,0,0
+G601533,Steiermark,Lödersdorf,525,463,283,121,38,16,2,0,0,0,0,0,3,0,0
+G601534,Steiermark,Maierdorf,429,386,286,52,31,11,3,0,0,0,0,0,3,0,0
+G601535,Steiermark,Merkendorf,902,761,372,259,96,29,2,0,0,0,0,0,3,0,0
+G601536,Steiermark,Mitterlabill,363,321,243,37,24,12,4,0,0,0,0,0,1,0,0
+G601537,Steiermark,Mühldorf/Feldbach,2298,1955,1141,546,142,104,14,0,0,0,0,0,8,0,0
+G601538,Steiermark,Oberdorf/Hochegg,602,519,308,138,51,18,2,0,0,0,0,0,2,0,0
+G601539,Steiermark,Oberstorcha,451,379,224,96,46,9,2,0,0,0,0,0,2,0,0
+G601540,Steiermark,Paldau,1580,1358,739,439,117,50,10,0,0,0,0,0,3,0,0
+G601541,Steiermark,Perlsdorf,297,267,196,42,23,5,0,0,0,0,0,0,1,0,0
+G601542,Steiermark,Pertlstein,641,552,331,145,53,18,3,0,0,0,0,0,2,0,0
+G601543,Steiermark,Petersdorf Ii,661,549,337,110,75,20,5,0,0,0,0,0,2,0,0
+G601544,Steiermark,Pirching/Traubenberg,1079,934,637,163,87,39,5,0,0,0,0,0,3,0,0
+G601545,Steiermark,Poppendorf,531,469,342,69,32,26,0,0,0,0,0,0,0,0,0
+G601546,Steiermark,Raabau,434,392,225,111,23,25,3,0,0,0,0,0,5,0,0
+G601547,Steiermark,Raning,627,564,423,67,51,17,4,0,0,0,0,0,2,0,0
+G601548,Steiermark,Riegersburg,1946,1685,1139,291,146,85,8,0,0,0,0,0,16,0,0
+G601549,Steiermark,Schwarzau/Schwarzautal,494,447,310,66,50,16,0,0,0,0,0,0,5,0,0
+G601550,Steiermark,St. Anna/Aigen,1452,1225,864,186,129,35,6,0,0,0,0,0,5,0,0
+G601551,Steiermark,St. Stefan/Rosental,2903,2513,1633,512,242,105,9,0,0,0,0,0,12,0,0
+G601552,Steiermark,Stainz/Straden,791,706,465,116,81,39,4,0,0,0,0,0,1,0,0
+G601553,Steiermark,Studenzen,535,471,244,137,56,25,5,0,0,0,0,0,4,0,0
+G601554,Steiermark,Trautmannsdorf/Oststmk.,640,553,274,223,31,20,1,0,0,0,0,0,4,0,0
+G601555,Steiermark,Unterauersbach,365,326,249,28,32,12,3,0,0,0,0,0,2,0,0
+G601556,Steiermark,Unterlamm,1000,853,622,111,96,17,2,0,0,0,0,0,5,0,0
+G601557,Steiermark,Zerlach,1318,1212,881,174,107,34,9,0,0,0,0,0,7,0,0
+G601558,Steiermark,Altenmarkt/Fürstenfeld,944,858,562,162,75,53,1,0,0,0,0,0,5,0,0
+G601559,Steiermark,Bad Blumau,1134,979,695,126,94,53,8,0,0,0,0,0,3,0,0
+G601560,Steiermark,Burgau,802,714,332,266,66,44,3,0,0,0,0,0,3,0,0
+G601561,Steiermark,Fürstenfeld,4649,3805,1894,1153,416,308,21,0,0,0,0,0,13,0,0
+G601562,Steiermark,Grossteinbach,1028,926,648,111,118,43,4,0,0,0,0,0,2,0,0
+G601563,Steiermark,Grosswilfersdorf,1063,895,618,152,81,39,0,0,0,0,0,0,5,0,0
+G601564,Steiermark,Hainersdorf,528,483,376,51,35,18,0,0,0,0,0,0,3,0,0
+G601565,Steiermark,Ilz,2000,1682,1008,356,175,114,15,0,0,0,0,0,14,0,0
+G601566,Steiermark,Loipersdorf/Fürstenfeld,1109,922,621,141,113,35,6,0,0,0,0,0,6,0,0
+G601567,Steiermark,Nestelbach/Ilztal,895,748,475,150,71,47,4,0,0,0,0,0,1,0,0
+G601568,Steiermark,Ottendorf/Rittschein,1125,909,543,245,84,31,4,0,0,0,0,0,2,0,0
+G601569,Steiermark,Söchau,1134,967,611,220,71,55,5,0,0,0,0,0,5,0,0
+G601570,Steiermark,Stein,392,361,285,32,28,14,1,0,0,0,0,0,1,0,0
+G601571,Steiermark,Übersbach,928,803,511,170,65,48,6,0,0,0,0,0,3,0,0
+G601572,Steiermark,Attendorf,1318,1115,579,281,148,86,9,0,0,0,0,0,12,0,0
+G601573,Steiermark,Brodingberg,926,802,456,194,78,57,11,0,0,0,0,0,6,0,0
+G601574,Steiermark,Deutschfeistritz,2861,2453,968,1047,261,142,18,0,0,0,0,0,17,0,0
+G601575,Steiermark,Dobl,1117,956,511,232,132,58,13,0,0,0,0,0,10,0,0
+G601576,Steiermark,Edelsgrub,498,415,233,91,58,26,4,0,0,0,0,0,3,0,0
+G601577,Steiermark,Eggersdorf/Graz,1398,1193,608,331,129,96,14,0,0,0,0,0,15,0,0
+G601578,Steiermark,Eisbach,2256,1986,817,795,205,138,20,0,0,0,0,0,11,0,0
+G601579,Steiermark,Feldkirchen/Graz,3802,3071,1411,1092,317,184,40,0,0,0,0,0,27,0,0
+G601580,Steiermark,Fernitz,2157,1833,847,665,165,129,16,0,0,0,0,0,11,0,0
+G601581,Steiermark,Frohnleiten,5070,4369,1378,2290,325,324,33,0,0,0,0,0,19,0,0
+G601582,Steiermark,Gössendorf,2424,2003,877,758,207,110,24,0,0,0,0,0,27,0,0
+G601583,Steiermark,Grambach,1037,941,460,293,93,70,15,0,0,0,0,0,10,0,0
+G601584,Steiermark,Gratkorn,5232,4492,1281,2418,448,262,39,0,0,0,0,0,44,0,0
+G601585,Steiermark,Gratwein,2660,2263,658,1119,256,180,22,0,0,0,0,0,28,0,0
+G601586,Steiermark,Grossstübing,313,273,161,80,23,9,0,0,0,0,0,0,0,0,0
+G601587,Steiermark,Gschnaidt,307,266,124,84,51,5,0,0,0,0,0,0,2,0,0
+G601588,Steiermark,Hart/Graz,3137,2686,1148,948,210,311,30,0,0,0,0,0,39,0,0
+G601589,Steiermark,Haselsdorf-Tobelbad,962,859,343,355,93,59,3,0,0,0,0,0,6,0,0
+G601590,Steiermark,Hausmannstätten,1874,1588,875,406,154,118,21,0,0,0,0,0,14,0,0
+G601591,Steiermark,Hitzendorf,2643,2289,1158,709,250,137,25,0,0,0,0,0,10,0,0
+G601592,Steiermark,Höf-Präbach,1041,924,499,252,82,78,8,0,0,0,0,0,5,0,0
+G601593,Steiermark,Judendorf-Strassengel,3894,3324,1164,1435,358,309,27,0,0,0,0,0,31,0,0
+G601594,Steiermark,Kainbach Bei Graz,2030,1409,759,335,144,136,21,0,0,0,0,0,14,0,0
+G601595,Steiermark,Kalsdorf/Graz,3644,2947,1110,1280,299,192,36,0,0,0,0,0,30,0,0
+G601596,Steiermark,Krumegg,1077,912,537,185,124,52,6,0,0,0,0,0,8,0,0
+G601597,Steiermark,Kumberg,2441,2044,1105,445,215,234,27,0,0,0,0,0,18,0,0
+G601598,Steiermark,Langegg/Graz,622,547,349,116,38,33,4,0,0,0,0,0,7,0,0
+G601599,Steiermark,Lassnitzhöhe,1965,1648,876,445,137,162,15,0,0,0,0,0,13,0,0
+G601600,Steiermark,Lieboch,3122,2620,1002,1051,300,209,31,0,0,0,0,0,27,0,0
+G601601,Steiermark,Mellach,811,704,314,249,74,57,4,0,0,0,0,0,6,0,0
+G601602,Steiermark,Nestelbach/Graz,867,758,439,180,48,76,9,0,0,0,0,0,6,0,0
+G601603,Steiermark,Peggau,1612,1377,456,644,178,77,10,0,0,0,0,0,12,0,0
+G601604,Steiermark,Pirka,2099,1779,709,687,212,132,15,0,0,0,0,0,24,0,0
+G601605,Steiermark,Purgstall/Eggersdorf,1263,1090,609,255,126,77,13,0,0,0,0,0,10,0,0
+G601606,Steiermark,Raaba,1486,1279,551,418,136,141,20,0,0,0,0,0,13,0,0
+G601607,Steiermark,Röthelstein,173,147,63,66,11,6,0,0,0,0,0,0,1,0,0
+G601608,Steiermark,Rohrbach-Steinberg,991,907,346,396,100,52,8,0,0,0,0,0,5,0,0
+G601609,Steiermark,Schrems/Frohnleiten,425,394,149,199,25,15,4,0,0,0,0,0,2,0,0
+G601610,Steiermark,Seiersberg,4621,3778,1515,1404,441,315,52,0,0,0,0,0,51,0,0
+G601611,Steiermark,Semriach,2423,2084,1229,493,231,104,18,0,0,0,0,0,9,0,0
+G601612,Steiermark,St. Bartholomä,1068,905,470,288,80,53,8,0,0,0,0,0,6,0,0
+G601613,Steiermark,St. Marein/Graz,924,770,451,144,65,97,7,0,0,0,0,0,6,0,0
+G601614,Steiermark,St. Oswald/Plankenwarth,849,747,294,331,63,51,3,0,0,0,0,0,5,0,0
+G601615,Steiermark,St. Radegund/Graz,1611,1353,654,428,121,126,12,0,0,0,0,0,12,0,0
+G601616,Steiermark,Stattegg,1952,1643,809,416,150,220,25,0,0,0,0,0,23,0,0
+G601617,Steiermark,Stiwoll,558,506,241,202,33,26,3,0,0,0,0,0,1,0,0
+G601618,Steiermark,Thal,1608,1353,544,545,112,138,9,0,0,0,0,0,5,0,0
+G601619,Steiermark,Tulwitz,379,344,250,44,32,13,2,0,0,0,0,0,3,0,0
+G601620,Steiermark,Tyrnau,114,106,53,41,7,5,0,0,0,0,0,0,0,0,0
+G601621,Steiermark,Übelbach,1631,1418,622,603,124,62,5,0,0,0,0,0,2,0,0
+G601622,Steiermark,Unterpremstätten,2387,2019,901,678,228,170,29,0,0,0,0,0,13,0,0
+G601623,Steiermark,Vasoldsberg,2998,2538,1337,690,272,183,31,0,0,0,0,0,25,0,0
+G601624,Steiermark,Weinitzen,1837,1507,779,390,177,138,8,0,0,0,0,0,15,0,0
+G601625,Steiermark,Werndorf,1531,1280,483,583,127,60,15,0,0,0,0,0,12,0,0
+G601626,Steiermark,Wundschuh,1093,973,555,272,79,48,14,0,0,0,0,0,5,0,0
+G601627,Steiermark,Zettling,983,835,437,240,105,32,13,0,0,0,0,0,8,0,0
+G601628,Steiermark,Zwaring-Pöls,1062,901,534,220,103,34,7,0,0,0,0,0,3,0,0
+G601629,Steiermark,Bad Waltersdorf,1527,1348,893,241,156,47,7,0,0,0,0,0,4,0,0
+G601630,Steiermark,Blaindorf,512,458,280,111,47,15,4,0,0,0,0,0,1,0,0
+G601631,Steiermark,Buch-Geiseldorf,806,715,439,169,78,26,2,0,0,0,0,0,1,0,0
+G601632,Steiermark,Dechantskirchen,1289,1178,634,433,78,23,7,0,0,0,0,0,3,0,0
+G601633,Steiermark,Dienersdorf,491,449,295,98,32,20,3,0,0,0,0,0,1,0,0
+G601634,Steiermark,Ebersdorf,879,786,532,135,96,22,1,0,0,0,0,0,0,0,0
+G601635,Steiermark,Eichberg,943,811,487,202,80,32,7,0,0,0,0,0,3,0,0
+G601636,Steiermark,Friedberg,1995,1809,880,729,116,70,10,0,0,0,0,0,4,0,0
+G601637,Steiermark,Grafendorf/Hartberg,1961,1752,1058,431,169,78,11,0,0,0,0,0,5,0,0
+G601638,Steiermark,Greinbach,1349,1197,831,211,107,40,4,0,0,0,0,0,4,0,0
+G601639,Steiermark,Grosshart,480,436,302,78,45,10,0,0,0,0,0,0,1,0,0
+G601640,Steiermark,Hartberg,5022,4393,2536,1038,411,344,45,0,0,0,0,0,19,0,0
+G601641,Steiermark,Hartberg Umgebung,1567,1442,1119,166,82,64,8,0,0,0,0,0,3,0,0
+G601642,Steiermark,Hartl,619,579,453,69,39,15,0,0,0,0,0,0,3,0,0
+G601643,Steiermark,Hofkirchen/Hartberg,459,434,326,62,32,13,0,0,0,0,0,0,1,0,0
+G601644,Steiermark,Kaibing,280,265,149,94,10,11,0,0,0,0,0,0,1,0,0
+G601645,Steiermark,Kaindorf,1072,961,658,178,70,42,11,0,0,0,0,0,2,0,0
+G601646,Steiermark,Lafnitz,1087,1013,473,450,56,32,1,0,0,0,0,0,1,0,0
+G601647,Steiermark,Limbach/Neudau,248,224,173,32,16,3,0,0,0,0,0,0,0,0,0
+G601648,Steiermark,Mönichwald,719,643,406,168,47,16,5,0,0,0,0,0,1,0,0
+G601649,Steiermark,Neudau,931,795,247,437,69,35,5,0,0,0,0,0,2,0,0
+G601650,Steiermark,Pinggau,2361,2071,1228,631,137,59,9,0,0,0,0,0,7,0,0
+G601651,Steiermark,Pöllau,1631,1463,692,589,104,67,7,0,0,0,0,0,4,0,0
+G601652,Steiermark,Pöllauberg,1707,1599,1084,350,108,46,9,0,0,0,0,0,2,0,0
+G601653,Steiermark,Puchegg,418,399,292,82,17,5,2,0,0,0,0,0,1,0,0
+G601654,Steiermark,Rabenwald,504,474,172,272,16,12,2,0,0,0,0,0,0,0,0
+G601655,Steiermark,Riegersberg,800,750,533,137,52,24,2,0,0,0,0,0,2,0,0
+G601656,Steiermark,Rohr/Hartberg,840,740,381,253,69,31,3,0,0,0,0,0,3,0,0
+G601657,Steiermark,Rohrbach/Lafnitz,799,721,270,369,48,25,6,0,0,0,0,0,3,0,0
+G601658,Steiermark,Saifen-Boden,770,695,507,122,41,22,2,0,0,0,0,0,1,0,0
+G601659,Steiermark,Schachen/Vorau,956,872,620,150,67,26,7,0,0,0,0,0,2,0,0
+G601660,Steiermark,Schäffern,1053,986,765,146,50,16,6,0,0,0,0,0,3,0,0
+G601661,Steiermark,Schlag/Thalberg,794,719,257,391,39,28,3,0,0,0,0,0,1,0,0
+G601662,Steiermark,Schönegg/Pöllau,1061,953,589,228,97,33,4,0,0,0,0,0,2,0,0
+G601663,Steiermark,Sebersdorf,1030,909,544,225,95,36,3,0,0,0,0,0,6,0,0
+G601664,Steiermark,Siegersdorf/Herberstein,231,207,135,40,20,8,3,0,0,0,0,0,1,0,0
+G601665,Steiermark,Sonnhofen,796,743,462,209,43,24,5,0,0,0,0,0,0,0,0
+G601666,Steiermark,St. Jakob/Walde,880,799,500,228,51,15,4,0,0,0,0,0,1,0,0
+G601667,Steiermark,St. Johann/Haide,1432,1257,636,439,109,64,5,0,0,0,0,0,4,0,0
+G601668,Steiermark,St. Johann/Herberstein,274,251,141,63,16,27,2,0,0,0,0,0,2,0,0
+G601669,Steiermark,St. Lorenzen/Wechsel,1280,1154,702,322,75,45,7,0,0,0,0,0,3,0,0
+G601670,Steiermark,St. Magdalena/Lemberg,891,812,459,247,67,28,7,0,0,0,0,0,4,0,0
+G601671,Steiermark,Stambach,482,449,323,79,36,9,2,0,0,0,0,0,0,0,0
+G601672,Steiermark,Stubenberg,1727,1383,792,379,110,84,10,0,0,0,0,0,8,0,0
+G601673,Steiermark,Tiefenbach/Kaindorf,528,478,305,132,32,7,2,0,0,0,0,0,0,0,0
+G601674,Steiermark,Vorau,1145,1041,662,252,56,58,9,0,0,0,0,0,4,0,0
+G601675,Steiermark,Vornholz,575,541,394,94,29,20,3,0,0,0,0,0,1,0,0
+G601676,Steiermark,Waldbach,608,558,302,158,55,39,2,0,0,0,0,0,2,0,0
+G601677,Steiermark,Wenigzell,1166,1065,782,169,73,29,7,0,0,0,0,0,5,0,0
+G601678,Steiermark,Wörth/Lafnitz,318,297,125,135,26,9,1,0,0,0,0,0,1,0,0
+G601679,Steiermark,Amering,779,697,480,146,45,23,0,0,0,0,0,0,3,0,0
+G601680,Steiermark,Bretstein,271,246,122,80,22,13,0,0,0,0,0,0,9,0,0
+G601681,Steiermark,Eppenstein,1041,905,499,301,74,22,2,0,0,0,0,0,7,0,0
+G601682,Steiermark,Fohnsdorf,6635,5619,1490,3162,552,278,43,0,0,0,0,0,94,0,0
+G601683,Steiermark,Hohentauern,413,360,132,168,45,12,3,0,0,0,0,0,0,0,0
+G601684,Steiermark,Judenburg,8043,6506,1979,3391,625,365,66,0,0,0,0,0,80,0,0
+G601685,Steiermark,Maria Buch-Feistritz,1679,1425,711,503,119,75,13,0,0,0,0,0,4,0,0
+G601686,Steiermark,Obdach,1647,1417,611,535,202,55,4,0,0,0,0,0,10,0,0
+G601687,Steiermark,Oberkurzheim,594,509,262,165,54,24,1,0,0,0,0,0,3,0,0
+G601688,Steiermark,Oberweg,526,456,194,187,45,24,5,0,0,0,0,0,1,0,0
+G601689,Steiermark,Oberzeiring,748,635,365,158,56,44,6,0,0,0,0,0,6,0,0
+G601690,Steiermark,Pöls,2169,1934,497,1177,175,69,9,0,0,0,0,0,7,0,0
+G601691,Steiermark,Pusterwald,414,368,223,89,46,7,3,0,0,0,0,0,0,0,0
+G601692,Steiermark,Reifling,289,266,114,116,28,8,0,0,0,0,0,0,0,0,0
+G601693,Steiermark,Reisstrasse,151,127,62,32,27,6,0,0,0,0,0,0,0,0,0
+G601694,Steiermark,St. Anna/Lavantegg,347,305,145,123,23,7,5,0,0,0,0,0,2,0,0
+G601695,Steiermark,St. Georgen/Judenburg,724,628,323,220,49,22,5,0,0,0,0,0,9,0,0
+G601696,Steiermark,St. Johann/Tauern,418,363,197,112,37,12,3,0,0,0,0,0,2,0,0
+G601697,Steiermark,St. Oswald-Möderbrugg,952,832,419,280,101,24,3,0,0,0,0,0,5,0,0
+G601698,Steiermark,St. Peter/Judenburg,913,803,486,218,56,33,6,0,0,0,0,0,4,0,0
+G601699,Steiermark,St. Wolfgang-Kienberg,284,266,206,22,30,5,2,0,0,0,0,0,1,0,0
+G601700,Steiermark,Unzmarkt-Fraünburg,1283,1060,483,444,83,44,1,0,0,0,0,0,5,0,0
+G601701,Steiermark,Weisskirchen/Steiermark,1032,881,382,318,120,43,10,0,0,0,0,0,8,0,0
+G601702,Steiermark,Zeltweg,6127,5007,1417,2756,473,259,35,0,0,0,0,0,67,0,0
+G601703,Steiermark,Apfelberg,842,762,231,435,39,47,6,0,0,0,0,0,4,0,0
+G601704,Steiermark,Feistritz/Knittelfeld,488,447,147,223,39,35,3,0,0,0,0,0,0,0,0
+G601705,Steiermark,Flatschach,130,117,69,38,4,3,0,0,0,0,0,0,3,0,0
+G601706,Steiermark,Gaal,1165,1031,656,264,77,26,7,0,0,0,0,0,1,0,0
+G601707,Steiermark,Grosslobming,780,703,270,315,71,39,3,0,0,0,0,0,5,0,0
+G601708,Steiermark,Kleinlobming,552,479,310,106,43,16,0,0,0,0,0,0,4,0,0
+G601709,Steiermark,Knittelfeld,9566,7824,1989,4602,654,392,74,0,0,0,0,0,113,0,0
+G601710,Steiermark,Kobenz,1282,1127,599,362,96,56,6,0,0,0,0,0,8,0,0
+G601711,Steiermark,Rachau,511,446,265,110,36,29,3,0,0,0,0,0,3,0,0
+G601712,Steiermark,Seckau,1004,879,593,202,49,25,4,0,0,0,0,0,6,0,0
+G601713,Steiermark,Spielberg/Knittelfeld,3817,3229,1178,1553,280,184,20,0,0,0,0,0,14,0,0
+G601714,Steiermark,St. Lorenzen/Knittelfeld,641,555,319,168,38,23,3,0,0,0,0,0,4,0,0
+G601715,Steiermark,St. Marein/Knittelfeld,859,737,352,238,111,32,3,0,0,0,0,0,1,0,0
+G601716,Steiermark,St. Margarethen/Knittelf.,1079,964,411,438,60,45,2,0,0,0,0,0,8,0,0
+G601717,Steiermark,Allerheiligen/Wildon,1018,881,552,182,89,47,6,0,0,0,0,0,5,0,0
+G601718,Steiermark,Arnfels,849,683,367,204,83,24,1,0,0,0,0,0,4,0,0
+G601719,Steiermark,Berghausen,471,403,189,163,34,15,1,0,0,0,0,0,1,0,0
+G601720,Steiermark,Breitenfeld/Tannenriegel,153,139,90,23,22,2,0,0,0,0,0,0,2,0,0
+G601721,Steiermark,Ehrenhausen,839,671,255,299,68,40,5,0,0,0,0,0,4,0,0
+G601722,Steiermark,Eichberg-Trautenburg,665,565,372,111,67,12,0,0,0,0,0,0,3,0,0
+G601723,Steiermark,Empersdorf,980,820,447,228,85,46,6,0,0,0,0,0,8,0,0
+G601724,Steiermark,Gabersdorf,794,691,433,159,71,21,7,0,0,0,0,0,0,0,0
+G601725,Steiermark,Gamlitz,2298,1980,1009,727,174,54,8,0,0,0,0,0,8,0,0
+G601726,Steiermark,Glanz/Weinstrasse,1055,937,570,214,108,38,4,0,0,0,0,0,3,0,0
+G601727,Steiermark,Gleinstätten,1094,906,526,274,61,41,3,0,0,0,0,0,1,0,0
+G601728,Steiermark,Gralla,1340,1120,396,546,118,43,11,0,0,0,0,0,6,0,0
+G601729,Steiermark,Grossklein,1752,1465,846,388,158,61,10,0,0,0,0,0,2,0,0
+G601730,Steiermark,Hainsdorf/Schwarzautal,227,204,155,23,21,5,0,0,0,0,0,0,0,0,0
+G601731,Steiermark,Heiligenkreuz/Waasen,1300,1123,703,223,110,72,13,0,0,0,0,0,2,0,0
+G601732,Steiermark,Heimschuh,1465,1244,684,390,125,37,3,0,0,0,0,0,5,0,0
+G601733,Steiermark,Hengsberg,1049,889,445,309,90,36,7,0,0,0,0,0,2,0,0
+G601734,Steiermark,Kaindorf/Sulm,1898,1573,649,679,142,80,12,0,0,0,0,0,11,0,0
+G601735,Steiermark,Kitzeck/Sausal,959,802,432,250,86,25,3,0,0,0,0,0,6,0,0
+G601736,Steiermark,Lang,858,759,422,220,62,44,5,0,0,0,0,0,6,0,0
+G601737,Steiermark,Lebring-St. Margarethen,1436,1250,562,477,113,74,12,0,0,0,0,0,12,0,0
+G601738,Steiermark,Leibnitz,5416,4379,1944,1620,438,324,30,0,0,0,0,0,23,0,0
+G601739,Steiermark,Leutschach,436,375,227,101,34,11,2,0,0,0,0,0,0,0,0
+G601740,Steiermark,Oberhaag,1806,1452,807,450,148,39,5,0,0,0,0,0,3,0,0
+G601741,Steiermark,Obervogau,574,513,235,221,35,17,4,0,0,0,0,0,1,0,0
+G601742,Steiermark,Pistorf,1046,834,420,305,73,27,4,0,0,0,0,0,5,0,0
+G601743,Steiermark,Ragnitz,1104,944,562,222,105,41,8,0,0,0,0,0,6,0,0
+G601744,Steiermark,Ratsch/Weinstrasse,315,271,147,98,17,8,0,0,0,0,0,0,1,0,0
+G601745,Steiermark,Retznei,337,296,51,214,20,10,1,0,0,0,0,0,0,0,0
+G601746,Steiermark,Schlossberg,890,754,471,189,57,26,4,0,0,0,0,0,7,0,0
+G601747,Steiermark,Seggauberg,788,691,375,217,57,35,5,0,0,0,0,0,2,0,0
+G601748,Steiermark,Spielfeld,734,637,222,309,67,36,1,0,0,0,0,0,2,0,0
+G601749,Steiermark,St. Andrä-Höch,1397,1133,590,355,133,41,7,0,0,0,0,0,7,0,0
+G601750,Steiermark,St. Georgen/Stiefing,885,772,499,145,62,54,5,0,0,0,0,0,7,0,0
+G601751,Steiermark,St. Johann/Saggautal,1583,1234,719,345,119,38,8,0,0,0,0,0,5,0,0
+G601752,Steiermark,St. Nikolai/Drassling,847,757,545,143,47,16,5,0,0,0,0,0,1,0,0
+G601753,Steiermark,St. Nikolai/Sausal,1639,1334,677,463,115,64,7,0,0,0,0,0,8,0,0
+G601754,Steiermark,St. Ulrich/Waasen,584,493,250,131,64,32,5,0,0,0,0,0,11,0,0
+G601755,Steiermark,St. Veit/Vogau,1378,1222,845,263,70,28,7,0,0,0,0,0,9,0,0
+G601756,Steiermark,Stocking,1069,940,499,249,116,61,7,0,0,0,0,0,8,0,0
+G601757,Steiermark,Strass/Steiermark,1300,1050,542,307,130,57,12,0,0,0,0,0,2,0,0
+G601758,Steiermark,Sulztal/Weinstrasse,116,105,44,50,6,5,0,0,0,0,0,0,0,0,0
+G601759,Steiermark,Tillmitsch,2321,1830,774,776,181,82,7,0,0,0,0,0,10,0,0
+G601760,Steiermark,Vogau,790,676,344,237,64,20,6,0,0,0,0,0,5,0,0
+G601761,Steiermark,Wagna,3869,3127,1159,1466,299,169,19,0,0,0,0,0,15,0,0
+G601762,Steiermark,Weitendorf,1128,963,455,361,92,43,8,0,0,0,0,0,4,0,0
+G601763,Steiermark,Wildon,1785,1420,655,464,131,131,23,0,0,0,0,0,16,0,0
+G601764,Steiermark,Wolfsberg/Schwarzautal,633,556,381,92,53,24,1,0,0,0,0,0,5,0,0
+G601765,Steiermark,Eisenerz,5333,4591,992,2932,357,196,38,0,0,0,0,0,76,0,0
+G601766,Steiermark,Gai,1400,1207,506,479,98,92,20,0,0,0,0,0,12,0,0
+G601767,Steiermark,Hafning/Trofaiach,1333,1143,383,551,123,63,11,0,0,0,0,0,12,0,0
+G601768,Steiermark,Hieflau,821,747,175,510,36,16,4,0,0,0,0,0,6,0,0
+G601769,Steiermark,Kalwang,921,808,381,309,74,38,5,0,0,0,0,0,1,0,0
+G601770,Steiermark,Kammern/Liesingtal,1271,1141,529,462,101,36,8,0,0,0,0,0,5,0,0
+G601771,Steiermark,Kraubath/Mur,1079,945,439,374,80,37,5,0,0,0,0,0,10,0,0
+G601772,Steiermark,Leoben,19996,15622,4288,8476,1512,907,143,0,0,0,0,0,296,0,0
+G601773,Steiermark,Mautern/Steiermark,1677,1378,584,592,125,62,11,0,0,0,0,0,4,0,0
+G601774,Steiermark,Niklasdorf,2193,1915,479,1183,135,87,18,0,0,0,0,0,13,0,0
+G601775,Steiermark,Proleb,1313,1131,358,606,89,65,9,0,0,0,0,0,4,0,0
+G601776,Steiermark,Radmer,630,574,176,349,26,20,2,0,0,0,0,0,1,0,0
+G601777,Steiermark,St. Michael/Obersteiermark,2650,2225,637,1230,192,120,16,0,0,0,0,0,30,0,0
+G601778,Steiermark,St. Peter-Freienstein,2030,1703,612,819,164,67,14,0,0,0,0,0,27,0,0
+G601779,Steiermark,St. Stefan/Leoben,1643,1433,500,730,124,57,12,0,0,0,0,0,10,0,0
+G601780,Steiermark,Traboch,1068,916,395,397,81,33,3,0,0,0,0,0,7,0,0
+G601781,Steiermark,Trofaiach,6846,5693,1399,3229,542,329,63,0,0,0,0,0,131,0,0
+G601782,Steiermark,Vordernberg,1101,954,161,663,72,40,6,0,0,0,0,0,12,0,0
+G601783,Steiermark,Wald/Schoberpass,532,450,201,184,41,19,3,0,0,0,0,0,2,0,0
+G601784,Steiermark,Admont,2124,1691,634,791,159,94,8,0,0,0,0,0,5,0,0
+G601785,Steiermark,Aich,601,504,271,97,110,23,1,0,0,0,0,0,2,0,0
+G601786,Steiermark,Aigen/Ennstal,1986,1606,818,466,222,84,11,0,0,0,0,0,5,0,0
+G601787,Steiermark,Altaussee,1440,1094,389,551,78,62,7,0,0,0,0,0,7,0,0
+G601788,Steiermark,Altenmarkt/St. Gallen,739,663,196,381,50,29,5,0,0,0,0,0,2,0,0
+G601789,Steiermark,Ardning,962,841,334,383,70,35,15,0,0,0,0,0,4,0,0
+G601790,Steiermark,Bad Aussee,3782,2965,1097,1425,207,201,22,0,0,0,0,0,13,0,0
+G601791,Steiermark,Bad Mitterndorf,2296,1782,813,663,201,86,13,0,0,0,0,0,6,0,0
+G601792,Steiermark,Donnersbach,843,695,465,113,87,23,5,0,0,0,0,0,2,0,0
+G601793,Steiermark,Donnersbachwald,269,214,77,118,11,8,0,0,0,0,0,0,0,0,0
+G601794,Steiermark,Gaishorn/See,841,712,271,314,92,28,4,0,0,0,0,0,3,0,0
+G601795,Steiermark,Gams/Hieflau,512,455,182,226,32,10,2,0,0,0,0,0,3,0,0
+G601796,Steiermark,Gössenberg,217,183,147,15,14,6,0,0,0,0,0,0,1,0,0
+G601797,Steiermark,Gröbming,1829,1526,781,448,184,98,10,0,0,0,0,0,5,0,0
+G601798,Steiermark,Grosssölk,372,327,184,99,34,7,1,0,0,0,0,0,2,0,0
+G601799,Steiermark,Grundlsee,1057,821,335,377,55,43,6,0,0,0,0,0,5,0,0
+G601800,Steiermark,Hall,1451,1215,436,546,121,96,9,0,0,0,0,0,7,0,0
+G601801,Steiermark,Haus,1781,1530,849,397,197,75,11,0,0,0,0,0,1,0,0
+G601802,Steiermark,Irdning,1964,1659,879,381,280,98,18,0,0,0,0,0,3,0,0
+G601803,Steiermark,Johnsbach,131,121,81,27,8,4,1,0,0,0,0,0,0,0,0
+G601804,Steiermark,Kleinsölk,443,396,255,77,47,11,4,0,0,0,0,0,2,0,0
+G601805,Steiermark,Landl,1083,974,381,475,80,33,1,0,0,0,0,0,4,0,0
+G601806,Steiermark,Lassing,1349,1126,576,347,123,65,9,0,0,0,0,0,6,0,0
+G601807,Steiermark,Liezen,5239,4194,1441,2044,416,238,44,0,0,0,0,0,11,0,0
+G601808,Steiermark,Michaelerberg,391,346,170,133,34,7,1,0,0,0,0,0,1,0,0
+G601809,Steiermark,Mitterberg,803,685,388,185,81,22,6,0,0,0,0,0,3,0,0
+G601810,Steiermark,Niederöblarn,394,364,209,106,34,14,1,0,0,0,0,0,0,0,0
+G601811,Steiermark,Öblarn,1136,974,367,332,216,49,6,0,0,0,0,0,4,0,0
+G601812,Steiermark,Oppenberg,219,166,97,44,22,2,1,0,0,0,0,0,0,0,0
+G601813,Steiermark,Palfau,351,314,125,174,5,7,2,0,0,0,0,0,1,0,0
+G601814,Steiermark,Pichl-Kainisch,592,481,229,194,40,16,1,0,0,0,0,0,1,0,0
+G601815,Steiermark,Pichl-Preunegg,640,544,325,109,89,17,3,0,0,0,0,0,1,0,0
+G601816,Steiermark,Pruggern,481,405,228,115,49,10,1,0,0,0,0,0,2,0,0
+G601817,Steiermark,Pürgg-Trautenfels,715,626,363,176,55,29,2,0,0,0,0,0,1,0,0
+G601818,Steiermark,Ramsau/Dachstein,1937,1675,1037,240,248,123,23,0,0,0,0,0,4,0,0
+G601819,Steiermark,Rohrmoos-Untertal,1024,861,513,130,168,45,5,0,0,0,0,0,0,0,0
+G601820,Steiermark,Rottenmann,3956,3262,1036,1688,306,182,33,0,0,0,0,0,17,0,0
+G601821,Steiermark,Schladming,3224,2638,1295,817,339,149,21,0,0,0,0,0,17,0,0
+G601822,Steiermark,Selzthal,1538,1358,196,1035,65,47,5,0,0,0,0,0,10,0,0
+G601823,Steiermark,St. Gallen,1191,1043,372,530,88,45,6,0,0,0,0,0,2,0,0
+G601824,Steiermark,St. Martin/Grimming,594,517,317,110,69,18,3,0,0,0,0,0,0,0,0
+G601825,Steiermark,St. Nikolai/Sölktal,384,344,190,115,29,8,1,0,0,0,0,0,1,0,0
+G601826,Steiermark,Stainach,1470,1181,470,533,108,55,11,0,0,0,0,0,4,0,0
+G601827,Steiermark,Tauplitz,808,667,316,239,75,28,5,0,0,0,0,0,4,0,0
+G601828,Steiermark,Treglwang,301,263,118,106,23,13,2,0,0,0,0,0,1,0,0
+G601829,Steiermark,Trieben,3056,2637,516,1813,163,112,17,0,0,0,0,0,16,0,0
+G601830,Steiermark,Weissenbach/Enns,427,363,145,178,29,9,0,0,0,0,0,0,2,0,0
+G601831,Steiermark,Weissenbach/Liezen,883,779,390,285,53,43,4,0,0,0,0,0,4,0,0
+G601832,Steiermark,Weng/Admont,480,421,188,179,22,24,5,0,0,0,0,0,3,0,0
+G601833,Steiermark,Wildalpen,490,436,114,276,31,12,1,0,0,0,0,0,2,0,0
+G601834,Steiermark,Wörschach,903,774,408,264,56,42,2,0,0,0,0,0,2,0,0
+G601835,Steiermark,Allerheiligen/Mürztal,1549,1409,576,671,88,56,11,0,0,0,0,0,7,0,0
+G601836,Steiermark,Altenberg/Rax,273,244,132,89,10,11,0,0,0,0,0,0,2,0,0
+G601837,Steiermark,Ganz,304,278,211,36,17,14,0,0,0,0,0,0,0,0,0
+G601838,Steiermark,Kapellen,528,476,224,206,22,18,3,0,0,0,0,0,3,0,0
+G601839,Steiermark,Kindberg,4769,4019,1192,2324,262,176,34,0,0,0,0,0,31,0,0
+G601840,Steiermark,Krieglach,4094,3551,1302,1653,323,218,37,0,0,0,0,0,18,0,0
+G601841,Steiermark,Langenwang,3255,2903,1350,1159,198,155,23,0,0,0,0,0,18,0,0
+G601842,Steiermark,Mitterdorf/Mürztal,2044,1770,532,963,146,103,9,0,0,0,0,0,17,0,0
+G601843,Steiermark,Mürzhofen,782,708,226,404,31,37,4,0,0,0,0,0,6,0,0
+G601844,Steiermark,Mürzsteg,383,338,92,198,34,7,7,0,0,0,0,0,0,0,0
+G601845,Steiermark,Mürzzuschlag,7473,6421,1537,3816,506,416,64,0,0,0,0,0,82,0,0
+G601846,Steiermark,Neuberg/Mürz,1172,1007,335,539,75,42,11,0,0,0,0,0,5,0,0
+G601847,Steiermark,Spital/Semmering,1442,1249,501,541,130,52,16,0,0,0,0,0,9,0,0
+G601848,Steiermark,Stanz/Mürztal,1590,1447,549,742,86,51,16,0,0,0,0,0,3,0,0
+G601849,Steiermark,Veitsch,2446,2221,445,1566,108,78,9,0,0,0,0,0,15,0,0
+G601850,Steiermark,Wartberg/Mürztal,1887,1643,453,906,195,62,15,0,0,0,0,0,12,0,0
+G601851,Steiermark,Dürnstein/Steiermark,264,219,90,89,31,6,0,0,0,0,0,0,3,0,0
+G601852,Steiermark,Falkendorf,144,130,72,35,14,8,1,0,0,0,0,0,0,0,0
+G601853,Steiermark,Frojach-Katsch,934,793,378,256,119,20,11,0,0,0,0,0,9,0,0
+G601854,Steiermark,Krakaudorf,509,439,283,86,56,9,1,0,0,0,0,0,4,0,0
+G601855,Steiermark,Krakauhintermühlen,433,369,236,83,40,8,1,0,0,0,0,0,1,0,0
+G601856,Steiermark,Krakauschatten,221,202,143,34,20,5,0,0,0,0,0,0,0,0,0
+G601857,Steiermark,Kulm/Zirbitz,271,237,143,55,31,7,1,0,0,0,0,0,0,0,0
+G601858,Steiermark,Lassnitz/Murau,857,735,465,153,60,42,7,0,0,0,0,0,8,0,0
+G601859,Steiermark,Mariahof,1036,897,445,310,91,35,8,0,0,0,0,0,8,0,0
+G601860,Steiermark,Mühlen,772,680,274,273,107,25,1,0,0,0,0,0,0,0,0
+G601861,Steiermark,Murau,1875,1473,843,382,124,105,10,0,0,0,0,0,9,0,0
+G601862,Steiermark,Neumarkt/Steiermark,1511,1250,535,441,207,53,10,0,0,0,0,0,4,0,0
+G601863,Steiermark,Niederwölz,481,414,241,126,34,10,1,0,0,0,0,0,2,0,0
+G601864,Steiermark,Oberwölz Stadt,786,668,390,188,64,22,2,0,0,0,0,0,2,0,0
+G601865,Steiermark,Oberwölz Umgebung,692,559,390,100,46,18,2,0,0,0,0,0,3,0,0
+G601866,Steiermark,Perchau/Sattel,234,200,135,39,20,4,0,0,0,0,0,0,2,0,0
+G601867,Steiermark,Predlitz-Turrach,650,527,247,186,75,17,0,0,0,0,0,0,2,0,0
+G601868,Steiermark,Ranten,830,741,490,169,55,24,1,0,0,0,0,0,2,0,0
+G601869,Steiermark,Rinegg,124,114,72,21,18,2,0,0,0,0,0,0,1,0,0
+G601870,Steiermark,Scheifling,1247,1018,457,390,117,47,5,0,0,0,0,0,2,0,0
+G601871,Steiermark,Schöder,849,690,410,189,57,29,2,0,0,0,0,0,3,0,0
+G601872,Steiermark,Schönberg-Lachtal,350,299,224,31,39,5,0,0,0,0,0,0,0,0,0
+G601873,Steiermark,St. Blasen,523,465,209,155,75,16,8,0,0,0,0,0,2,0,0
+G601874,Steiermark,St. Georgen/Murau,1092,937,506,260,128,36,7,0,0,0,0,0,0,0,0
+G601875,Steiermark,St. Lambrecht,1278,1109,447,442,141,60,10,0,0,0,0,0,9,0,0
+G601876,Steiermark,St. Lorenzen/Scheifling,512,411,197,119,72,16,1,0,0,0,0,0,6,0,0
+G601877,Steiermark,St. Marein/Neumarkt,758,606,349,132,96,23,3,0,0,0,0,0,3,0,0
+G601878,Steiermark,St. Peter/Kammersberg,1651,1397,758,452,149,33,2,0,0,0,0,0,3,0,0
+G601879,Steiermark,St. Ruprecht/Murau,260,225,122,74,21,5,1,0,0,0,0,0,2,0,0
+G601880,Steiermark,Stadl/Mur,829,682,216,371,67,19,6,0,0,0,0,0,3,0,0
+G601881,Steiermark,Stolzalpe,392,394,187,139,45,14,7,0,0,0,0,0,2,0,0
+G601882,Steiermark,Teufenbach,507,446,263,124,34,19,4,0,0,0,0,0,2,0,0
+G601883,Steiermark,Triebendorf,118,104,65,23,10,6,0,0,0,0,0,0,0,0,0
+G601884,Steiermark,Winklern/Oberwölz,719,605,383,132,64,16,6,0,0,0,0,0,4,0,0
+G601885,Steiermark,Zeutschach,180,143,75,35,26,3,0,0,0,0,0,0,4,0,0
+G601886,Steiermark,Bad Radkersburg,1241,1045,571,331,73,56,9,0,0,0,0,0,5,0,0
+G601887,Steiermark,Bierbaum/Auersbach,360,296,207,50,24,11,0,0,0,0,0,0,4,0,0
+G601888,Steiermark,Deutsch Goritz,1024,868,611,147,62,42,2,0,0,0,0,0,4,0,0
+G601889,Steiermark,Dietersdorf/Gnasbach,305,259,184,34,26,12,3,0,0,0,0,0,0,0,0
+G601890,Steiermark,Eichfeld,741,638,400,139,69,20,6,0,0,0,0,0,4,0,0
+G601891,Steiermark,Gosdorf,914,796,414,241,99,31,7,0,0,0,0,0,4,0,0
+G601892,Steiermark,Halbenrain,1459,1215,805,257,91,42,10,0,0,0,0,0,10,0,0
+G601893,Steiermark,Hof/Straden,690,610,398,108,69,25,4,0,0,0,0,0,6,0,0
+G601894,Steiermark,Klöch,1066,917,688,112,70,32,8,0,0,0,0,0,7,0,0
+G601895,Steiermark,Mettersdorf/Sassbach,1025,908,570,220,89,20,3,0,0,0,0,0,6,0,0
+G601896,Steiermark,Mureck,1317,1036,536,298,110,79,4,0,0,0,0,0,9,0,0
+G601897,Steiermark,Murfeld,1290,1091,588,353,91,47,7,0,0,0,0,0,5,0,0
+G601898,Steiermark,Radkersburg Umgebung,1396,1193,777,243,93,64,8,0,0,0,0,0,8,0,0
+G601899,Steiermark,Ratschendorf,499,427,217,164,23,20,1,0,0,0,0,0,2,0,0
+G601900,Steiermark,St. Peter/Ottersbach,1790,1485,969,288,151,51,17,0,0,0,0,0,9,0,0
+G601901,Steiermark,Straden,1277,1120,755,165,113,70,11,0,0,0,0,0,6,0,0
+G601902,Steiermark,Tieschen,1118,944,561,260,95,25,1,0,0,0,0,0,2,0,0
+G601903,Steiermark,Trössing,222,189,143,24,12,9,1,0,0,0,0,0,0,0,0
+G601904,Steiermark,Weinburg/Sassbach,878,761,491,144,95,22,2,0,0,0,0,0,7,0,0
+G601905,Steiermark,Bärnbach,4070,3387,737,2048,360,181,28,0,0,0,0,0,33,0,0
+G601906,Steiermark,Edelschrott,1348,1147,604,340,137,44,10,0,0,0,0,0,12,0,0
+G601907,Steiermark,Gallmannsegg,245,212,86,95,23,6,2,0,0,0,0,0,0,0,0
+G601908,Steiermark,Geistthal,743,599,281,207,80,28,2,0,0,0,0,0,1,0,0
+G601909,Steiermark,Gössnitz,425,351,214,88,36,10,0,0,0,0,0,0,3,0,0
+G601910,Steiermark,Graden,421,386,166,156,53,7,3,0,0,0,0,0,1,0,0
+G601911,Steiermark,Hirschegg,585,542,323,136,54,25,3,0,0,0,0,0,1,0,0
+G601912,Steiermark,Kainach/Voitsberg,590,528,210,251,44,19,3,0,0,0,0,0,1,0,0
+G601913,Steiermark,Köflach,8614,7096,1775,4051,840,319,49,0,0,0,0,0,62,0,0
+G601914,Steiermark,Kohlschwarz,628,549,216,235,63,26,2,0,0,0,0,0,7,0,0
+G601915,Steiermark,Krottendorf-Gaisfeld,1821,1547,685,602,157,82,13,0,0,0,0,0,8,0,0
+G601916,Steiermark,Ligist,2526,2185,965,803,241,140,16,0,0,0,0,0,20,0,0
+G601917,Steiermark,Maria Lankowitz,1896,1648,443,947,160,66,13,0,0,0,0,0,19,0,0
+G601918,Steiermark,Modriach,174,167,133,15,16,3,0,0,0,0,0,0,0,0,0
+G601919,Steiermark,Mooskirchen,1514,1305,747,331,143,68,11,0,0,0,0,0,5,0,0
+G601920,Steiermark,Pack,383,339,195,75,58,9,1,0,0,0,0,0,1,0,0
+G601921,Steiermark,Piberegg,332,279,102,147,16,10,3,0,0,0,0,0,1,0,0
+G601922,Steiermark,Rosental/Kainach,1445,1267,293,776,110,62,10,0,0,0,0,0,16,0,0
+G601923,Steiermark,Salla,271,234,109,77,42,6,0,0,0,0,0,0,0,0,0
+G601924,Steiermark,Söding,1550,1312,563,487,173,66,12,0,0,0,0,0,11,0,0
+G601925,Steiermark,Södingberg,627,522,189,241,70,16,4,0,0,0,0,0,2,0,0
+G601926,Steiermark,St. Johann-Köppling,1271,1119,619,304,130,51,10,0,0,0,0,0,5,0,0
+G601927,Steiermark,St. Martin/Wöllmissberg,706,596,292,217,50,30,3,0,0,0,0,0,4,0,0
+G601928,Steiermark,Stallhofen,2371,2085,1208,539,237,75,16,0,0,0,0,0,10,0,0
+G601929,Steiermark,Voitsberg,8119,6716,1791,3739,688,340,67,0,0,0,0,0,91,0,0
+G601930,Steiermark,Albersdorf-Prebuch,1322,1123,614,287,124,76,13,0,0,0,0,0,9,0,0
+G601931,Steiermark,Anger,695,628,322,204,55,40,4,0,0,0,0,0,3,0,0
+G601932,Steiermark,Arzberg,455,396,221,119,40,14,2,0,0,0,0,0,0,0,0
+G601933,Steiermark,Baierdorf/Anger,1317,1225,690,361,101,53,13,0,0,0,0,0,7,0,0
+G601934,Steiermark,Birkfeld,1312,1101,552,362,118,62,4,0,0,0,0,0,3,0,0
+G601935,Steiermark,Etzersdorf-Rollsdorf,914,770,415,238,64,41,8,0,0,0,0,0,4,0,0
+G601936,Steiermark,Feistritz/Anger,838,760,356,257,87,56,3,0,0,0,0,0,1,0,0
+G601937,Steiermark,Fischbach,1255,1133,555,363,166,34,6,0,0,0,0,0,9,0,0
+G601938,Steiermark,Fladnitz/Teichalm,848,735,409,173,130,21,1,0,0,0,0,0,1,0,0
+G601939,Steiermark,Floing,926,827,420,273,100,27,3,0,0,0,0,0,4,0,0
+G601940,Steiermark,Gasen,743,674,419,196,41,17,0,0,0,0,0,0,1,0,0
+G601941,Steiermark,Gersdorf/Feistritz,944,857,634,106,78,36,1,0,0,0,0,0,2,0,0
+G601942,Steiermark,Gleisdorf,4118,3247,1463,1041,330,368,29,0,0,0,0,0,16,0,0
+G601943,Steiermark,Gschaid/Birkfeld,728,655,387,169,66,18,12,0,0,0,0,0,3,0,0
+G601944,Steiermark,Gutenberg/Raabklamm,914,807,374,306,44,73,4,0,0,0,0,0,6,0,0
+G601945,Steiermark,Haslau/Birkfeld,370,329,150,143,24,9,2,0,0,0,0,0,1,0,0
+G601946,Steiermark,Hirnsdorf,499,444,245,121,60,15,2,0,0,0,0,0,1,0,0
+G601947,Steiermark,Hofstätten/Raab,1389,1184,731,269,89,72,20,0,0,0,0,0,3,0,0
+G601948,Steiermark,Hohenau/Raab,1003,907,605,196,70,26,7,0,0,0,0,0,3,0,0
+G601949,Steiermark,Ilztal,1352,1155,647,296,128,62,12,0,0,0,0,0,10,0,0
+G601950,Steiermark,Koglhof,881,776,513,187,53,21,2,0,0,0,0,0,0,0,0
+G601951,Steiermark,Krottendorf,1724,1507,618,635,136,99,11,0,0,0,0,0,8,0,0
+G601952,Steiermark,Kulm/Weiz,378,319,170,88,39,18,2,0,0,0,0,0,2,0,0
+G601953,Steiermark,Labuch,549,485,266,143,46,26,3,0,0,0,0,0,1,0,0
+G601954,Steiermark,Lassnitzthal,807,687,310,225,92,37,15,0,0,0,0,0,8,0,0
+G601955,Steiermark,Ludersdorf-Wilfersdorf,1332,1092,501,353,111,100,17,0,0,0,0,0,10,0,0
+G601956,Steiermark,Markt Hartmannsdorf,2116,1795,1141,274,196,150,18,0,0,0,0,0,16,0,0
+G601957,Steiermark,Miesenbach/Birkfeld,557,528,301,162,41,20,2,0,0,0,0,0,2,0,0
+G601958,Steiermark,Mitterdorf/Raab,1497,1298,665,433,116,64,13,0,0,0,0,0,7,0,0
+G601959,Steiermark,Mortantsch,1490,1314,627,486,91,93,11,0,0,0,0,0,6,0,0
+G601960,Steiermark,Naas,1044,904,493,268,98,38,2,0,0,0,0,0,5,0,0
+G601961,Steiermark,Naintsch,516,468,314,111,28,13,2,0,0,0,0,0,0,0,0
+G601962,Steiermark,Neudorf/Passail,387,326,139,93,79,10,2,0,0,0,0,0,3,0,0
+G601963,Steiermark,Nitscha,1051,925,543,240,58,71,10,0,0,0,0,0,3,0,0
+G601964,Steiermark,Oberrettenbach,378,338,243,48,21,20,2,0,0,0,0,0,4,0,0
+G601965,Steiermark,Passail,1516,1377,769,384,123,82,13,0,0,0,0,0,6,0,0
+G601966,Steiermark,Pischelsdorf/Steiermark,1910,1604,919,373,196,94,9,0,0,0,0,0,13,0,0
+G601967,Steiermark,Pressguts,289,247,125,75,23,19,2,0,0,0,0,0,3,0,0
+G601968,Steiermark,Puch/Weiz,1632,1421,824,387,117,87,5,0,0,0,0,0,1,0,0
+G601969,Steiermark,Ratten,964,866,425,345,57,32,5,0,0,0,0,0,2,0,0
+G601970,Steiermark,Reichendorf,462,389,223,60,90,11,3,0,0,0,0,0,2,0,0
+G601971,Steiermark,Rettenegg,624,548,297,204,24,16,2,0,0,0,0,0,5,0,0
+G601972,Steiermark,Sinabelkirchen,2855,2404,1211,752,257,139,25,0,0,0,0,0,20,0,0
+G601973,Steiermark,St. Kathrein/Hauenstein,550,503,268,180,34,18,2,0,0,0,0,0,1,0,0
+G601974,Steiermark,St. Kathrein/Offenegg,922,780,521,184,50,19,4,0,0,0,0,0,2,0,0
+G601975,Steiermark,St. Margarethen/Raab,2831,2430,1316,644,295,151,15,0,0,0,0,0,9,0,0
+G601976,Steiermark,St. Ruprecht/Raab,1413,1171,655,278,131,95,9,0,0,0,0,0,3,0,0
+G601977,Steiermark,Stenzengreith,410,361,209,100,38,9,3,0,0,0,0,0,2,0,0
+G601978,Steiermark,Strallegg,1527,1371,843,350,130,34,7,0,0,0,0,0,7,0,0
+G601979,Steiermark,Thannhausen,1729,1519,800,499,97,98,17,0,0,0,0,0,8,0,0
+G601980,Steiermark,Ungerdorf,494,436,258,99,45,32,0,0,0,0,0,0,2,0,0
+G601981,Steiermark,Unterfladnitz,1170,989,562,242,112,59,8,0,0,0,0,0,6,0,0
+G601982,Steiermark,Waisenegg,845,775,443,217,91,23,0,0,0,0,0,0,1,0,0
+G601983,Steiermark,Weiz,6931,5861,1730,3073,408,555,64,0,0,0,0,0,31,0,0
+G701984,Tirol,Innsbruck (Stadt),83320,64497,25518,18498,6209,12518,1295,0,0,0,0,0,459,0,0
+G701985,Tirol,Arzl/Pitztal,1960,1665,957,426,108,140,30,0,0,0,0,0,4,0,0
+G701986,Tirol,Haiming,2780,2284,1143,615,256,234,26,0,0,0,0,0,10,0,0
+G701987,Tirol,Imst,6091,4864,2163,1506,517,566,82,0,0,0,0,0,30,0,0
+G701988,Tirol,Imsterberg,511,456,288,130,13,18,4,0,0,0,0,0,3,0,0
+G701989,Tirol,Jerzens,656,534,381,92,34,26,1,0,0,0,0,0,0,0,0
+G701990,Tirol,Karres,431,341,186,114,14,23,2,0,0,0,0,0,2,0,0
+G701991,Tirol,Karrösten,505,408,200,157,27,21,2,0,0,0,0,0,1,0,0
+G701992,Tirol,Längenfeld,2736,2229,1621,341,116,132,18,0,0,0,0,0,1,0,0
+G701993,Tirol,Mieming,2042,1678,1037,250,159,195,31,0,0,0,0,0,6,0,0
+G701994,Tirol,Mils/Imst,357,365,216,80,32,34,1,0,0,0,0,0,2,0,0
+G701995,Tirol,Mötz,815,670,345,167,50,93,13,0,0,0,0,0,2,0,0
+G701996,Tirol,Nassereith,1458,1121,617,268,131,89,11,0,0,0,0,0,5,0,0
+G701997,Tirol,Obsteig,694,559,353,76,48,72,8,0,0,0,0,0,2,0,0
+G701998,Tirol,Ötz,1549,1271,818,198,115,126,9,0,0,0,0,0,5,0,0
+G701999,Tirol,Rietz,1436,1178,535,411,127,81,21,0,0,0,0,0,3,0,0
+G702000,Tirol,Roppen,1143,957,481,329,66,70,7,0,0,0,0,0,4,0,0
+G702001,Tirol,Sautens,909,737,436,151,70,68,8,0,0,0,0,0,4,0,0
+G702002,Tirol,Silz,1735,1404,704,411,100,172,10,0,0,0,0,0,7,0,0
+G702003,Tirol,Sölden,2114,1760,1401,129,101,108,17,0,0,0,0,0,4,0,0
+G702004,Tirol,St. Leonhard/Pitztal,1037,861,696,91,32,34,7,0,0,0,0,0,1,0,0
+G702005,Tirol,Stams,909,758,444,146,73,79,9,0,0,0,0,0,7,0,0
+G702006,Tirol,Tarrenz,1728,1402,683,381,198,116,16,0,0,0,0,0,8,0,0
+G702007,Tirol,Umhausen,1927,1659,1175,242,136,81,16,0,0,0,0,0,9,0,0
+G702008,Tirol,Wenns,1424,1145,675,261,101,84,13,0,0,0,0,0,11,0,0
+G702009,Tirol,Absam,4798,4091,1950,1098,386,570,57,0,0,0,0,0,30,0,0
+G702010,Tirol,Aldrans,1405,1215,695,194,82,213,22,0,0,0,0,0,9,0,0
+G702011,Tirol,Ampass,924,772,393,115,106,138,16,0,0,0,0,0,4,0,0
+G702012,Tirol,Axams,3879,3196,1444,933,318,426,64,0,0,0,0,0,11,0,0
+G702013,Tirol,Baumkirchen,770,664,350,172,61,68,10,0,0,0,0,0,3,0,0
+G702014,Tirol,Birgitz,886,741,406,145,86,91,10,0,0,0,0,0,3,0,0
+G702015,Tirol,Ellbögen,777,681,424,145,48,58,4,0,0,0,0,0,2,0,0
+G702016,Tirol,Flaurling,772,679,352,186,50,69,16,0,0,0,0,0,6,0,0
+G702017,Tirol,Fritzens,1525,1310,628,363,144,142,26,0,0,0,0,0,7,0,0
+G702018,Tirol,Fulpmes,2514,2042,1122,436,210,234,32,0,0,0,0,0,8,0,0
+G702019,Tirol,Gnadenwald,461,405,268,48,28,53,7,0,0,0,0,0,1,0,0
+G702020,Tirol,Götzens,2561,2127,1030,563,198,290,37,0,0,0,0,0,9,0,0
+G702021,Tirol,Gries/Brenner,936,802,422,197,90,79,6,0,0,0,0,0,8,0,0
+G702022,Tirol,Gries/Sellrain,423,356,224,84,21,24,2,0,0,0,0,0,1,0,0
+G702023,Tirol,Grinzens,956,765,396,201,59,95,12,0,0,0,0,0,2,0,0
+G702024,Tirol,Gschnitz,344,277,174,56,28,12,2,0,0,0,0,0,5,0,0
+G702025,Tirol,Hall/Tirol,8123,6633,2793,1974,670,1036,117,0,0,0,0,0,43,0,0
+G702026,Tirol,Hatting,760,657,321,186,49,77,18,0,0,0,0,0,6,0,0
+G702027,Tirol,Inzing,2338,2045,1020,497,164,325,28,0,0,0,0,0,11,0,0
+G702028,Tirol,Kematen/Tirol,1828,1519,738,400,126,223,23,0,0,0,0,0,9,0,0
+G702029,Tirol,Kolsass,1050,867,439,224,83,101,15,0,0,0,0,0,5,0,0
+G702030,Tirol,Kolsassberg,515,423,276,80,43,18,5,0,0,0,0,0,1,0,0
+G702031,Tirol,Lans,631,542,317,86,38,85,15,0,0,0,0,0,1,0,0
+G702032,Tirol,Leutasch,1423,1096,790,101,86,103,11,0,0,0,0,0,5,0,0
+G702033,Tirol,Matrei/Brenner,748,657,297,226,42,79,5,0,0,0,0,0,8,0,0
+G702034,Tirol,Mieders,1030,901,521,148,92,126,11,0,0,0,0,0,3,0,0
+G702035,Tirol,Mils,2813,2430,1263,486,248,388,40,0,0,0,0,0,5,0,0
+G702036,Tirol,Mühlbachl,956,824,463,231,56,67,7,0,0,0,0,0,0,0,0
+G702037,Tirol,Mutters,1454,1224,705,199,91,200,22,0,0,0,0,0,7,0,0
+G702038,Tirol,Natters,1338,1145,651,202,64,200,23,0,0,0,0,0,5,0,0
+G702039,Tirol,Navis,1394,1232,771,245,129,69,17,0,0,0,0,0,1,0,0
+G702040,Tirol,Neustift/Stubaital,2926,2406,1519,367,293,181,40,0,0,0,0,0,6,0,0
+G702041,Tirol,Oberhofen/Inntal,1133,965,463,288,87,105,17,0,0,0,0,0,5,0,0
+G702042,Tirol,Obernberg/Brenner,271,246,192,24,16,13,0,0,0,0,0,0,1,0,0
+G702043,Tirol,Oberperfuss,1972,1702,919,417,119,214,24,0,0,0,0,0,9,0,0
+G702044,Tirol,Patsch,640,546,286,141,39,71,5,0,0,0,0,0,4,0,0
+G702045,Tirol,Pettnau,681,539,302,84,52,91,6,0,0,0,0,0,4,0,0
+G702046,Tirol,Pfaffenhofen,741,619,231,238,56,84,7,0,0,0,0,0,3,0,0
+G702047,Tirol,Pfons,903,780,449,162,72,74,17,0,0,0,0,0,6,0,0
+G702048,Tirol,Polling/Tirol,539,425,210,117,63,32,2,0,0,0,0,0,1,0,0
+G702049,Tirol,Ranggen,611,534,314,105,42,64,3,0,0,0,0,0,6,0,0
+G702050,Tirol,Reith/Seefeld,726,573,344,82,63,80,4,0,0,0,0,0,0,0,0
+G702051,Tirol,Rinn,998,855,497,151,88,106,12,0,0,0,0,0,1,0,0
+G702052,Tirol,Rum,6199,5290,1972,1873,481,817,122,0,0,0,0,0,25,0,0
+G702053,Tirol,Scharnitz,858,665,354,168,75,57,4,0,0,0,0,0,7,0,0
+G702054,Tirol,Schmirn,649,591,429,103,27,23,7,0,0,0,0,0,2,0,0
+G702055,Tirol,Schönberg/Stubaital,652,586,323,133,40,80,7,0,0,0,0,0,3,0,0
+G702056,Tirol,Seefeld/Tirol,1892,1485,961,202,133,173,11,0,0,0,0,0,5,0,0
+G702057,Tirol,Sellrain,1055,852,414,330,44,56,6,0,0,0,0,0,2,0,0
+G702058,Tirol,Sistrans,1299,1136,652,157,84,225,11,0,0,0,0,0,7,0,0
+G702059,Tirol,St. Sigmund/Sellrain,135,111,74,11,14,9,3,0,0,0,0,0,0,0,0
+G702060,Tirol,Steinach/Brenner,2409,1937,1019,495,173,213,31,0,0,0,0,0,6,0,0
+G702061,Tirol,Telfes/Stubai,968,802,485,148,68,81,16,0,0,0,0,0,4,0,0
+G702062,Tirol,Telfs,8480,6822,2678,2214,762,992,130,0,0,0,0,0,46,0,0
+G702063,Tirol,Thaur,2473,2164,1086,584,157,292,38,0,0,0,0,0,7,0,0
+G702064,Tirol,Trins,861,746,438,153,67,69,12,0,0,0,0,0,7,0,0
+G702065,Tirol,Tulfes,984,817,479,126,106,87,14,0,0,0,0,0,5,0,0
+G702066,Tirol,Unterperfuss,155,119,78,26,8,4,2,0,0,0,0,0,1,0,0
+G702067,Tirol,Vals,380,347,249,66,14,13,4,0,0,0,0,0,1,0,0
+G702068,Tirol,Völs,5020,4191,1844,1224,354,654,96,0,0,0,0,0,19,0,0
+G702069,Tirol,Volders,2908,2424,1297,548,271,252,45,0,0,0,0,0,11,0,0
+G702070,Tirol,Wattenberg,508,469,316,40,71,34,7,0,0,0,0,0,1,0,0
+G702071,Tirol,Wattens,5289,4505,2124,1269,514,469,100,0,0,0,0,0,29,0,0
+G702072,Tirol,Wildermieming,544,484,281,121,32,44,4,0,0,0,0,0,2,0,0
+G702073,Tirol,Zirl,4427,3771,1615,1049,382,625,73,0,0,0,0,0,27,0,0
+G702074,Tirol,Aurach/Kitzbühel,890,676,397,151,67,46,12,0,0,0,0,0,3,0,0
+G702075,Tirol,Brixen/Thale,1844,1597,889,455,117,124,10,0,0,0,0,0,2,0,0
+G702076,Tirol,Fieberbrunn,3056,2589,1315,808,203,233,22,0,0,0,0,0,8,0,0
+G702077,Tirol,Going/Wilden Kaiser,1127,887,499,157,123,79,22,0,0,0,0,0,7,0,0
+G702078,Tirol,Hochfilzen,828,728,321,303,48,51,2,0,0,0,0,0,3,0,0
+G702079,Tirol,Hopfgarten/Brixental,3847,3268,1886,646,417,269,33,0,0,0,0,0,17,0,0
+G702080,Tirol,Itter,806,672,358,167,82,51,9,0,0,0,0,0,5,0,0
+G702081,Tirol,Jochberg,1129,899,472,234,131,55,7,0,0,0,0,0,0,0,0
+G702082,Tirol,Kirchberg/Tirol,3455,2743,1490,729,275,215,24,0,0,0,0,0,10,0,0
+G702083,Tirol,Kirchdorf/Tirol,2495,2060,1167,434,275,148,26,0,0,0,0,0,10,0,0
+G702084,Tirol,Kitzbühel,6195,4628,2316,1158,613,464,63,0,0,0,0,0,14,0,0
+G702085,Tirol,Kössen,2656,2136,1435,262,254,154,24,0,0,0,0,0,7,0,0
+G702086,Tirol,Oberndorf/Tirol,1401,1189,647,304,113,109,14,0,0,0,0,0,2,0,0
+G702087,Tirol,Reith/Kitzbühel,1119,863,532,161,73,77,16,0,0,0,0,0,4,0,0
+G702088,Tirol,Schwendt,492,370,245,66,34,22,0,0,0,0,0,0,3,0,0
+G702089,Tirol,St. Jakob/Haus,451,397,217,110,34,28,4,0,0,0,0,0,4,0,0
+G702090,Tirol,St. Johann/Tirol,5601,4541,2278,1115,586,473,61,0,0,0,0,0,28,0,0
+G702091,Tirol,St. Ulrich/Pillersee,1018,885,594,142,69,73,5,0,0,0,0,0,2,0,0
+G702092,Tirol,Waidring,1326,1118,648,219,133,103,12,0,0,0,0,0,3,0,0
+G702093,Tirol,Westendorf,2500,2123,1256,464,210,161,24,0,0,0,0,0,8,0,0
+G702094,Tirol,Alpbach,1718,1437,1074,115,142,83,16,0,0,0,0,0,7,0,0
+G702095,Tirol,Angath,597,497,225,146,78,40,5,0,0,0,0,0,3,0,0
+G702096,Tirol,Angerberg,1213,1031,585,216,111,97,17,0,0,0,0,0,5,0,0
+G702097,Tirol,Bad Häring,1681,1452,580,551,131,154,24,0,0,0,0,0,12,0,0
+G702098,Tirol,Brandenberg,1124,970,541,257,104,53,14,0,0,0,0,0,1,0,0
+G702099,Tirol,Breitenbach/Inn,2198,1940,1180,384,166,173,21,0,0,0,0,0,16,0,0
+G702100,Tirol,Brixlegg,1981,1636,788,414,221,182,17,0,0,0,0,0,14,0,0
+G702101,Tirol,Ebbs,3378,2867,1598,483,464,258,51,0,0,0,0,0,13,0,0
+G702102,Tirol,Ellmau,1681,1289,750,177,231,99,17,0,0,0,0,0,15,0,0
+G702103,Tirol,Erl,892,737,541,99,48,43,3,0,0,0,0,0,3,0,0
+G702104,Tirol,Kirchbichl,3693,3094,1127,1213,402,279,56,0,0,0,0,0,17,0,0
+G702105,Tirol,Kramsach,3196,2714,1253,759,322,319,43,0,0,0,0,0,18,0,0
+G702106,Tirol,Kufstein,10426,8556,3604,2265,1285,1158,171,0,0,0,0,0,73,0,0
+G702107,Tirol,Kundl,2637,2200,1106,673,191,198,29,0,0,0,0,0,3,0,0
+G702108,Tirol,Langkampfen,2560,2159,973,677,271,172,42,0,0,0,0,0,24,0,0
+G702109,Tirol,Mariastein,192,164,97,23,21,19,2,0,0,0,0,0,2,0,0
+G702110,Tirol,Münster,2006,1644,782,522,172,127,37,0,0,0,0,0,4,0,0
+G702111,Tirol,Niederndorf,1681,1393,852,156,254,105,18,0,0,0,0,0,8,0,0
+G702112,Tirol,Niederndorferberg,399,302,220,13,49,15,4,0,0,0,0,0,1,0,0
+G702113,Tirol,Radfeld,1385,1135,519,315,157,117,16,0,0,0,0,0,11,0,0
+G702114,Tirol,Rattenberg,298,266,118,55,52,34,3,0,0,0,0,0,4,0,0
+G702115,Tirol,Reith/Alpbachtal,1804,1497,945,222,172,116,26,0,0,0,0,0,16,0,0
+G702116,Tirol,Rettenschöss,311,253,206,24,13,8,1,0,0,0,0,0,1,0,0
+G702117,Tirol,Scheffau/Wilden Kaiser,852,693,459,81,81,53,15,0,0,0,0,0,4,0,0
+G702118,Tirol,Schwoich,1582,1359,788,275,144,124,21,0,0,0,0,0,7,0,0
+G702119,Tirol,Söll,2291,1937,1154,370,212,163,27,0,0,0,0,0,11,0,0
+G702120,Tirol,Thiersee,1866,1607,990,271,172,153,12,0,0,0,0,0,9,0,0
+G702121,Tirol,Walchsee,1117,909,623,73,151,49,9,0,0,0,0,0,4,0,0
+G702122,Tirol,Wildschönau,2847,2312,1662,215,240,155,28,0,0,0,0,0,12,0,0
+G702123,Tirol,Wörgl,7564,6163,2281,2164,771,785,107,0,0,0,0,0,55,0,0
+G702124,Tirol,Faggen,197,178,124,27,11,16,0,0,0,0,0,0,0,0,0
+G702125,Tirol,Fendels,161,149,111,14,11,9,1,0,0,0,0,0,3,0,0
+G702126,Tirol,Fiss,596,536,439,43,17,32,2,0,0,0,0,0,3,0,0
+G702127,Tirol,Fliess,2029,1746,982,526,108,109,14,0,0,0,0,0,7,0,0
+G702128,Tirol,Flirsch,647,538,258,182,37,50,10,0,0,0,0,0,1,0,0
+G702129,Tirol,Galtür,533,449,391,19,22,17,0,0,0,0,0,0,0,0,0
+G702130,Tirol,Grins,945,818,444,261,31,66,14,0,0,0,0,0,2,0,0
+G702131,Tirol,Ischgl,1034,873,699,77,42,42,9,0,0,0,0,0,4,0,0
+G702132,Tirol,Kappl,1872,1684,1354,170,81,60,11,0,0,0,0,0,8,0,0
+G702133,Tirol,Kaunerberg,258,203,155,27,9,12,0,0,0,0,0,0,0,0,0
+G702134,Tirol,Kaunertal,412,385,289,42,13,40,1,0,0,0,0,0,0,0,0
+G702135,Tirol,Kauns,322,256,170,47,11,23,2,0,0,0,0,0,3,0,0
+G702136,Tirol,Ladis,372,277,195,42,17,19,3,0,0,0,0,0,1,0,0
+G702137,Tirol,Landeck,5231,4419,1849,1752,270,468,44,0,0,0,0,0,36,0,0
+G702138,Tirol,Nauders,1064,833,547,150,68,54,8,0,0,0,0,0,6,0,0
+G702139,Tirol,Pettneu/Arlberg,1027,854,416,273,54,93,16,0,0,0,0,0,2,0,0
+G702140,Tirol,Pfunds,1788,1488,868,363,104,130,19,0,0,0,0,0,4,0,0
+G702141,Tirol,Pians,568,492,269,148,32,36,7,0,0,0,0,0,0,0,0
+G702142,Tirol,Prutz,1144,956,443,292,75,132,9,0,0,0,0,0,5,0,0
+G702143,Tirol,Ried/Oberinntal,824,671,401,134,60,67,4,0,0,0,0,0,5,0,0
+G702144,Tirol,Schönwies,1157,1029,380,463,70,95,9,0,0,0,0,0,12,0,0
+G702145,Tirol,See,736,626,466,86,37,30,6,0,0,0,0,0,1,0,0
+G702146,Tirol,Serfaus,781,617,476,59,24,54,2,0,0,0,0,0,2,0,0
+G702147,Tirol,Spiss,91,79,57,10,2,3,7,0,0,0,0,0,0,0,0
+G702148,Tirol,St. Anton/Arlberg,1752,1415,943,195,97,147,26,0,0,0,0,0,7,0,0
+G702149,Tirol,Stanz/Landeck,439,349,184,112,16,27,5,0,0,0,0,0,5,0,0
+G702150,Tirol,Strengen,913,804,389,297,46,59,10,0,0,0,0,0,3,0,0
+G702151,Tirol,Tobadill,380,349,222,78,15,31,1,0,0,0,0,0,2,0,0
+G702152,Tirol,Tösens,470,386,229,82,49,21,4,0,0,0,0,0,1,0,0
+G702153,Tirol,Zams,2470,2192,1180,641,110,234,23,0,0,0,0,0,4,0,0
+G702154,Tirol,Abfaltersbach,477,407,337,31,23,14,2,0,0,0,0,0,0,0,0
+G702155,Tirol,Ainet,731,602,409,62,81,46,2,0,0,0,0,0,2,0,0
+G702156,Tirol,Amlach,239,175,98,41,25,10,0,0,0,0,0,0,1,0,0
+G702157,Tirol,Anras,964,843,611,109,61,51,7,0,0,0,0,0,4,0,0
+G702158,Tirol,Assling,1530,1293,916,157,110,96,11,0,0,0,0,0,3,0,0
+G702159,Tirol,Ausservillgraten,698,600,484,41,47,23,3,0,0,0,0,0,2,0,0
+G702160,Tirol,Dölsach,1592,1276,697,289,189,85,15,0,0,0,0,0,1,0,0
+G702161,Tirol,Gaimberg,601,453,311,57,35,47,1,0,0,0,0,0,2,0,0
+G702162,Tirol,Heinfels,693,578,445,54,46,26,2,0,0,0,0,0,5,0,0
+G702163,Tirol,Hopfgarten/Defereggen,609,499,418,27,31,19,4,0,0,0,0,0,0,0,0
+G702164,Tirol,Innervillgraten,706,606,536,20,28,16,3,0,0,0,0,0,3,0,0
+G702165,Tirol,Iselsberg-Stronach,451,321,203,44,47,25,2,0,0,0,0,0,0,0,0
+G702166,Tirol,Kals/Grossglockner,972,647,476,61,70,31,6,0,0,0,0,0,3,0,0
+G702167,Tirol,Kartitsch,685,564,451,35,32,36,5,0,0,0,0,0,5,0,0
+G702168,Tirol,Lavant,199,158,107,20,14,16,0,0,0,0,0,0,1,0,0
+G702169,Tirol,Leisach,671,543,305,124,51,58,4,0,0,0,0,0,1,0,0
+G702170,Tirol,Lienz,9390,7395,3671,1793,888,940,85,0,0,0,0,0,18,0,0
+G702171,Tirol,Matrei/Osttirol,3532,2872,1956,375,343,176,16,0,0,0,0,0,6,0,0
+G702172,Tirol,Nikolsdorf,669,542,336,92,71,37,6,0,0,0,0,0,0,0,0
+G702173,Tirol,Nussdorf-Debant,2265,1875,914,520,240,178,15,0,0,0,0,0,8,0,0
+G702174,Tirol,Oberlienz,1069,857,594,106,98,50,9,0,0,0,0,0,0,0,0
+G702175,Tirol,Obertilliach,568,464,392,31,22,14,3,0,0,0,0,0,2,0,0
+G702176,Tirol,Prägraten/Grossvenediger,923,734,571,51,82,22,7,0,0,0,0,0,1,0,0
+G702177,Tirol,Schlaiten,367,299,215,34,28,15,3,0,0,0,0,0,4,0,0
+G702178,Tirol,Sillian,1537,1240,899,133,126,74,5,0,0,0,0,0,3,0,0
+G702179,Tirol,St. Jakob/Defereggen,753,573,428,31,64,40,5,0,0,0,0,0,5,0,0
+G702180,Tirol,St. Johann/Walde,223,217,163,24,22,8,0,0,0,0,0,0,0,0,0
+G702181,Tirol,St. Veit/Defereggen,590,468,383,30,27,23,4,0,0,0,0,0,1,0,0
+G702182,Tirol,Strassen,627,513,404,52,31,23,2,0,0,0,0,0,1,0,0
+G702183,Tirol,Thurn,466,367,258,28,46,32,2,0,0,0,0,0,1,0,0
+G702184,Tirol,Tristach,985,817,512,127,79,85,10,0,0,0,0,0,4,0,0
+G702185,Tirol,Untertilliach,221,174,114,10,35,10,1,0,0,0,0,0,4,0,0
+G702186,Tirol,Virgen,1515,1154,814,162,114,47,13,0,0,0,0,0,4,0,0
+G702187,Tirol,Bach,480,386,275,44,26,30,1,0,0,0,0,0,10,0,0
+G702188,Tirol,Berwang,458,376,251,53,36,30,5,0,0,0,0,0,1,0,0
+G702189,Tirol,Biberwier,431,341,192,78,30,27,9,0,0,0,0,0,5,0,0
+G702190,Tirol,Bichlbach,556,435,272,86,39,29,7,0,0,0,0,0,2,0,0
+G702191,Tirol,Breitenwang,1016,848,383,239,74,130,16,0,0,0,0,0,6,0,0
+G702192,Tirol,Ehenbichl,534,462,275,99,33,51,4,0,0,0,0,0,0,0,0
+G702193,Tirol,Ehrwald,1782,1385,772,318,159,103,24,0,0,0,0,0,9,0,0
+G702194,Tirol,Elbigenalp,593,487,369,44,29,41,4,0,0,0,0,0,0,0,0
+G702195,Tirol,Elmen,288,235,163,31,14,18,8,0,0,0,0,0,1,0,0
+G702196,Tirol,Forchach,186,152,92,31,11,13,3,0,0,0,0,0,2,0,0
+G702197,Tirol,Grän,346,259,203,25,18,12,1,0,0,0,0,0,0,0,0
+G702198,Tirol,Gramais,38,34,27,3,2,1,0,0,0,0,0,0,1,0,0
+G702199,Tirol,Häselgehr,486,396,270,48,39,32,5,0,0,0,0,0,2,0,0
+G702200,Tirol,Heiterwang,393,321,222,49,18,28,4,0,0,0,0,0,0,0,0
+G702201,Tirol,Hinterhornbach,70,62,55,1,5,1,0,0,0,0,0,0,0,0,0
+G702202,Tirol,Höfen,876,717,389,195,68,57,5,0,0,0,0,0,3,0,0
+G702203,Tirol,Holzgau,315,258,176,33,28,19,0,0,0,0,0,0,2,0,0
+G702204,Tirol,Jungholz,123,90,81,6,2,1,0,0,0,0,0,0,0,0,0
+G702205,Tirol,Kaisers,55,45,45,0,0,0,0,0,0,0,0,0,0,0,0
+G702206,Tirol,Lechaschau,1277,1013,462,297,126,105,12,0,0,0,0,0,11,0,0
+G702207,Tirol,Lermoos,712,568,385,74,50,48,7,0,0,0,0,0,4,0,0
+G702208,Tirol,Musau,268,203,124,46,14,14,2,0,0,0,0,0,3,0,0
+G702209,Tirol,Namlos,75,60,52,4,2,2,0,0,0,0,0,0,0,0,0
+G702210,Tirol,Nesselwängle,336,247,187,28,19,9,2,0,0,0,0,0,2,0,0
+G702211,Tirol,Pfafflar,91,82,63,11,2,5,0,0,0,0,0,0,1,0,0
+G702212,Tirol,Pflach,754,613,293,147,89,63,17,0,0,0,0,0,4,0,0
+G702213,Tirol,Pinswang,298,229,159,35,10,24,1,0,0,0,0,0,0,0,0
+G702214,Tirol,Reutte,3734,2973,1226,1021,258,407,41,0,0,0,0,0,20,0,0
+G702215,Tirol,Schattwald,278,218,178,12,17,7,4,0,0,0,0,0,0,0,0
+G702216,Tirol,Stanzach,306,242,163,40,8,26,4,0,0,0,0,0,1,0,0
+G702217,Tirol,Steeg,494,412,315,36,29,28,3,0,0,0,0,0,1,0,0
+G702218,Tirol,Tannheim,701,538,407,50,47,32,0,0,0,0,0,0,2,0,0
+G702219,Tirol,Vils,1037,835,549,163,55,61,5,0,0,0,0,0,2,0,0
+G702220,Tirol,Vorderhornbach,210,185,108,38,22,11,5,0,0,0,0,0,1,0,0
+G702221,Tirol,Wängle,632,525,309,126,39,41,5,0,0,0,0,0,5,0,0
+G702222,Tirol,Weissenbach/Lech,923,627,285,194,78,53,8,0,0,0,0,0,9,0,0
+G702223,Tirol,Zöblen,177,129,104,5,10,9,0,0,0,0,0,0,1,0,0
+G702224,Tirol,Achenkirch,1473,1109,642,179,163,92,21,0,0,0,0,0,12,0,0
+G702225,Tirol,Aschau/Zillertal,1100,846,550,154,80,54,5,0,0,0,0,0,3,0,0
+G702226,Tirol,Brandberg,249,192,138,24,21,6,1,0,0,0,0,0,2,0,0
+G702227,Tirol,Bruck/Ziller,712,611,396,102,75,28,8,0,0,0,0,0,2,0,0
+G702228,Tirol,Buch/Jenbach,1772,1526,699,417,191,191,17,0,0,0,0,0,11,0,0
+G702229,Tirol,Eben/Achensee,1728,1372,760,299,192,91,25,0,0,0,0,0,5,0,0
+G702230,Tirol,Finkenberg,1114,894,556,201,82,44,8,0,0,0,0,0,3,0,0
+G702231,Tirol,Fügen,2354,1909,1013,479,208,177,21,0,0,0,0,0,11,0,0
+G702232,Tirol,Fügenberg,808,640,446,98,57,30,7,0,0,0,0,0,2,0,0
+G702233,Tirol,Gallzein,388,291,178,53,40,18,2,0,0,0,0,0,0,0,0
+G702234,Tirol,Gerlos,587,462,296,89,40,29,4,0,0,0,0,0,4,0,0
+G702235,Tirol,Gerlosberg,294,228,177,22,19,5,2,0,0,0,0,0,3,0,0
+G702236,Tirol,Hainzenberg,476,368,210,70,57,28,2,0,0,0,0,0,1,0,0
+G702237,Tirol,Hart/Zillertal,934,711,448,132,82,31,14,0,0,0,0,0,4,0,0
+G702238,Tirol,Hippach,1011,760,547,101,66,33,7,0,0,0,0,0,6,0,0
+G702239,Tirol,Jenbach,4611,3750,1306,1485,452,417,71,0,0,0,0,0,19,0,0
+G702240,Tirol,Kaltenbach,761,636,325,209,55,40,5,0,0,0,0,0,2,0,0
+G702241,Tirol,Mayrhofen,2452,1885,1060,361,230,195,31,0,0,0,0,0,8,0,0
+G702242,Tirol,Pill,743,632,399,114,64,46,7,0,0,0,0,0,2,0,0
+G702243,Tirol,Ramsau/Zillertal,983,749,454,158,79,40,16,0,0,0,0,0,2,0,0
+G702244,Tirol,Ried/Zillertal,788,647,391,139,48,52,10,0,0,0,0,0,7,0,0
+G702245,Tirol,Rohrberg,276,224,128,65,21,8,1,0,0,0,0,0,1,0,0
+G702246,Tirol,Schlitters,861,721,441,131,75,50,14,0,0,0,0,0,10,0,0
+G702247,Tirol,Schwaz,8692,7098,3013,2197,703,988,153,0,0,0,0,0,44,0,0
+G702248,Tirol,Schwendau,1002,777,528,116,73,47,11,0,0,0,0,0,2,0,0
+G702249,Tirol,Stans,1335,1171,629,249,128,135,27,0,0,0,0,0,3,0,0
+G702250,Tirol,Steinberg/Rofan,224,181,127,30,15,5,0,0,0,0,0,0,4,0,0
+G702251,Tirol,Strass/Zillertal,555,499,337,80,24,46,8,0,0,0,0,0,4,0,0
+G702252,Tirol,Stumm,1248,1016,564,270,78,93,7,0,0,0,0,0,4,0,0
+G702253,Tirol,Stummerberg,578,403,275,81,23,23,1,0,0,0,0,0,0,0,0
+G702254,Tirol,Terfens,1407,1207,611,253,141,148,41,0,0,0,0,0,13,0,0
+G702255,Tirol,Tux,1349,1146,826,168,69,65,14,0,0,0,0,0,4,0,0
+G702256,Tirol,Uderns,1073,860,402,285,95,56,15,0,0,0,0,0,7,0,0
+G702257,Tirol,Vomp,3039,2583,1253,698,272,297,48,0,0,0,0,0,15,0,0
+G702258,Tirol,Weer,1068,871,472,182,102,98,14,0,0,0,0,0,3,0,0
+G702259,Tirol,Weerberg,1580,1268,867,178,125,71,17,0,0,0,0,0,10,0,0
+G702260,Tirol,Wiesing,1323,1128,508,354,134,106,17,0,0,0,0,0,9,0,0
+G702261,Tirol,Zell/Ziller,1338,1060,578,275,111,89,5,0,0,0,0,0,2,0,0
+G702262,Tirol,Zellberg,462,364,243,67,36,14,2,0,0,0,0,0,2,0,0
+G802263,Vorarlberg,Bartholomäberg,1630,1372,708,283,208,120,15,0,0,0,0,0,4,0,34
+G802264,Vorarlberg,Blons,220,189,151,8,20,8,1,0,0,0,0,0,0,0,1
+G802265,Vorarlberg,Bludenz,9306,7824,2857,2783,778,1139,130,0,0,0,0,0,30,0,107
+G802266,Vorarlberg,Bludesch,1296,1078,425,309,137,165,19,0,0,0,0,0,5,0,18
+G802267,Vorarlberg,Brand,470,365,255,24,43,36,4,0,0,0,0,0,1,0,2
+G802268,Vorarlberg,Bürs,2043,1770,759,565,169,236,20,0,0,0,0,0,6,0,15
+G802269,Vorarlberg,Bürserberg,365,295,171,59,33,27,4,0,0,0,0,0,0,0,1
+G802270,Vorarlberg,Dalaas,1148,1006,415,296,169,113,7,0,0,0,0,0,3,0,3
+G802271,Vorarlberg,Fontanella,313,275,230,9,27,8,0,0,0,0,0,0,0,0,1
+G802272,Vorarlberg,Gaschurn,1202,982,501,193,159,66,25,0,0,0,0,0,2,0,36
+G802273,Vorarlberg,Innerbraz,659,588,240,223,37,77,5,0,0,0,0,0,2,0,4
+G802274,Vorarlberg,Klösterle,539,441,251,122,25,38,4,0,0,0,0,0,0,0,1
+G802275,Vorarlberg,Lech,1036,844,652,61,59,56,13,0,0,0,0,0,0,0,3
+G802276,Vorarlberg,Lorüns,201,182,122,25,13,16,3,0,0,0,0,0,1,0,2
+G802277,Vorarlberg,Ludesch,1812,1466,709,284,191,223,25,0,0,0,0,0,6,0,28
+G802278,Vorarlberg,Nenzing,3827,3305,1463,618,704,408,60,0,0,0,0,0,11,0,41
+G802279,Vorarlberg,Nüziders,3119,2731,1181,844,258,377,39,0,0,0,0,0,5,0,27
+G802280,Vorarlberg,Raggal,581,484,354,31,40,46,4,0,0,0,0,0,2,0,7
+G802281,Vorarlberg,Schruns,2726,2205,1130,376,336,280,31,0,0,0,0,0,11,0,41
+G802282,Vorarlberg,Silbertal,626,550,295,130,66,37,4,0,0,0,0,0,3,0,15
+G802283,Vorarlberg,Sonntag,456,429,364,14,28,20,2,0,0,0,0,0,1,0,0
+G802284,Vorarlberg,St. Anton/Montafon,478,406,213,74,52,41,8,0,0,0,0,0,1,0,17
+G802285,Vorarlberg,St. Gallenkirch,1690,1422,654,374,205,104,18,0,0,0,0,0,9,0,58
+G802286,Vorarlberg,St. Gerold,243,207,153,4,25,18,3,0,0,0,0,0,0,0,4
+G802287,Vorarlberg,Stallehr,171,157,82,44,13,17,0,0,0,0,0,0,0,0,1
+G802288,Vorarlberg,Thüringen,1502,1256,638,206,142,226,28,0,0,0,0,0,5,0,11
+G802289,Vorarlberg,Thüringerberg,489,420,292,45,32,41,2,0,0,0,0,0,0,0,8
+G802290,Vorarlberg,Tschagguns,1670,1356,686,261,207,143,24,0,0,0,0,0,4,0,31
+G802291,Vorarlberg,Vandans,1903,1631,697,339,356,185,25,0,0,0,0,0,10,0,19
+G802292,Vorarlberg,Alberschwende,2030,1701,1116,156,139,220,26,0,0,0,0,0,5,0,39
+G802293,Vorarlberg,Andelsbuch,1573,1380,997,94,108,157,13,0,0,0,0,0,1,0,10
+G802294,Vorarlberg,Au,1180,981,727,74,90,68,9,0,0,0,0,0,0,0,13
+G802295,Vorarlberg,Bezau,1204,976,738,47,76,93,11,0,0,0,0,0,0,0,11
+G802296,Vorarlberg,Bildstein,518,436,272,44,69,37,6,0,0,0,0,0,4,0,4
+G802297,Vorarlberg,Bizau,655,572,433,31,42,61,4,0,0,0,0,0,1,0,0
+G802298,Vorarlberg,Bregenz,18114,14637,5574,4188,1759,2629,293,0,0,0,0,0,61,0,133
+G802299,Vorarlberg,Buch,404,375,265,27,47,36,0,0,0,0,0,0,0,0,0
+G802300,Vorarlberg,Damüls,234,200,172,4,17,7,0,0,0,0,0,0,0,0,0
+G802301,Vorarlberg,Doren,699,623,452,29,70,48,2,0,0,0,0,0,2,0,20
+G802302,Vorarlberg,Egg,2391,2071,1467,136,186,236,23,0,0,0,0,0,4,0,19
+G802303,Vorarlberg,Eichenberg,237,196,152,8,6,25,2,0,0,0,0,0,1,0,2
+G802304,Vorarlberg,Fussach,2230,1833,778,454,303,255,25,0,0,0,0,0,8,0,10
+G802305,Vorarlberg,Gaissau,977,799,404,152,112,102,15,0,0,0,0,0,2,0,12
+G802306,Vorarlberg,Hard,7382,6150,2657,1530,776,964,140,0,0,0,0,0,24,0,59
+G802307,Vorarlberg,Hittisau,1259,1015,700,66,101,107,10,0,0,0,0,0,2,0,29
+G802308,Vorarlberg,Höchst,4674,3852,2071,594,509,567,78,0,0,0,0,0,8,0,25
+G802309,Vorarlberg,Hörbranz,4127,3502,1672,695,522,507,52,0,0,0,0,0,8,0,46
+G802310,Vorarlberg,Hohenweiler,863,714,403,107,68,112,11,0,0,0,0,0,5,0,8
+G802311,Vorarlberg,Kennelbach,1330,1127,502,270,146,173,20,0,0,0,0,0,3,0,13
+G802312,Vorarlberg,Krumbach,664,564,368,62,63,44,5,0,0,0,0,0,2,0,20
+G802313,Vorarlberg,Langen/Bregenz,945,824,560,84,80,78,11,0,0,0,0,0,3,0,8
+G802314,Vorarlberg,Langenegg,708,582,415,52,53,44,5,0,0,0,0,0,1,0,12
+G802315,Vorarlberg,Lauterach,5718,4784,2270,993,640,729,82,0,0,0,0,0,19,0,51
+G802316,Vorarlberg,Lingenau,909,776,578,60,51,68,5,0,0,0,0,0,0,0,14
+G802317,Vorarlberg,Lochau,3892,3061,1515,645,348,471,45,0,0,0,0,0,13,0,24
+G802318,Vorarlberg,Mellau,844,697,500,54,89,44,4,0,0,0,0,0,4,0,2
+G802319,Vorarlberg,Mittelberg,2422,1756,1012,155,356,195,23,0,0,0,0,0,6,0,9
+G802320,Vorarlberg,Möggers,344,296,208,27,37,17,2,0,0,0,0,0,0,0,5
+G802321,Vorarlberg,Reuthe,374,303,205,29,34,34,1,0,0,0,0,0,0,0,0
+G802322,Vorarlberg,Riefensberg,669,580,437,38,64,29,4,0,0,0,0,0,0,0,8
+G802323,Vorarlberg,Schnepfau,328,274,211,18,26,16,0,0,0,0,0,0,1,0,2
+G802324,Vorarlberg,Schoppernau,667,548,432,24,47,40,0,0,0,0,0,0,1,0,4
+G802325,Vorarlberg,Schröcken,154,122,93,6,9,13,0,0,0,0,0,0,0,0,1
+G802326,Vorarlberg,Schwarzach,2317,1976,1034,359,238,287,31,0,0,0,0,0,3,0,24
+G802327,Vorarlberg,Schwarzenberg,1189,1040,776,51,107,89,8,0,0,0,0,0,3,0,6
+G802328,Vorarlberg,Sibratsgfäll,305,271,228,7,14,15,1,0,0,0,0,0,2,0,4
+G802329,Vorarlberg,Sulzberg,1149,1029,804,52,64,86,5,0,0,0,0,0,1,0,17
+G802330,Vorarlberg,Warth,125,93,73,10,4,6,0,0,0,0,0,0,0,0,0
+G802331,Vorarlberg,Wolfurt,5226,4405,2285,791,512,692,67,0,0,0,0,0,12,0,46
+G802332,Vorarlberg,Dornbirn,29058,24279,11271,5089,3216,3949,413,0,0,0,0,0,68,0,273
+G802333,Vorarlberg,Hohenems,9265,7494,3460,1548,1105,1133,140,0,0,0,0,0,28,0,80
+G802334,Vorarlberg,Lustenau,13015,10669,5273,1787,1944,1399,167,0,0,0,0,0,21,0,78
+G802335,Vorarlberg,Altach,3954,3283,1673,629,361,520,51,0,0,0,0,0,12,0,37
+G802336,Vorarlberg,Düns,271,206,121,8,22,39,0,0,0,0,0,0,1,0,15
+G802337,Vorarlberg,Dünserberg,97,88,69,2,5,9,0,0,0,0,0,0,0,0,3
+G802338,Vorarlberg,Feldkirch,19693,16123,7098,3312,2159,2865,320,0,0,0,0,0,84,0,285
+G802339,Vorarlberg,Frastanz,3915,3230,1515,696,567,342,60,0,0,0,0,0,9,0,41
+G802340,Vorarlberg,Fraxern,472,419,293,22,52,45,3,0,0,0,0,0,2,0,2
+G802341,Vorarlberg,Göfis,2020,1749,868,270,254,305,29,0,0,0,0,0,2,0,21
+G802342,Vorarlberg,Götzis,6922,5732,2597,1300,676,970,93,0,0,0,0,0,39,0,57
+G802343,Vorarlberg,Klaus,1897,1557,788,285,164,274,24,0,0,0,0,0,7,0,15
+G802344,Vorarlberg,Koblach,2609,2237,1052,422,313,359,42,0,0,0,0,0,11,0,38
+G802345,Vorarlberg,Laterns,527,422,303,25,42,43,3,0,0,0,0,0,1,0,5
+G802346,Vorarlberg,Mäder,2059,1678,744,368,283,223,22,0,0,0,0,0,8,0,30
+G802347,Vorarlberg,Meiningen,1198,979,448,212,159,129,15,0,0,0,0,0,4,0,12
+G802348,Vorarlberg,Rankweil,7217,6047,2785,1303,745,1001,109,0,0,0,0,0,34,0,70
+G802349,Vorarlberg,Röns,215,176,93,19,14,37,1,0,0,0,0,0,8,0,4
+G802350,Vorarlberg,Röthis,1308,1110,637,147,116,184,15,0,0,0,0,0,3,0,8
+G802351,Vorarlberg,Satteins,1729,1493,686,282,223,242,20,0,0,0,0,0,6,0,34
+G802352,Vorarlberg,Schlins,1360,1124,520,251,124,196,16,0,0,0,0,0,8,0,9
+G802353,Vorarlberg,Schnifis,487,421,245,49,57,55,3,0,0,0,0,0,3,0,9
+G802354,Vorarlberg,Sulz,1420,1242,584,248,147,218,31,0,0,0,0,0,3,0,11
+G802355,Vorarlberg,Übersaxen,418,377,266,39,28,37,3,0,0,0,0,0,1,0,3
+G802356,Vorarlberg,Viktorsberg,266,253,180,21,27,21,2,0,0,0,0,0,2,0,0
+G802357,Vorarlberg,Weiler,1160,946,497,168,118,146,13,0,0,0,0,0,3,0,1
+G802358,Vorarlberg,Zwischenwasser,1999,1643,862,257,214,257,26,0,0,0,0,0,8,0,19
+G902359,Wien,"Wien 1.,   Innere Stadt",28894,9941,4678,2521,683,1890,108,0,0,0,0,0,33,0,28
+G902360,Wien,"Wien 2.,   Leopoldstadt",56732,42921,11654,19053,3648,7477,487,0,0,0,0,0,308,0,294
+G902361,Wien,"Wien 3.,   Landstrasse",56546,42996,14092,16359,3219,8255,500,0,0,0,0,0,279,0,292
+G902362,Wien,"Wien 4.,   Wieden",20951,16264,5841,5035,1069,3938,197,0,0,0,0,0,91,0,93
+G902363,Wien,"Wien 5.,   Margareten",32242,23936,6688,9588,1953,5025,318,0,0,0,0,0,175,0,189
+G902364,Wien,"Wien 6.,   Mariahilf",19974,15273,5041,4735,959,4192,196,0,0,0,0,0,71,0,79
+G902365,Wien,"Wien 7.,   Neubau",19935,15479,4757,4706,945,4726,170,0,0,0,0,0,102,0,73
+G902366,Wien,"Wien 8.,   Josefstadt",16122,12814,4887,3522,823,3324,146,0,0,0,0,0,69,0,43
+G902367,Wien,"Wien 9.,   Alsergrund",27073,20735,7246,6524,1345,5152,242,0,0,0,0,0,122,0,104
+G902368,Wien,"Wien 10., Favoriten",106285,81047,20584,42801,7581,7899,912,0,0,0,0,0,552,0,718
+G902369,Wien,"Wien 11., Simmering",55361,42423,10473,23360,3582,3903,476,0,0,0,0,0,299,0,330
+G902370,Wien,"Wien 12., Meidling",54647,41214,11609,19340,3580,5585,479,0,0,0,0,0,298,0,323
+G902371,Wien,"Wien 13., Hietzing",39078,33056,14420,10667,2259,5063,334,0,0,0,0,0,142,0,171
+G902372,Wien,"Wien 14., Penzing",57810,45927,15320,18898,3571,7048,541,0,0,0,0,0,234,0,315
+G902373,Wien,"Wien 15., Rudolfsheim-Fünfhaus",39315,28542,7501,12930,2544,4807,329,0,0,0,0,0,180,0,251
+G902374,Wien,"Wien 16., Ottakring",56141,43184,12010,19952,3635,6560,474,0,0,0,0,0,263,0,290
+G902375,Wien,"Wien 17., Hernals",31453,24379,8318,9141,2029,4317,281,0,0,0,0,0,123,0,170
+G902376,Wien,"Wien 18., Währing",31886,25633,10566,7506,1722,5325,275,0,0,0,0,0,109,0,130
+G902377,Wien,"Wien 19., Döbling",48921,40186,16581,13935,2867,5970,452,0,0,0,0,0,160,0,221
+G902378,Wien,"Wien 20., Brigittenau",49649,36670,9298,18293,3333,4738,415,0,0,0,0,0,293,0,300
+G902379,Wien,"Wien 21., Floridsdorf",96088,75626,20425,39136,6194,7754,1036,0,0,0,0,0,460,0,621
+G902380,Wien,"Wien 22., Donaustadt",100403,80842,21797,41243,6359,9270,1066,0,0,0,0,0,525,0,582
+G902381,Wien,"Wien 23., Liesing",64815,54149,17711,24191,4073,6922,627,0,0,0,0,0,307,0,318

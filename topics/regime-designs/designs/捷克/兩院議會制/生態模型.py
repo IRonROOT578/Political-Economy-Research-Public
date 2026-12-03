@@ -38,13 +38,40 @@ POS = {
     "Přísaha": (0.3, 0.2),
     "ČSSD": (-0.1, 0.8),
     "KSČM": (0.8, 0.9),
+    # 2017（2021 年三黨合組 SPOLU）
+    "ODS": (-0.5, -0.7),
+    "KDU": (-0.6, -0.1),
+    "TOP09": (-0.9, -0.6),
 }
+# 計算層用當屆位置（notes/算法/選舉結果計算方式.md）：2017 年 ANO 剛從反建制的中間派起家，
+# 還沒轉向後來的退休金、反綠色新政與疑歐路線，地緣、社經都比 2021 以後中間。
+POS_BY_YEAR = {2017: {"ANO": (0.0, 0.5)},
+               # 經典大選 2013：ANO 初次參選，反貪、技術官僚、偏右的經濟；破曉（Úsvit，SPD 前身）主權民粹；
+               # 綠黨與自由公民黨只在這屆的表；其他黨用共用位置
+               2013: {"ANO": (-0.2, 0.1), "Úsvit": (0.8, 0.3), "SZ": (-0.8, 0.2), "Svobodní": (0.6, -0.9)}}
+BASE_POS = dict(POS)
+
+
+def use_year(year):
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(POS_BY_YEAR.get(year, {}))
 # 選民三型：(比例, 地緣權重, 社經權重)
 TYPES = [(0.5, 1.0, 0.4), (0.2, 0.4, 1.0), (0.3, 0.8, 0.5)]
 OTHER_POS = [(0.3, (-0.3, 0.0)), (0.4, (0.6, 0.3)), (0.3, (0.0, 0.4))]
 
 P25 = ["ANO", "SPOLU", "STAN", "Piráti", "SPD", "AUTO", "Stačilo", "其他"]
 P21 = ["SPOLU", "ANO", "PirSTAN", "SPD", "Přísaha", "ČSSD", "KSČM", "其他"]
+P17 = ["ANO", "ODS", "Piráti", "SPD", "KSČM", "ČSSD", "KDU", "TOP09", "STAN", "其他"]
+P13 = ["ČSSD", "ANO", "KSČM", "TOP09", "ODS", "Úsvit", "KDU", "SZ", "Piráti", "Svobodní", "其他"]
+PARTIES = {2025: P25, 2021: P21, 2017: P17, 2013: P13}
+YEARS = (2025, 2021, 2017, 2013)
+# 現行 200 席（D'Hondt、14 州、5% 門檻）
+ACTUAL = {
+    2025: None, 2021: None,
+    2017: {"ANO": 78, "ODS": 25, "Piráti": 22, "SPD": 22, "KSČM": 15, "ČSSD": 15, "KDU": 10, "TOP09": 7, "STAN": 6},
+    2013: {"ČSSD": 50, "ANO": 47, "KSČM": 33, "TOP09": 26, "ODS": 16, "Úsvit": 14, "KDU": 14},
+}
 # 州：(2026 人口, 複數區, 2025 得票 %（P25 順序）, 2025 投票率, 2021 得票 %（P21 順序）, 2021 投票率)
 REGION = {
     "布拉格": (1407084, "布拉格", (19.83, 33.97, 13.40, 16.89, 5.23, 5.15, 2.75, 2.66), 71.44,
@@ -221,7 +248,7 @@ def pairwise_winner(cands, groups, weight):
 
 
 def smd_seats(year, counts, types=TYPES, override=None, shift=False):
-    parties = P25 if year == 2025 else P21
+    parties = PARTIES[year]
     cands = [p for p in parties if p != "其他"]
     groups = voter_groups(cands, types)
     out = {p: 0 for p in cands}
@@ -246,7 +273,7 @@ def smd_seats(year, counts, types=TYPES, override=None, shift=False):
 
 
 def list_seats(year, override=None):
-    parties = P25 if year == 2025 else P21
+    parties = PARTIES[year]
     out = {p: 0 for p in parties}
     agg = {}
     for u in apply(year, override):
@@ -271,6 +298,18 @@ def head_of_gov(total):
     worst = min((P[(w, b)] for b in parties if b != w), default=total[w])
     head_of_gov.last = {b: (P[(w, b)], P[(b, w)]) for b in parties if b != w}
     return w, cyc, worst
+
+
+def coalition(head, total, need=101):
+    """由首長的黨往外依政策距離（首長選舉的權重 0.8／0.5）加黨到 ≥101。"""
+    order = rank_from(POS[head], [p for p in total if total[p] and p != "其他"], 0.8, 0.5)
+    out, n = [], 0
+    for p in order:
+        out.append(f"{p} {total[p]}")
+        n += total[p]
+        if n >= need:
+            break
+    return "＋".join(out) + f"＝{n}"
 
 
 def national(year):
@@ -301,6 +340,7 @@ def fmt(d):
 
 
 def chamber(year, types=TYPES, override=None, shift=False):
+    use_year(year)
     smd, st, by = smd_seats(year, SMD_N, types, override, shift)
     lst = list_seats(year, override)
     total = {k: smd.get(k, 0) + lst.get(k, 0) for k in set(smd) | set(lst)}
@@ -334,21 +374,25 @@ def main():
     print("眾議院單一選區數：", SMD_N)
     print("參議院選區數：", SEN_N)
     print("複數選區 M：", LIST_M)
-    for year in (2025, 2021):
+    for year in YEARS:
         smd, lst, total, st, by = chamber(year)
         w, cyc, worst = head_of_gov(total)
         print(f"\n## 眾議院 {year}-10")
         print("全國（逐投票區加總）：", {p: round(v * 100, 1) for p, v in national(year).items()})
+        if ACTUAL[year]:
+            print("現行 200：", fmt(ACTUAL[year]))
         print("單一 110：", fmt(smd), st)
         print("布拉格：", fmt({p: by["布拉格"].count(p) for p in set(by["布拉格"])}))
         print("複數 90：", fmt(lst))
         print("全院 200：", fmt(total))
         print(f"行政首長：{w}；循環 {cyc}；最弱一場對決 {worst:.0f} 票")
         print("    對決：", "、".join(f"對{b} {a:.0f}:{c:.0f}" for b, (a, c) in head_of_gov.last.items()))
+        print("    組閣：", coalition(w, total))
         print(f"    勝者單獨：全院 {total[w]}（≥101 {total[w] >= 101}；≥120 {total[w] >= 120}）"
               f"；複數 {lst.get(w, 0)}（≥54 {lst.get(w, 0) >= 54}）")
         sen, sst, _ = smd_seats(year, SEN_N)
         print("參議院 81（假設同一次民意全部改選）：", fmt(sen), sst)
+    use_year(2021)
     fp = national(2021)
     print(f"\n## 總統 2023（2021-10 眾議院名單票 × 參選方層）：{_pfmt(presidential_list(fp), fp)}")
 

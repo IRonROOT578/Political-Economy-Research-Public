@@ -3,7 +3,7 @@
     python _build_ep2019.py <維基原始碼> 資料/ge-2019.csv 資料/ep-2019.csv
 
 - 來源：維基「Results of the 2019 European Parliament election in the United Kingdom by Westminster constituency」
-  （原始碼 action=raw；計票區得票估計到國會選區）。英國選舉委員會網站對自動存取回 403，未繞過。
+  （原始碼 action=raw；計票區得票估計到國會選區）。英國選舉委員會網站對自動存取回 403。
 - 欄位與 ge-2019.csv 相同（地區、選區、經度、緯度、有效票、各黨）；選區名稱、座標、地區取自 ge-2019.csv。
 - 政黨：Brexit Party→Reform（同一黨，2021 年改名）；Change UK、UKIP、其他→其他；北愛爾蘭（表中沒有）沿用 2019 國會選舉得票。
 - 用途：英國沒有全國政黨名單票；歐洲議會選舉是唯一的全國比例代表政黨票，當作「第一偏好＝政黨票」的對照版。

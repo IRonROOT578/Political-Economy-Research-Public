@@ -8,6 +8,7 @@
 
 得票：國家選舉委員會開放資料 opendata.valimised.ee（RK_2023）逐投票所紙本票＋市鎮網路票依比例分回 → 資料/rk-2023.csv
 （_build_ee.py；405 個投票所；選區×政黨總數與官方一致，網路票分回投票所是推估）。
+2015（經典）：rk2015.vvk.ee 網頁表格逐投票所紙本＋網路（同 2019，網路票按投票所公布）→ 資料/rk-2015.csv（_build_ee2015.py；547 個；不含海外）。
 2019：rk2019.valimised.ee 網頁表格逐投票所紙本＋網路（網路票按選民所屬投票所公布）→ 資料/rk-2019.csv（_build_ee2019.py；451 個）。
 座標：Wikidata EHAK 代碼（P1140）。
 區：12 個現行選區合成 7 個區（塔林西、塔林東、哈留－拉普拉、西部、東北、南部、塔爾圖）。區內依座標 Hilbert 序連續切單一選區。
@@ -37,6 +38,20 @@ POS = {
     "EÜVP": (0.6, 0.5),     # 聯合左翼（Koos／EÜVP；2026 Vasakliit）
     "ERK": (0.45, 0.9),     # 民族主義者與保守派（2024 自 EKRE 分出）
 }
+# 計算層用當屆位置（notes/算法/選舉結果計算方式.md）。只在當屆出現的黨也放這裡、不放 POS：
+# 參選方層用整張位置表判斷「相鄰政黨」，多放不參選的黨會改變其他屆的共同提名。
+POS_BY_YEAR = {2015: {
+    "KESK": (0.4, 0.2),     # 2015 仍由 Savisaar 領導、與統一俄羅斯黨有合作協議，基本盤是俄語選民（2016 起 Ratas 轉向）
+    "IRL": (-0.5, 0.5),     # 祖國與共和聯盟（2018 改名祖國）
+    "EVA": (-0.6, 0.1),     # 自由黨（Vabaerakond，中右、反建制）
+}}
+BASE_POS = dict(POS)
+
+
+def use_year(year):
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(POS_BY_YEAR.get(year, {}))
 TYPES = [(0.5, 1.0, 0.5), (0.2, 0.5, 1.0), (0.3, 0.8, 0.8)]
 OTHER_POS = [(0.5, (0.2, 0.3)), (0.5, (-0.4, 0.0))]
 BALANCED = (0.8, 0.8)
@@ -50,7 +65,8 @@ ABROAD = "海外"   # 2023 檔沒有海外列（海外票併入各選區）；�
 SMD_TOTAL, LIST_TOTAL, NEED = 61, 40, 51
 
 # 偏好引擎參數（notes/sdd/距離模型-計劃.md）：陣營、陣營加分 β、選民分散 s、政黨反感 α
-BLOC = {p: ("俄語、主權" if POS[p][0] > 0 else "親西方") for p in POS}
+BLOC = {p: ("俄語、主權" if xy[0] > 0 else "親西方")
+        for p, xy in {**POS, **{k: v for y in POS_BY_YEAR.values() for k, v in y.items()}}.items()}
 BETA, SPREAD, ALPHA = 0.0, 0.0, {}
 
 
@@ -285,10 +301,11 @@ def chamber(us, types=TYPES, shift=False):
 
 
 ACTUAL = {
+    2015: ("改革黨 30、中間黨 27、社民黨 15、祖國與共和聯盟 14、自由黨 8、EKRE 7（101）", "Rõivas（改革黨）：改革黨＋社民黨＋祖國與共和聯盟 59；2016-11 起 Ratas：中間黨＋社民黨＋祖國與共和聯盟 56"),
     2019: ("改革黨 34、中間黨 26、EKRE 19、祖國 12、社民黨 10（101）", "Ratas（中間黨）：中間黨＋EKRE＋祖國 57；2021-01 起 Kallas：改革黨＋中間黨 60"),
     2023: ("改革黨 37、EKRE 17、中間黨 16、Eesti 200 14、社民黨 9、祖國 8（101）", "Kallas（改革黨）：改革黨＋Eesti 200＋社民黨 60；2024-07 起 Michal；2025-03 社民黨出局，改革黨＋Eesti 200"),
 }
-NAMES = {2023: "2023-03", 2019: "2019-03"}
+NAMES = {2023: "2023-03", 2019: "2019-03", 2015: "2015-03（經典）"}
 
 
 def projection():
@@ -305,7 +322,8 @@ def projection():
     return scale(us, t)
 
 
-def report(label, us):
+def report(label, us, year=None):
+    use_year(year)
     smd, lst, total, st, by = chamber(us)
     pm, cyc, duel = head_of_gov(total)
     seq, acc = coalition(total, pm)
@@ -320,7 +338,7 @@ def report(label, us):
     return total
 
 
-YEARS = [y for y in (2023, 2019) if os.path.exists(os.path.join(HERE, "資料", f"rk-{y}.csv"))]
+YEARS = [y for y in (2023, 2019, 2015) if os.path.exists(os.path.join(HERE, "資料", f"rk-{y}.csv"))]
 
 
 def main():
@@ -348,7 +366,7 @@ def main():
         return
     for y in YEARS:
         print("\n實際：", ACTUAL[y][0], "；", ACTUAL[y][1])
-        report(NAMES[y], units(y))
+        report(NAMES[y], units(y), y)
 
 
 if __name__ == "__main__":

@@ -35,14 +35,29 @@ def scaled_units(target):
     return out
 
 
+# 計算層：經典大選的當屆位置（經濟、文化）；只列和現在不同的黨
+POS_BY_YEAR = {
+    "1993": {"工黨": (0.0, -0.3),        # 1984–90 市場化改革後，經濟上偏中間
+             "國家黨": (0.65, 0.35),     # 1990–93 大幅削減福利
+             "綠黨": (-0.7, -0.5),        # 聯盟（Alliance）：新工黨、綠黨、毛利、民主黨的左派聯合
+             "紐西蘭優先": (-0.1, 0.6)},  # 經濟民族主義、反私有化
+    "1996": {"工黨": (-0.2, -0.3), "國家黨": (0.6, 0.35), "綠黨": (-0.7, -0.5),
+             "紐西蘭優先": (-0.1, 0.6), "行動黨": (0.9, 0.2)},
+}
+
+
 def main():
     sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
     # 2026-11-07 大選暫定開票（全國政黨票；逐投票所檔尚未公開，用 2023 投票所地理縮放）＋大選前民調
     rows = []
-    for fn in ("ge-2026-prelim.csv", "polls.csv"):
+    files = sys.argv[1:] or ("ge-2026-prelim.csv", "polls.csv")   # 經典大選：python 民調推估.py 經典大選.csv
+    for fn in files:
         with open(os.path.join(HERE, "資料", fn), encoding="utf-8") as f:
             rows += list(csv.DictReader(f))
+    base_pos = dict(m.POS)
     for r in rows:
+        m.POS.clear(); m.POS.update(base_pos)
+        m.POS.update(POS_BY_YEAR.get(r["fieldwork"][:4], {}))   # 計算層：經典大選用當屆的政黨位置
         pct = {k: float(v) for k, v in r.items() if k not in ("poll", "fieldwork", "n") and v not in ("", "–")}
         s = sum(pct.values())
         target = {p: v / s for p, v in pct.items()}

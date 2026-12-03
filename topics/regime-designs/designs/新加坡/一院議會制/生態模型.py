@@ -38,6 +38,17 @@ POS = {
     "PV": (0.8, 0.4),
     "RP": (0.8, 0.5),
 }
+# 計算層用當屆位置：只在當屆出現的黨放這裡、不放 POS（參選方層 universe＝整張位置表，多放會改變其他屆的共同提名）
+POS_BY_YEAR = {2015: {"SF": (0.6, 0.5)}}   # 新加坡人優先（Singaporeans First，2015 後解散）
+BASE_POS = dict(POS)
+
+
+def use_year(year):
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(POS_BY_YEAR.get(year, {}))
+
+
 # 選民三型：(比例, 體制權重, 經濟權重)
 TYPES = [(0.5, 1.0, 0.4), (0.2, 0.4, 1.0), (0.3, 0.8, 0.5)]
 
@@ -110,15 +121,50 @@ GE2020 = {
     "Tanjong Pagar": ("中區", 5, 134494, {'PAP': 78330, 'PSP': 45807}),
     "West Coast": ("西南", 5, 146089, {'PAP': 71658, 'PSP': 66996}),
 }
-DATA = {2025: GE2025, 2020: GE2020}
+# 經典大選 2015（_parse_wiki2015.py 解析維基 By constituency 表，引選舉局公報）。第三欄是選民數（同上方兩屆的用法）。
+# CDC 沿用 GE2020 的同名選區；2015 年才有的 Fengshan、Punggol East、Sengkang West 依地理放東南、東北、東北。
+# Tanjong Pagar 集選區 2015 年不戰而勝，沒有得票：假設 PAP 75%、WP 25%，選民 131,000（約略）。
+GE2015 = {
+    "Bukit Batok": ("西南", 1, 27077, {'PAP': 18234, 'SDP': 6588}),
+    "Bukit Panjang": ("西北", 1, 34317, {'PAP': 21954, 'SDP': 10152}),
+    "Fengshan": ("東南", 1, 23427, {'PAP': 12417, 'WP': 9176}),
+    "Hong Kah North": ("西南", 1, 28145, {'PAP': 19628, 'SPP': 6627}),
+    "Hougang": ("東北", 1, 24097, {'WP': 13027, 'PAP': 9565}),
+    "MacPherson": ("東南", 1, 28511, {'PAP': 17251, 'WP': 8833}),
+    "Mountbatten": ("東南", 1, 24143, {'PAP': 15331, 'SPP': 6004}),
+    "Pioneer": ("西南", 1, 25458, {'PAP': 18017, 'NSP': 5581}),
+    "Potong Pasir": ("中區", 1, 17407, {'PAP': 10602, 'SPP': 5368}),
+    "Punggol East": ("東北", 1, 34466, {'PAP': 16977, 'WP': 15818}),
+    "Radin Mas": ("中區", 1, 28906, {'PAP': 20246, 'RP': 3333}),
+    "Sengkang West": ("東北", 1, 30119, {'PAP': 17586, 'WP': 10721}),
+    "Yuhua": ("西南", 1, 22617, {'PAP': 15324, 'SDP': 5512}),
+    "Chua Chu Kang": ("西南", 4, 119931, {'PAP': 84850, 'PPP': 25475}),
+    "East Coast": ("東南", 4, 99118, {'PAP': 55093, 'WP': 35622}),
+    "Holland-Bukit Timah": ("西北", 4, 104491, {'PAP': 62786, 'SDP': 31494}),
+    "Jalan Besar": ("中區", 4, 102540, {'PAP': 63644, 'WP': 30302}),
+    "Marsiling-Yew Tee": ("西北", 4, 107599, {'PAP': 68546, 'SDP': 31185}),
+    "West Coast": ("西南", 4, 99300, {'PAP': 71214, 'RP': 19426}),
+    "Aljunied": ("東北", 5, 148142, {'WP': 70050, 'PAP': 67424}),
+    "Bishan-Toa Payoh": ("中區", 5, 129975, {'PAP': 86701, 'SPP': 31108}),
+    "Jurong": ("西南", 5, 130498, {'PAP': 95228, 'SF': 24869}),
+    "Marine Parade": ("東南", 5, 146244, {'PAP': 85138, 'WP': 47753}),
+    "Nee Soon": ("西北", 5, 132289, {'PAP': 82287, 'WP': 40841}),
+    "Sembawang": ("西北", 5, 144672, {'PAP': 96718, 'NSP': 37087}),
+    "Tampines": ("東北", 5, 143518, {'PAP': 95305, 'NSP': 36943, 'SF': 25998}),
+    "Tanjong Pagar": ("中區", 5, 131000, {'PAP': 91700, 'WP': 30567}),
+    "Ang Mo Kio": ("中區", 6, 187771, {'PAP': 135316, 'RP': 36758}),
+    "Pasir Ris-Punggol": ("東北", 6, 187396, {'PAP': 125166, 'SDA': 46550}),
+}
+DATA = {2025: GE2025, 2020: GE2020, 2015: GE2015}
 # 複數區：以 CDC 為底，把幾個選區移到鄰區，讓 5 區人口相近（01 §3.2）
 LIST_MOVE = {
     2025: {"Ang Mo Kio": "東北", "Pasir Ris-Changi": "東南", "Bukit Panjang": "西南"},
     2020: {"Aljunied": "東南", "Hougang": "東南", "Yio Chu Kang": "東北", "Kebun Baru": "東北",
            "Potong Pasir": "東南", "Radin Mas": "西南"},
+    2015: {"Aljunied": "東南", "Radin Mas": "西南", "Sengkang West": "中區", "Bishan-Toa Payoh": "東北"},   # 五區在 ±6.2% 內
 }
 # 現行制度下的實際席次
-ACTUAL = {2025: {"PAP": 87, "WP": 10}, 2020: {"PAP": 83, "WP": 10}}
+ACTUAL = {2025: {"PAP": 87, "WP": 10}, 2020: {"PAP": 83, "WP": 10}, 2015: {"PAP": 83, "WP": 6}}
 SMD, LIST, LIST_M = 60, 40, 8
 
 
@@ -304,6 +350,7 @@ def national(year):
 
 
 def chamber(year, types=TYPES, seed=7, sd=2.5, swing=0.0, mode="local"):
+    use_year(year)
     smd, st, by, n_of = smd_seats(year, types, seed, sd, swing)
     lst = list_seats(year, swing, mode)
     total = {k: smd.get(k, 0) + lst.get(k, 0) for k in set(smd) | set(lst)}
@@ -355,7 +402,7 @@ def main():
         print()
         for label, types in (("基準", TYPES), ("全部重體制", [(1.0, 1.0, 0.4)]), ("全部重經濟", [(1.0, 0.4, 1.0)])):
             print(f"總統 2023（2020 國會得票）{label}：{_pfmt(presidential_list(national(2020), types), national(2020))}")
-    for year in (2025, 2020):
+    for year in (2025, 2020, 2015):
         smd, lst, total, st, by = chamber(year)
         n_of = smd_seats(year)[3]
         w, cyc, worst = head_of_gov(total)
@@ -376,6 +423,7 @@ def main():
         print("全院 100：", fmt(total), "；現行實際：", ACTUAL[year])
         print(f"行政首長：{w}；循環 {cyc}；最弱一場對決 {worst:.0f} 票")
         print("    ", gates(total, lst))
+    use_year(2020)
     fp = national(2020)
     print(f"\n## 總統 2023（2020-07 國會得票 × 參選方層）：{_pfmt(presidential_list(fp), fp)}")
 

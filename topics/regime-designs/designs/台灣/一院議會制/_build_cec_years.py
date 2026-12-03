@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
-"""從 votedata.zip 建 村里-YYYY.csv、名單-YYYY.csv（2016、2012）。
+"""從 votedata.zip 建 村里-YYYY.csv、名單-YYYY.csv（2016、2012；經典大選 2008）。
+
+    python -I _build_cec_years.py [votedata.zip 路徑] [年份 ...]
 
 中間第三黨：當時無民眾黨 → 政黨票把「親民黨」寫進「民眾黨」欄（供 top-3 孔多賽中位槽）；
 總統票「民眾黨」欄＝宋楚瑜。名單檔仍用真實黨名（親民黨另列）。
@@ -13,6 +15,9 @@ from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "資料")
 Z = os.path.join(DATA, "raw", "votedata.zip")
+import sys  # noqa: E402
+if len(sys.argv) > 1 and sys.argv[1].endswith(".zip"):
+    Z = sys.argv[1]
 
 COUNTY_TO_REGION = {
     "臺北市": "臺北市", "新北市": "新北市", "臺中市": "臺中＋彰化", "彰化縣": "臺中＋彰化",
@@ -165,7 +170,7 @@ def build_year(year, party_dir_parts, pres_dir_parts, party_ctks, party_cand, pa
     pres_map = {}
     for r in pcand:
         no, name, pcode = r[5], r[6], r[7]
-        if name in ("蔡英文",):
+        if name in ("蔡英文", "謝長廷"):
             pres_map[no] = "民進黨"
         elif name in ("馬英九", "朱立倫", "韓國瑜", "侯友宜"):
             pres_map[no] = "國民黨"
@@ -238,7 +243,7 @@ def build_year(year, party_dir_parts, pres_dir_parts, party_ctks, party_cand, pa
             if camp:
                 pres_v[key][camp] += votes
 
-    RENAME = {"桃園縣": "桃園市", "臺南縣": "臺南市", "高雄縣": "高雄市", "臺中縣": "臺中市"}
+    RENAME = {"桃園縣": "桃園市", "臺南縣": "臺南市", "高雄縣": "高雄市", "臺中縣": "臺中市", "臺北縣": "新北市"}
 
     # 寫村里
     rows_out = []
@@ -305,6 +310,16 @@ def build_year(year, party_dir_parts, pres_dir_parts, party_ctks, party_cand, pa
 
 
 def main():
+    want = [a for a in sys.argv[1:] if a.isdigit()]
+    if want == ["2008"]:   # 經典大選：2008 立委（單一選區兩票制第一次；親民黨未提不分區名單）
+        build_year(
+            2008,
+            ("2008立委", "不分區政黨"),
+            ("20080322-總統",),
+            "elctks.csv", "elcand.csv", "elbase.csv", "elpaty.csv",
+            "elctks.csv", "elcand.csv",
+        )
+        return
     build_year(
         2016,
         ("2016總統立委", "不分區政黨"),

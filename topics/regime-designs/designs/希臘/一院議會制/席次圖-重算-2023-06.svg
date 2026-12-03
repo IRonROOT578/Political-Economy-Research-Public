@@ -47,7 +47,7 @@
 <circle cx="-18.0298" cy="-3.2719" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-17.6639" cy="-4.8749" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-17.1558" cy="-6.4387" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-16.5096" cy="-7.9506" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-16.5096" cy="-7.9506" r="0.6703" fill="#E2007A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-15.7305" cy="-9.3985" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-14.8247" cy="-10.7707" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-13.7995" cy="-12.0563" r="0.6703" fill="#009E3D" stroke="#ffffff" stroke-width="0.04"/>
@@ -227,9 +227,9 @@
 <rect x="-20.503" y="1.350" width="1.05" height="1.05" fill="#E3001B" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.153" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">KKE 7</text>
 <rect x="-6.611" y="1.350" width="1.05" height="1.05" fill="#E2007A" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-5.261" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">SYRIZA 28</text>
+<text x="-5.261" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">SYRIZA 29</text>
 <rect x="7.281" y="1.350" width="1.05" height="1.05" fill="#009E3D" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="8.631" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PASOK 32</text>
+<text x="8.631" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PASOK 31</text>
 <rect x="-20.503" y="2.900" width="1.05" height="1.05" fill="#0077BE" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.153" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">ND 148</text>
 <rect x="-6.611" y="2.900" width="1.05" height="1.05" fill="#1A3D6E" stroke="#555" stroke-width="0.06" rx="0.12"/>

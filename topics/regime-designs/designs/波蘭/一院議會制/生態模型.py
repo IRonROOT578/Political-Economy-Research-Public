@@ -2,11 +2,11 @@
 
 偏好位置與選民類型是**假設**（見 12 §2），改假設就重跑，不要手改表。
 
-    python 生態模型.py              # 2023-10、2019-10 眾議院重算；2025 總統 top-3
+    python 生態模型.py              # 2023-10、2019-10、2015-10 眾議院重算；2025 總統 top-3
     python 生態模型.py --sweep      # 敏感度
     python 生態模型.py --projection # 推估第 3 屆
 
-得票：PKW 逐投票所（obwód）名單票 → 資料/sejm-2023.csv、sejm-2019.csv（_build_sejm.py；2023 年 31,495 個）。
+得票：PKW 逐投票所（obwód）名單票 → 資料/sejm-2023.csv（31,495 個）、sejm-2019.csv（27,415 個）、sejm-2015.csv（27,857 個）。
 區：12 個國內區＋海外（見 01 §2）。區內依鄉鎮座標（Wikidata TERYT P1653）的 Hilbert 序連續切單一選區。
 全院 340＝單一 204（top-3 孔多賽）＋複數 136（12 國內區＋海外 1 區，聖拉古、無門檻）。
 偏好：二維（地緣：歐盟整合 −1 … 主權 +1；經濟：國家、福利 −1 … 市場 +1）。每黨選民分三型。
@@ -36,6 +36,34 @@ POS = {
     "BS": (0.1, 0.0),
     "MN": (-0.3, 0.0),
 }
+# 只在當屆出現的黨放這裡、不放 POS：參選方層用整張位置表判斷「相鄰政黨」，多放不參選的黨會改變其他屆的共同提名
+# （曾因此讓 2023 的 MN 單一席次消失）。
+POS_BY_YEAR = {
+    2015: {
+        "PiS": (0.55, -0.6),   # 2015 主打社會福利＋疑歐主權
+        "PO": (-0.7, 0.45),      # 2015 公民綱領（併入 KO 前）
+        "N": (-0.75, 0.7),        # 2015 現代黨（親歐、自由市場）
+        "ZL": (-0.75, -0.55),     # 2015 聯合左翼（SLD＋TR＋綠黨）
+        "Kukiz15": (0.45, 0.1),   # 2015 反建制主權右翼民粹
+        "KORWiN": (0.85, 0.9),    # 2015 自由意志主義主權派（Konf 前身）
+    },
+    # 經典大選（KBW 歷史資料庫逐投票所，_build_classic.py）
+    2011: {
+        "PO": (-0.6, 0.45),       # 執政四年的公民綱領
+        "SLD": (-0.6, -0.55),     # 民主左派聯盟
+        "RP": (-0.85, 0.2),       # 帕利科特運動：世俗、反教權、親歐、經濟中間
+        "PJN": (0.25, 0.2),       # 波蘭最重要（2010 自 PiS 分出的溫和保守派）
+        "KORWiN": (0.85, 0.9),    # 新右派（KORWiN 前身）
+    },
+    2007: {
+        "PiS": (0.5, -0.45),      # 剛下台的執政黨
+        "PO": (-0.55, 0.55),      # 2007 公民綱領：親歐、自由市場
+        "LiD": (-0.7, -0.35),     # 左派與民主人士（SLD＋SdPl＋民主黨）
+        "LPR": (0.9, -0.4),       # 波蘭家庭聯盟：民族天主教
+        "SO": (0.35, -0.9),       # 自衛黨：農民民粹
+    },
+}
+CUR_YEAR = [2023]
 # 選民三型：(比例, 地緣權重, 經濟權重)
 TYPES = [(0.5, 1.0, 0.4), (0.2, 0.4, 1.0), (0.3, 0.8, 0.6)]
 OTHER_POS = [(0.4, (0.3, 0.0)), (0.3, (-0.3, 0.0)), (0.3, (0.0, -0.4))]
@@ -48,13 +76,19 @@ SMD_TOTAL, LIST_TOTAL, NEED = 204, 136, 171
 
 
 # 偏好引擎參數（notes/sdd/距離模型-計劃.md）：陣營、陣營加分 β、選民分散 s、政黨反感 α
-BLOC = {"KO": "10/15 聯盟", "TD": "10/15 聯盟", "PL2050": "10/15 聯盟", "PSL": "10/15 聯盟", "Lewica": "10/15 聯盟",
-        "PiS": "右派", "R+": "右派", "Konf": "右派", "KKP": "右派"}
+BLOC = {"KO": "10/15 聯盟", "PO": "10/15 聯盟", "N": "10/15 聯盟", "TD": "10/15 聯盟", "PL2050": "10/15 聯盟",
+        "PSL": "10/15 聯盟", "Lewica": "10/15 聯盟", "ZL": "10/15 聯盟", "Razem": "10/15 聯盟",
+        "PiS": "右派", "R+": "右派", "Kukiz15": "右派", "Konf": "右派", "KORWiN": "右派", "KKP": "右派"}
 BETA, SPREAD, ALPHA = 0.0, 0.0, {}
 
 
+def cur_pos():
+    over = POS_BY_YEAR.get(CUR_YEAR[0], {})
+    return {**POS, **over} if over else POS
+
+
 def prefs():
-    return Prefs(POS, BLOC, BETA, SPREAD, ALPHA)
+    return Prefs(cur_pos(), BLOC, BETA, SPREAD, ALPHA)
 
 
 def largest_remainder(weights, seats):
@@ -197,11 +231,11 @@ def single_seats(us, types=TYPES, shift=False):
             for u in part:
                 for p, v in u[5].items():
                     d[p] = d.get(p, 0) + v
-            cands = [p for p in d if p in POS and d[p] > 0]
+            cands = [p for p in d if p in cur_pos() and d[p] > 0]
             _g = voter_groups(cands, types)
             _w = lambda s: d.get(s, 0)
             # 參選方層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py；notes/算法/選舉結果計算方式.md）
-            finals = _finals_for({p: d[p] for p in cands}, 3, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], POS)
+            finals = _finals_for({p: d[p] for p in cands}, 3, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], cur_pos())
             w, cyc, _ = pairwise_winner(finals, _g, _w)
             out[w] = out.get(w, 0) + 1
             by.setdefault(reg, {})
@@ -235,7 +269,7 @@ def list_seats(us):
 
 
 def head_of_gov(total):
-    parties = [p for p, n in total.items() if n and p in POS]
+    parties = [p for p, n in total.items() if n and p in cur_pos()]
     pr = prefs()
     groups = [(p, 1.0, pr.rank(pr.pos[p], p, parties, BALANCED)) for p in parties]
     w, cyc, Pw = pairwise_winner(parties, groups, lambda s: total.get(s, 0))
@@ -290,6 +324,9 @@ def chamber(us, types=TYPES, shift=False):
 ACTUAL = {
     2023: ("PiS 194、KO 157、TD 65、Lewica 26、Konf 18（460）", "Tusk（KO）：KO＋TD＋Lewica 248"),
     2019: ("PiS 235、KO 134、Lewica 49、PSL 30、Konf 11、MN 1（460）", "Morawiecki（PiS）：PiS 單獨 235"),
+    2011: ("PO 207、PiS 157、RP 40、PSL 28、SLD 27、MN 1（460）", "Tusk II（PO）：PO＋PSL 235"),
+    2007: ("PO 209、PiS 166、LiD 53、PSL 31、MN 1（460）", "Tusk I（PO）：PO＋PSL 240"),
+    2015: ("PiS 235、PO 138、Kukiz15 42、N 28、PSL 16、MN 1（460）", "Szydło（PiS）：PiS 單獨 235"),
 }
 
 # 2025 總統第一輪（PKW；維基 2025 Polish presidential election 的 Election results 模板）
@@ -372,9 +409,18 @@ def main():
     if "--projection" in sys.argv:
         report("推估第 3 屆", projection())
         return
-    for y in (2023, 2019):
+    if "--classic" in sys.argv:   # 經典大選 2011、2007
+        for y in (2011, 2007):
+            CUR_YEAR[0] = y
+            print()
+            print("實際：", ACTUAL[y][0], "；", ACTUAL[y][1])
+            report(f"{y}-10（經典大選）", units(y))
+        return
+    for y in (2023, 2019, 2015):
+        CUR_YEAR[0] = y
         print("\n實際：", ACTUAL[y][0], "；", ACTUAL[y][1])
         report(f"{y}-10", units(y))
+    CUR_YEAR[0] = 2023
     res, fp = presidential_list()
     print(f"\n## 總統 2025（主版：2023 國會名單票 × 參選方層）：{_pfmt(res, fp)}")
     w, cyc, P, tot = presidential()

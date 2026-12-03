@@ -2,7 +2,7 @@
 """丹麥一院議會制：得票 → 並立選制 → 席次 → 行政首長。
 
 得票：DST Statistikbanken FV26TOTA／FV22TOTA／FV19TOTA 逐 **afstemningsområde**（投票所，約 1,300 個；依所屬提名區排序）
-→ 資料/ft-2026.csv、ft-2022.csv、ft-2019.csv（`_fetch_dst.py`）。並立 180＝單一 106＋複數 70＋北大西洋 4；
+與 Folketingsvalg 2015 逐投票所檔（ok-dk / DST 1,389 個）→ 資料/ft-2026.csv、ft-2022.csv、ft-2019.csv、ft-2015.csv。並立 180＝單一 106＋複數 70＋北大西洋 4；
 **不是** 135＋40 補償。偏好排序是假設（見 12）。
 
     python 生態模型.py
@@ -39,6 +39,21 @@ POS = {
     "NB": (0.35, 0.95),
     "BP": (0.3, 0.9),   # Borgernes Parti（2026 新黨）：右翼民粹、限移民（假設）
 }
+POS_BY_YEAR = {
+    "2015-06": {
+        "S": (-0.35, -0.3),   # 2015 施密特時期偏溫和，2019 佛雷德里克森才右移限移民
+        "DF": (-0.05, 0.85),  # 2015 圖勒森·達爾強調福利民族主義＋退休金保護
+        "V": (0.55, 0.05),    # 2015 拉斯穆森時期偏市場自由、移民立場較 2022 溫和
+        "LA": (0.8, -0.25),   # 2015 薩穆埃爾森純減稅自由派
+    },
+}
+CUR_YEAR = ["2022-11"]
+
+
+def P(p):
+    return POS_BY_YEAR.get(CUR_YEAR[0], {}).get(p, POS[p])
+
+
 TYPES = [(0.30, 1.0, 0.5), (0.40, 0.5, 1.0), (0.30, 0.8, 0.8)]
 BALANCED = (0.8, 0.8)
 
@@ -80,6 +95,15 @@ ELECTIONS = {
         "na": {"Siumut": 1, "IA": 1, "JF": 1, "SB": 1},
         "cabinet": ("Frederiksen（S）", ("S",), 0),
     },
+    "2015-06": {
+        "file": "ft-2015.csv",
+        "actual": {
+            "S": 47, "DF": 37, "V": 34, "EL": 14, "LA": 13, "ALT": 9, "RV": 8, "SF": 7, "C": 6,
+        },
+        "actual_total": 175,
+        "na": {"IA": 1, "Siumut": 1, "T": 1, "JF": 1},
+        "cabinet": ("Løkke Rasmussen II（V）", ("V",), 34),
+    },
 }
 
 
@@ -119,8 +143,8 @@ def sainte_lague(weights, seats):
 
 
 def rank_from(me, cands, w):
-    a = POS[me]
-    return sorted(cands, key=lambda c: (sum((wi * (x - y)) ** 2 for wi, x, y in zip(w, POS[c], a)), c))
+    a = P(me)
+    return sorted(cands, key=lambda c: (sum((wi * (x - y)) ** 2 for wi, x, y in zip(w, P(c), a)), c))
 
 
 def voter_groups(parties, types=TYPES):
@@ -237,7 +261,8 @@ def single_seats(units, types=TYPES, k=3):
                 _g = voter_groups(parties, types)
                 _w = lambda s: votes.get(s, 0)
                 # 參選方層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py；notes/算法/選舉結果計算方式.md）
-                finals = _finals_for({p: votes[p] for p in parties}, k, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], POS)
+                pos_cur = {p: P(p) for p in POS}
+                finals = _finals_for({p: votes[p] for p in parties}, k, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], pos_cur)
                 if len(finals) == 1:
                     w, cyc = finals[0], False
                 else:
@@ -268,7 +293,7 @@ def list_seats(units):
 
 
 def map_na(na_dict):
-    m = {"Siumut": "S", "JF": "S", "IA": "EL", "SB": "V"}
+    m = {"Siumut": "S", "JF": "S", "IA": "EL", "T": "EL", "SB": "V"}
     out = {}
     for k, n in na_dict.items():
         p = m.get(k, "M")
@@ -279,13 +304,13 @@ def map_na(na_dict):
 def head_of_gov(total):
     parties = sorted(p for p, n in total.items() if n and p in POS)
     groups = [(p, 1.0, rank_from(p, parties, BALANCED)) for p in parties]
-    w, cyc, P = pairwise_winner(parties, groups, lambda s: total.get(s, 0))
-    duel = {b: (int(P[(w, b)]), int(P[(b, w)])) for b in parties if b != w}
+    w, cyc, P_ = pairwise_winner(parties, groups, lambda s: total.get(s, 0))
+    duel = {b: (int(P_[(w, b)]), int(P_[(b, w)])) for b in parties if b != w}
     return w, cyc, duel
 
 
 def coalition(total, pm, need=NEED):
-    d = lambda p: sum((w * (x - y)) ** 2 for w, x, y in zip(BALANCED, POS[p], POS[pm])) ** 0.5
+    d = lambda p: sum((w * (x - y)) ** 2 for w, x, y in zip(BALANCED, P(p), P(pm))) ** 0.5
     seq, acc = [], 0
     for p in sorted((p for p in total if total[p] and p in POS), key=lambda p: (d(p), p)):
         seq.append(p)
@@ -296,6 +321,7 @@ def coalition(total, pm, need=NEED):
 
 
 def run(label, units=None):
+    CUR_YEAR[0] = label
     units = units if units is not None else load(label)
     smd, stats, detail = single_seats(units)
     lst = list_seats(units)
@@ -360,7 +386,7 @@ def main():
         print("組閣聯盟／多數派政府", "＋".join(seq), "=", acc)
         print("stats", stats)
         return
-    for label in ("2026-03", "2022-11", "2019-06"):
+    for label in ("2026-03", "2022-11", "2019-06", "2015-06"):
         smd, lst, na, total, stats, _ = run(label)
         pm, _, duel = head_of_gov(total)
         seq, acc = coalition(total, pm)

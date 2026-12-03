@@ -14,6 +14,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import 生態模型 as m  # noqa: E402
+m.POS.update(m.POLL_POS)   # 民調裡才有的 2023 年後新黨
 
 SPLIT = {"SYRIZA": ("SYRIZA", "ELAS", "DPK", "NA"), "EL": ("EL", "FL", "SE")}
 COLS = ["ND", "SYRIZA", "PASOK", "KKE", "Spartans", "EL", "Victory", "PE", "MERA25", "FL", "NA", "SE", "DPK", "ELPIDA", "ELAS"]

@@ -33,10 +33,34 @@ POS = {
     "PODE": (0.3, 0.4), "União": (0.3, 0.7), "PP": (0.5, 0.8), "União–PP": (0.4, 0.75),
     "REP": (0.6, 0.5), "PRD": (0.5, 0.6), "MISSÃO": (0.6, -0.6), "NOVO": (0.8, -0.7), "PL": (1.0, 0.0),
 }
+# 計算層用當屆位置（notes/算法/選舉結果計算方式.md）：2018 年的黨名與立場。PSL 是 Bolsonaro 的參選載具；
+# PSDB、MDB、DEM 在彈劾與 Temer 政府後反 PT；PR（今 PL）當時是中間大團、支持 Alckmin。
+# 校準（RUNOFF）：東北地方機器型的中間大團（MDB、PSD、PR、AVANTE、PROS、SD、PHS）陣營座標比初值 −0.15，
+# 決選模型 46.3%、實際 44.9%（−0.10 為 42.3%，跳階；眾議員票高估中間大團，見 14 §6）。
+POS_BY_YEAR = {
+    2018: {
+        "PSOL": (-1.0, -0.6), "PCdoB": (-0.9, -0.4), "PT": (-0.9, -0.2), "PDT": (-0.5, 0.0), "PSB": (-0.4, 0.1),
+        "REDE": (-0.4, -0.6), "PV": (-0.1, -0.3), "PROS": (-0.25, 0.6), "PPS": (0.1, -0.4), "PSDB": (0.2, -0.1),
+        "MDB": (-0.05, 0.6), "PSD": (-0.05, 0.7), "SD": (0.0, 0.7), "AVANTE": (0.0, 0.55), "PR": (0.05, 0.8),
+        "PODE": (0.3, 0.3), "PHS": (0.15, 0.6), "DEM": (0.4, 0.5), "PP": (0.4, 0.8), "PTB": (0.5, 0.7),
+        "PRB": (0.5, 0.6), "NOVO": (0.7, -0.7), "PSC": (0.7, 0.3), "PATRI": (0.8, 0.2), "PSL": (1.0, -0.1),
+    },
+}
+BASE_POS = dict(POS)
+
+
+def use_year(year):
+    """切換計算層到當屆位置（沒有當屆表的年份用 POS 基準）。"""
+    POS.clear()
+    POS.update(POS_BY_YEAR.get(year, BASE_POS))
+
+
 TYPES = [(0.40, 1.0, 0.3), (0.25, 0.7, 1.0), (0.35, 1.0, 0.7)]
 BALANCED = (1.0, 0.7)
-CENTRAO = {"PSD", "MDB", "União", "PP", "União–PP", "REP", "PODE", "AVANTE", "PRD"}
-LEFT = {"PT", "PSOL", "PSB", "PDT"}
+CENTRAO = {"PSD", "MDB", "União", "PP", "União–PP", "REP", "PODE", "AVANTE", "PRD",
+           "PR", "DEM", "PRB", "PTB", "SD", "PROS", "PHS"}                     # 後一行是 2018 年的黨名
+LEFT = {"PT", "PSOL", "PSB", "PDT", "PCdoB", "REDE"}
+RIGHT = {"PL", "NOVO", "MISSÃO", "PSL", "PSC", "PATRI"}
 
 # 複數席次 18 區：(區名, 州, 拆成幾區)
 LIST_GROUPS = [
@@ -50,17 +74,23 @@ LIST_GROUPS = [
 ACTUAL = {
     2026: {"PL": 121, "PT": 88, "União–PP": 87, "PSD": 43, "REP": 41, "MDB": 36, "PODE": 27, "其他": 70},
     2022: {"PL": 99, "PT": 80, "União": 59, "PP": 47, "PSD": 42, "MDB": 42, "REP": 41, "其他": 103},
+    2018: {"PT": 56, "PSL": 52, "PP": 37, "MDB": 34, "PSD": 34, "PR": 33, "PSB": 32, "PRB": 30, "DEM": 29,
+           "PSDB": 29, "PDT": 28, "其他": 119},
 }
+# 校準：同日名單票、全國一區，左右兩大黨兩兩對決，對照實際決選（左方得票率）
+RUNOFF = {2018: ("PT", "PSL", 44.87), 2022: ("PT", "PL", 50.90), 2026: ("PT", "PL", 51.79)}
+YEARS = (2026, 2022, 2018)
 # 總統第一輪（候選人所屬政黨的全國有效票）與實際決選
 PRES = {
-    2018: ({"PL": 49277010, "PT": 31342051, "PDT": 13344371, "PSDB": 5096350, "NOVO": 2679745, "PRD": 1348323,
-            "MDB": 1288950, "PSOL": 1069578 + 617122, "PODE": 859601}, ("PL", "PT", 55.13)),
+    # 2018 用當年黨名：Bolsonaro＝PSL、Daciolo＝PATRI、Marina＝REDE、Boulos＝PSOL
+    2018: ({"PSL": 49277010, "PT": 31342051, "PDT": 13344371, "PSDB": 5096350, "NOVO": 2679745, "PATRI": 1348323,
+            "MDB": 1288950, "REDE": 1069578, "PSOL": 617122, "PODE": 859601}, ("PSL", "PT", 55.13)),
     2022: ({"PT": 57259504, "PL": 51072345, "MDB": 4915423, "PDT": 3599287, "União": 600955, "NOVO": 559708},
            ("PT", "PL", 50.90)),
     2026: ({"PL": 56104503, "PT": 53879538, "AVANTE": 3448569, "MISSÃO": 2675887, "PSD": 2605148, "NOVO": 326488},
            ("PT", "PL", 51.79)),
 }
-PRES_LIST = {2022: 2022, 2026: 2026}   # 總統主版用同日眾議院名單票（2018 沒有逐區名單票資料，只有對照）
+PRES_LIST = {2018: 2018, 2022: 2022, 2026: 2026}   # 總統主版用同日眾議院名單票
 
 
 def load(year):
@@ -110,7 +140,7 @@ def sainte_lague(weights, seats):
 
 def rank_from(me, cands, w):
     a = POS[me]
-    return sorted(cands, key=lambda c: sum((wi * (x - y)) ** 2 for wi, x, y in zip(w, POS[c], a)))
+    return sorted(cands, key=lambda c: (sum((wi * (x - y)) ** 2 for wi, x, y in zip(w, POS[c], a)), c))   # 距離相同時依黨名，結果不隨集合順序變
 
 
 def voter_groups(parties, types=TYPES):
@@ -262,7 +292,20 @@ def head_of_gov(total):
     return w, cyc, worst
 
 
+def coalition(head, total, need=257):
+    """由首長的黨往外依政策距離（均衡型權重）加黨到 ≥257（14 §7）。"""
+    order = rank_from(head, [p for p in total if total[p] and p in POS], BALANCED)
+    out, n = [], 0
+    for p in order:
+        out.append(f"{p} {total[p]}")
+        n += total[p]
+        if n >= need:
+            break
+    return "＋".join(out) + f"＝{n}"
+
+
 def run(year, types=TYPES, k=3, shift=False, units=None):
+    use_year(year)
     units = units or load(year)
     smd, stats, detail = single_seats(units, types, k, shift)
     lst = list_seats(units)
@@ -277,6 +320,15 @@ def national(units):
             t[c] = t.get(c, 0) + v
     s = sum(t.values())
     return {c: v * 100 / s for c, v in t.items()}
+
+
+def runoff_check(year, types=TYPES):
+    """名單票全國一區、全部政黨的選民依偏好排兩大黨，對照實際決選。"""
+    use_year(year)
+    a, b, actual = RUNOFF[year]
+    fp = {p: v for p, v in national(load(year)).items() if p in POS}
+    _, _, P = pairwise_winner([a, b], voter_groups(list(fp), types), lambda s: fp.get(s, 0))
+    return a, b, P[(a, b)] / (P[(a, b)] + P[(b, a)]) * 100, actual
 
 
 def presidential_list(fp, types=TYPES):
@@ -302,7 +354,7 @@ def fmt(d):
 def blocs(total):
     c = sum(v for p, v in total.items() if p in CENTRAO)
     l = sum(v for p, v in total.items() if p in LEFT)
-    r = sum(v for p, v in total.items() if p in ("PL", "NOVO", "MISSÃO"))
+    r = sum(v for p, v in total.items() if p in RIGHT)
     return f"左 {l}／中間大團 {c}／右 {r}"
 
 
@@ -387,10 +439,14 @@ def main():
         return
     print("單一 300 州配額：", SMD_N)
     print("複數 213 區與 M：", [(n, m) for n, _, m in LIST_REGIONS])
-    for year in (2026, 2022):
+    for year in YEARS:
         units = load(year)
         smd, lst, total, stats, detail = run(year)
         w, cyc, worst = head_of_gov(total)
+        a, b, model_a, actual_a = runoff_check(year)
+        use_year(year)
+        print()
+        print(f"校準 {year}：{a} 對 {b} 模型 {model_a:.1f}%（實際決選 {actual_a}%）")
         print(f"\n## {year}")
         print("得票%：", "、".join(f"{k} {v:.1f}" for k, v in sorted(national(units).items(), key=lambda x: -x[1])))
         print("實際 513：", fmt(ACTUAL[year]))
@@ -400,6 +456,7 @@ def main():
         print(f"行政首長：{w}；循環 {cyc}；最弱 {worst:.0f}（≥257 {worst >= 257}）")
         print("    對決：", "、".join(f"對{b} {a:.0f}:{c:.0f}" for b, (a, c) in head_of_gov.last.items()))
         print(f"    勝者：全院 {total[w]}、複數 {lst.get(w, 0)}；PL 複數 {lst.get('PL', 0)}、PT 複數 {lst.get('PT', 0)}")
+        print("    組閣：", coalition(w, total))
         by = {}
         for d in detail:
             by.setdefault(d[0], {}).setdefault(d[3], 0)
@@ -410,10 +467,12 @@ def main():
                 print("     ", d[0], d[1], f"({d[2]})", d[3], "／".join(d[4]), f"{d[5]:.0%}")
     print("\n## 總統（主版：同日眾議院名單票 × 參選方層）")
     for year, ly in PRES_LIST.items():
+        use_year(ly)
         fp = national(load(ly))
         print(f"{year}：{_pfmt(presidential_list(fp), fp)}")
     print("\n## 總統 對照：現實第一輪（受棄保影響，政黨層級）")
     for year in PRES:
+        use_year(year)
         finals, w, P, ab, actual = presidential(year)
         print(f"{year}：決選 {'、'.join(finals)}；孔多賽勝者 {w}；"
               + "、".join(f"{a} 對 {b} {P[(a, b)] / (P[(a, b)] + P[(b, a)]):.1%}" for a in finals for b in finals if a < b)

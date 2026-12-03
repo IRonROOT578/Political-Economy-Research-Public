@@ -41,10 +41,12 @@ LIST_M = {
 ACTUAL = {
     2024: {"FPÖ": 57, "ÖVP": 51, "SPÖ": 41, "NEOS": 18, "GRÜNE": 16},
     2019: {"ÖVP": 71, "SPÖ": 40, "FPÖ": 31, "GRÜNE": 26, "NEOS": 15},
+    2017: {"ÖVP": 62, "SPÖ": 52, "FPÖ": 51, "NEOS": 10, "JETZT": 8},
 }
 CABINET = {
     2024: ("Stocker（ÖVP）", ("ÖVP", "SPÖ", "NEOS"), 155),
     2019: ("Kurz（ÖVP）", ("ÖVP", "GRÜNE"), 0),
+    2017: ("Kurz I（ÖVP）", ("ÖVP", "FPÖ"), 0),
 }
 SMD_TOTAL, LIST_TOTAL, NEED = 108, 72, 91
 MAIN = ["ÖVP", "SPÖ", "FPÖ", "GRÜNE", "NEOS", "KPÖ", "BIER", "JETZT"]
@@ -310,6 +312,15 @@ POLL_UNIQUE = {"FPÖ": 38.0, "ÖVP": 20.0, "SPÖ": 15.0, "GRÜNE": 12.0, "NEOS":
 # 推估第 3 屆（12 §2.3）：2024 地理形狀＋新制誘因下的全國得票；FPÖ 文化軸軟化見 POS_TERM3。
 # 論據：兩屆後「只靠第一偏好、決選全滅」的代價顯現 → 部分抗議票回 ÖVP；FPÖ 為搶第二偏好收斂文化軸。
 TERM3 = {"FPÖ": 24.0, "ÖVP": 28.0, "SPÖ": 21.0, "NEOS": 10.0, "GRÜNE": 9.0, "KPÖ": 3.5, "BIER": 0.5}
+# 經典大選各屆的政黨位置（經濟、文化）：只列和現在不同的黨
+POS_BY_YEAR = {
+    1999: {"FPÖ": (0.3, 0.85),     # 1990 年代的 FPÖ：私有化、減稅，民族主義；經濟上比今天的福利沙文路線右
+           "ÖVP": (0.35, 0.35), "SPÖ": (-0.4, -0.1),   # SPÖ 第三條路
+           "NEOS": (0.3, -0.7), "GRÜNE": (-0.45, -0.8)},   # NEOS＝自由論壇 LIF
+    2002: {"FPÖ": (0.25, 0.8), "ÖVP": (0.45, 0.3), "SPÖ": (-0.45, -0.15), "GRÜNE": (-0.45, -0.8)},
+    # 2017：Kurz 的 ÖVP 把移民與難民路線往右拉（文化軸接近 FPÖ）；FPÖ 經濟上仍比今天右；JETZT＝Liste Pilz（自綠黨分出）
+    2017: {"ÖVP": (0.45, 0.6), "FPÖ": (0.1, 0.9), "SPÖ": (-0.45, -0.2), "JETZT": (-0.4, -0.45)},
+}
 POS_TERM3 = {"FPÖ": (0.15, 0.55)}  # 仍偏右，但已能在部分農村三人決選贏 ÖVP／SPÖ
 
 
@@ -359,6 +370,18 @@ def main():
         return
     if "--poll" in sys.argv:
         report("民調 Unique Research 2026-10-01", 2024, scale_to_poll(units24, POLL_UNIQUE))
+        return
+    if "--classic" in sys.argv:   # 經典大選：內務部當年逐市鎮得票（_build_old.py；自由論壇 LIF＝NEOS 位置）
+        for y, lab in ((1999, "1999-10 大選（FPÖ 與 ÖVP 同票並列第二）"), (2002, "2002-11 大選（FPÖ 崩盤）"),
+                       (2017, "2017-10 大選（Kurz 右轉、ÖVP＋FPÖ）")):
+            uy = load(y)
+            print(f"{y} 單位", len(uy), "有效票", sum(x[4] for x in uy))
+            old = dict(POS)
+            POS.update(POS_BY_YEAR.get(y, {}))   # 當屆的政黨位置
+            try:
+                report(lab, y, uy)
+            finally:
+                POS.clear(); POS.update(old)
         return
     for year in (2024, 2019):
         u = units24 if year == 2024 else load(year)

@@ -21,7 +21,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 from 生態模型 import NEED, PARTIES, TERMS, head_of_gov, region_seats, sainte_lague  # noqa: E402
-from 政黨單位 import condorcet_multi, region_minor_shares, village_party_prefs  # noqa: E402
+from 政黨單位 import Q_BY_YEAR, condorcet_multi, region_minor_shares, village_party_prefs  # noqa: E402
 
 Q = TERMS[3][1]
 GROUPS = ["民進黨", "國民黨", "民眾黨", "綠系小黨", "地方型"]
@@ -217,8 +217,11 @@ def main():
                 s, _, w = report(year, mode, dict(Q, **{"民進黨": qd}), verbose=False)
                 print(f"| {qd:.0%} | {fmt(s)} | {w} |")
         return
+    if "--classic" in sys.argv:   # 經典大選：2008 立委（中選會逐村里不分區政黨票，_build_cec_years.py）
+        report(2008, "政黨", Q_BY_YEAR[2008])
+        return
     for year, mode in years_modes:
-        report(year, mode)
+        report(year, mode, Q_BY_YEAR.get(year, Q))   # 計算層：當屆的第二偏好結構
 
 
 if __name__ == "__main__":

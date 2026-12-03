@@ -97,7 +97,7 @@ def main():
                 print(f"| {qq:.2f} | " + " | ".join(cells) + " |")
         return
     for year in (2024, 2020, 2016, 2012):
-        w, cyc, fin, first, duel = run(str(year), LEG.load(year), year, q)
+        w, cyc, fin, first, duel = run(str(year), LEG.load(year), year, LEG.Q_BY_YEAR.get(year, q))   # 計算層：當屆的第二偏好結構
         print(f"## {year}：第一偏好 {first}")
         print(f"決選 {'、'.join(label(year, p) for p in fin)}；兩兩 {duel}；勝者 **{label(year, w)}**{'（循環，Ranked Pairs）' if cyc else ''}")
     base = LEG.load(2024)

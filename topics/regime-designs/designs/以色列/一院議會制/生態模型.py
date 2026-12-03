@@ -59,6 +59,9 @@ POS = {
     "聯合名單": (-0.9, -0.2, -1.0, 1),
 }
 OVERRIDE = {
+    # 只在當屆出現的黨（亞哈德）也放這裡、不放 POS：參選方層用整張位置表判斷「相鄰政黨」，多放會改變其他屆的共同提名
+    "2015-03": {"我們的家": (0.65, -0.8, 0.4, 0), "工黨": (-0.35, -0.5, -1.0, 0), "猶太之家": (0.85, 0.65, 0.5, 0),
+                "亞哈德": (0.95, 0.9, 0.85, 0)},
     "2019-04": {"我們的家": (0.7, -0.8, 0.3, 0)},             # 2019-09 以前仍屬 Netanyahu 陣營
     "2021-03": {"亞米納": (0.8, 0.4, 0.0, 0), "藍白": (0.0, -0.4, -0.8, 0)},
 }
@@ -66,9 +69,11 @@ OVERRIDE = {
 TYPES = [(0.35, 1.0, 0.4, 0.6, 2.0), (0.30, 0.4, 1.0, 0.6, 2.0), (0.35, 0.5, 0.4, 1.0, 2.0)]
 BALANCED = (0.6, 0.6, 0.7, 2.0)
 
-ELECTIONS = {"2019-04": 21, "2019-09": 22, "2020-03": 23, "2021-03": 24, "2022-11": 25, "2026-10": 26}
+ELECTIONS = {"2015-03": 20, "2019-04": 21, "2019-09": 22, "2020-03": 23, "2021-03": 24, "2022-11": 25, "2026-10": 26}
 # 實際席次（Bader-Ofer，3.25% 門檻）
 ACTUAL = {
+    "2015-03": {"利庫德": 30, "工黨": 24, "聯合名單": 13, "未來黨": 11, "庫拉努": 10, "猶太之家": 8, "沙斯": 7,
+                "聖經猶太": 6, "我們的家": 6, "梅雷茲": 5},
     "2019-04": {"利庫德": 35, "藍白": 35, "沙斯": 8, "聖經猶太": 8, "哈達什–塔阿勒": 6, "工黨": 6, "我們的家": 5,
                 "右翼聯盟": 5, "梅雷茲": 4, "庫拉努": 4, "拉姆–巴拉德": 4},
     "2019-09": {"藍白": 33, "利庫德": 32, "聯合名單": 13, "沙斯": 9, "我們的家": 8, "聖經猶太": 7, "亞米納": 7,
@@ -158,7 +163,8 @@ def electorate(units):
 
 
 def pos(label, p):
-    return OVERRIDE.get(label, {}).get(p, POS[p])
+    o = OVERRIDE.get(label, {})
+    return o[p] if p in o else POS[p]
 
 
 def rank_from(label, me, cands, w):
@@ -250,7 +256,8 @@ def single_seats(label, units, n_by_region, types=TYPES, k=3, shift=False):
         groups = voter_groups(label, parties, types)
         _w = lambda s: votes.get(s, 0)
         # 參選方層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py；notes/算法/選舉結果計算方式.md）
-        finals = _finals_for({p: votes[p] for p in parties}, k, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, groups, _w)[0], POS, withdraw=True)
+        pos_map = {**POS, **OVERRIDE.get(label, {})}
+        finals = _finals_for({p: votes[p] for p in parties}, k, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, groups, _w)[0], pos_map, withdraw=True)
         w, cyc, _ = pairwise_winner(finals, groups, _w)
         out[w] = out.get(w, 0) + 1
         tot = sum(votes.values())

@@ -9,6 +9,8 @@
 得票：
 - 2022：中央選舉委員會（CVK）開放資料 data.gov.lv「14. Saeimas vēlēšanas sv2022」逐投票所（iecirknis）名單票
   → 資料/lv-2022.csv（_build_lv.py；1,055 個投票所，含海外）。
+- 2018（經典）：data.gov.lv「13.Saeimas vēlēšanas」逐投票所 → 資料/lv-2018.csv（_build_lv2018.py；1,078 個，含海外）；
+  投票所依編號對回 2022 座標。
 - 2026：CVK 只公布 5 個選區的政黨得票（cvk.lv/data/rezultati/latest.json，2026-10-16 最終）；
   選區內依 2022 母黨的投票所分布推估 → 資料/lv-2026.csv（_build_lv2026.py）。**選區總數與官方一致，選區內分布是推估。**
 座標：Wikidata 市鎮／直轄市中心點；同一市鎮的投票所依編號排序。
@@ -45,6 +47,21 @@ POS = {
     "SV": (0.8, 0.6),      # 主權力量（Suverēnā vara）
     "LKS": (0.95, 0.6),    # 拉脫維亞俄羅斯人聯盟
 }
+# 計算層用當屆位置（notes/算法/選舉結果計算方式.md）：2018 年和諧黨與統一俄羅斯黨的合作協議剛結束（2017），
+# 對俄立場比 2022（俄烏戰爭後切割）更親俄。只在當屆出現的黨也放這裡，不放 POS：
+# 參選方層用 POS 判斷「相鄰政黨」，多放不參選的黨會改變其他屆的共同提名。
+POS_BY_YEAR = {2018: {
+    "SDPS": (0.6, 0.3),
+    "KPV": (-0.2, 0.3),    # 誰擁有國家？（KPV LV，反建制民粹，2022 前解體）
+    "LRA": (-0.6, 0.4),    # 拉脫維亞地區聯盟（2022 併入團結名單）
+}}
+BASE_POS = dict(POS)
+
+
+def use_year(year):
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(POS_BY_YEAR.get(year, {}))
 TYPES = [(0.5, 1.0, 0.5), (0.2, 0.5, 1.0), (0.3, 0.8, 0.8)]
 OTHER_POS = [(0.5, (0.3, 0.4)), (0.5, (-0.4, 0.3))]
 BALANCED = (0.8, 0.8)
@@ -54,7 +71,8 @@ ABROAD = "海外"
 SMD_TOTAL, LIST_TOTAL, NEED = 60, 40, 51
 
 # 偏好引擎參數（notes/sdd/距離模型-計劃.md）：陣營、陣營加分 β、選民分散 s、政黨反感 α
-BLOC = {p: ("俄語選民" if POS[p][0] > 0 else "拉脫維亞語選民") for p in POS}
+BLOC = {p: ("俄語選民" if xy[0] > 0 else "拉脫維亞語選民")
+        for p, xy in {**POS, **{k: v for y in POS_BY_YEAR.values() for k, v in y.items()}}.items()}
 BETA, SPREAD, ALPHA = 0.0, 0.0, {}
 
 
@@ -295,8 +313,9 @@ def chamber(us, types=TYPES, shift=False):
 ACTUAL = {
     2026: ("團結名單 41、拉脫維亞優先 17、主權力量 15、民族聯盟 10、進步黨 10、新團結 7（100）", "組閣：選後協商中（見 14）"),
     2022: ("新團結 26、綠農 16、團結名單 15、民族聯盟 13、穩定！11、拉脫維亞優先 9、進步黨 10（100）", "Kariņš（新團結）：新團結＋團結名單＋民族聯盟 54；2023-09 起 Siliņa：新團結＋綠農＋進步黨 52"),
+    2018: ("和諧 23、KPV LV 16、新保守黨 16、為發展／贊成！13、民族聯盟 13、綠農 11、新團結 8（100）", "2019-01 Kariņš（新團結）：新團結＋KPV LV＋新保守黨＋為發展／贊成！＋民族聯盟 66（選後 3 個月、兩位組閣人失敗後）"),
 }
-NAMES = {2026: "2026-10", 2022: "2022-10"}
+NAMES = {2026: "2026-10", 2022: "2022-10", 2018: "2018-10（經典）"}
 
 
 def projection():
@@ -313,7 +332,8 @@ def projection():
     return scale(us, t)
 
 
-def report(label, us):
+def report(label, us, year=None):
+    use_year(year)
     smd, lst, total, st, by = chamber(us)
     pm, cyc, duel = head_of_gov(total)
     seq, acc = coalition(total, pm)
@@ -328,7 +348,7 @@ def report(label, us):
     return total
 
 
-YEARS = [y for y in (2026, 2022) if os.path.exists(os.path.join(HERE, "資料", f"lv-{y}.csv"))]
+YEARS = [y for y in (2026, 2022, 2018) if os.path.exists(os.path.join(HERE, "資料", f"lv-{y}.csv"))]
 
 
 def main():
@@ -356,7 +376,7 @@ def main():
         return
     for y in YEARS:
         print("\n實際：", ACTUAL[y][0], "；", ACTUAL[y][1])
-        report(NAMES[y], units(y))
+        report(NAMES[y], units(y), y)
 
 
 if __name__ == "__main__":

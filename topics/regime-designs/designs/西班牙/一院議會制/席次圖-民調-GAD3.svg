@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20.675 -23.075 41.350 32.875" role="img" aria-label="GAD3 民調套本夾（350）">
-<title>GAD3 民調套本夾（350）</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20.675 -23.075 41.350 32.875" role="img" aria-label="GAD3 2026-10 民調套本夾（350）">
+<title>GAD3 2026-10 民調套本夾（350）</title>
 <desc>Hemicycle parliament diagram. Each dot is one seat; party members use that party's colour.</desc>
 <rect x="-20.675" y="-23.075" width="41.350" height="32.875" fill="#ffffff"/>
-<text x="0" y="-21.375" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" fill="#111">GAD3 民調套本夾（350）</text>
+<text x="0" y="-21.375" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" fill="#111">GAD3 2026-10 民調套本夾（350）</text>
 <circle cx="-20.0000" cy="-0.0000" r="0.5402" fill="#B5CF18" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-19.9553" cy="-1.3359" r="0.5402" fill="#E51C55" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-19.8215" cy="-2.6657" r="0.5402" fill="#FFB232" stroke="#ffffff" stroke-width="0.04"/>
@@ -18,7 +18,7 @@
 <circle cx="-13.9038" cy="-14.3765" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-12.9126" cy="-15.2730" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-11.8636" cy="-16.1014" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-10.7616" cy="-16.8578" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-10.7616" cy="-16.8578" r="0.5402" fill="#FFD700" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.6116" cy="-17.5390" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-8.4187" cy="-18.1418" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-7.1882" cy="-18.6636" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
@@ -65,7 +65,7 @@
 <circle cx="-13.1872" cy="-13.1872" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-12.2128" cy="-14.0944" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-11.1763" cy="-14.9297" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-10.0827" cy="-15.6890" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-10.0827" cy="-15.6890" r="0.5402" fill="#008000" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-8.9378" cy="-16.3683" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-7.7473" cy="-16.9642" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-6.5173" cy="-17.4737" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
@@ -220,7 +220,7 @@
 <circle cx="-10.0518" cy="-8.6292" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.1272" cy="-9.6018" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-8.1090" cy="-10.4759" r="0.5402" fill="#E30613" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-7.0075" cy="-11.2426" r="0.5402" fill="#008000" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-7.0075" cy="-11.2426" r="0.5402" fill="#FFD700" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-5.8342" cy="-11.8938" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-4.6010" cy="-12.4230" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-3.3206" cy="-12.8248" r="0.5402" fill="#1D84CE" stroke="#ffffff" stroke-width="0.04"/>
@@ -363,16 +363,16 @@
 <rect x="-20.405" y="2.900" width="1.05" height="1.05" fill="#FFB232" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.055" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">ERC 7</text>
 <rect x="-6.622" y="2.900" width="1.05" height="1.05" fill="#E30613" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-5.272" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PSOE 91</text>
+<text x="-5.272" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PSOE 89</text>
 <rect x="7.162" y="2.900" width="1.05" height="1.05" fill="#008000" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="8.512" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PNV 1</text>
 <rect x="-20.405" y="4.450" width="1.05" height="1.05" fill="#FFD700" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-19.055" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">CC 2</text>
+<text x="-19.055" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">CC 4</text>
 <rect x="-6.622" y="4.450" width="1.05" height="1.05" fill="#00C3B2" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-5.272" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">JUNTS 2</text>
 <rect x="7.162" y="4.450" width="1.05" height="1.05" fill="#1D84CE" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="8.512" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PP 205</text>
 <rect x="-20.405" y="6.000" width="1.05" height="1.05" fill="#63BE21" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.055" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">VOX 27</text>
-<text x="0" y="7.900" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">2023 地理縮放＋孔多賽／聖拉古；首長 PP</text>
+<text x="0" y="7.900" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">2023 地理縮放＋孔多賽／聖拉古；首長 PP 單獨過半 205</text>
 </svg>

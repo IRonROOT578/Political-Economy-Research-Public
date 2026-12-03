@@ -3,7 +3,7 @@
 <desc>Hemicycle parliament diagram. Each dot is one seat; party members use that party's colour.</desc>
 <rect x="-21.336" y="-23.736" width="42.671" height="28.886" fill="#ffffff"/>
 <text x="0" y="-22.036" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="1.35" fill="#111">單一席次 100（top-3 孔多賽）</text>
-<circle cx="-20.0000" cy="-0.0000" r="1.0685" fill="#0054A6" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-20.0000" cy="-0.0000" r="1.0685" fill="#7B1FA2" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-19.8289" cy="-2.6105" r="1.0685" fill="#7B1FA2" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-19.3185" cy="-5.1764" r="1.0685" fill="#7B1FA2" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-18.4776" cy="-7.6537" r="1.0685" fill="#7B1FA2" stroke="#ffffff" stroke-width="0.04"/>
@@ -104,9 +104,7 @@
 <circle cx="5.9854" cy="-2.8824" r="1.0685" fill="#7B1FA2" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="6.6433" cy="0.0000" r="1.0685" fill="#7B1FA2" stroke="#ffffff" stroke-width="0.04"/>
 <text x="0" y="-2.400" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.1" font-weight="700" fill="#111">100</text>
-<rect x="-20.801" y="1.350" width="1.05" height="1.05" fill="#0054A6" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-19.451" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">GERB 1</text>
-<rect x="-6.578" y="1.350" width="1.05" height="1.05" fill="#7B1FA2" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-5.228" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">進步保加利亞 99</text>
-<text x="0" y="3.250" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">居中政黨在幾乎每一區都是孔多賽贏家</text>
+<rect x="-20.801" y="1.350" width="1.05" height="1.05" fill="#7B1FA2" stroke="#555" stroke-width="0.06" rx="0.12"/>
+<text x="-19.451" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">進步保加利亞 100</text>
+<text x="0" y="3.250" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">推估第 3 屆；居中政黨在每一區都是孔多賽贏家</text>
 </svg>

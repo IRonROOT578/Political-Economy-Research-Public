@@ -79,8 +79,8 @@ assert sum(SENATE_M.values()) == SENATE
 ELECTIONS = uni.ELECTIONS
 
 
-def prefs():
-    return Prefs(POS, BLOC, BETA, SPREAD, ALPHA)
+def prefs(label=None):
+    return uni.prefs(label)
 
 
 def _header(rows):
@@ -225,9 +225,9 @@ def seat_blocks(units, n, rotate=0):
     return out
 
 
-def voter_groups(parties, types, where):
+def voter_groups(parties, types, where, label=None):
     home = {p: "獨立" for p in parties if p.startswith("獨立")}
-    return prefs().groups(parties, parties, types, where=where, home_of=home)
+    return prefs(label).groups(parties, parties, types, where=where, home_of=home)
 
 
 def pairwise_winner(cands, groups, weight, where):
@@ -242,11 +242,14 @@ def label_of(name):
 def _dist(where, a, b):
     return sum((w * (x - y)) ** 2 for w, x, y in zip(BALANCED, where[a], where[b])) ** 0.5
 
-def single_seats(units, types=TYPES, k=K, rotate=0):
+def single_seats(units, types=TYPES, k=K, rotate=0, label=None):
     out, by = {}, {}
     stats = {"循環": 0, "非第一偏好第一名當選": 0, "第一偏好過半": 0, "獨立當選": 0, "共同提名": 0}
     first_share = []
     awarded = 0
+    pos_map = dict(POS)
+    if label and label in uni.OVERRIDE:
+        pos_map.update(uni.OVERRIDE[label])
     for state, n in SMD_N.items():
         part = [u for u in units if u[0] == state]
         assert part, state
@@ -262,16 +265,16 @@ def single_seats(units, types=TYPES, k=K, rotate=0):
             }
             parties = [p for p, v in votes.items() if v > 0]
             assert parties, state
-            where = dict(POS)
+            where = dict(pos_map)
             for p in parties:
                 if p.startswith("獨立"):
-                    where[p] = POS["獨立"]
-            groups = voter_groups(parties, types, where)
+                    where[p] = pos_map["獨立"]
+            groups = voter_groups(parties, types, where, label=label)
             wt = lambda s: votes.get(s, 0)
             win = lambda f: f[0] if len(f) == 1 else pairwise_winner(f, groups, wt, where)[0]
             # 策略層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py）；獨立候選人不在 universe，不整合
             finals, mlog = _finalists({p: votes[p] for p in parties}, k, win, lambda a, b: _dist(where, a, b),
-                                      universe=POS, return_log=True, withdraw=True)
+                                      universe=pos_map, return_log=True, withdraw=True)
             stats["共同提名"] += bool(mlog)
             if len(finals) == 1:
                 w, cyc = finals[0], False
@@ -328,23 +331,23 @@ def sainte_lague(weights, seats):
 ALLIANCE = ("自由黨", "自由國家黨", "國家黨", "鄉村自由黨")
 
 
-def head_of_gov(total, min_seats=5):
+def head_of_gov(total, min_seats=5, label=None):
     mem = [p for p in ALLIANCE if total.get(p, 0)]
     rep = max(mem, key=lambda p: (total[p], p)) if mem else None
     # 成員各自投票、席次不併；只合併候選人；成員議員把聯盟人選排第一
+    pr = prefs(label)
     cands = sorted(p for p, n in total.items()
-                   if (n >= min_seats or p == rep) and p in POS and p != "獨立" and (p == rep or p not in ALLIANCE))
-    voters = [p for p, n in total.items() if n and p in POS]
-    pr = prefs()
+                   if (n >= min_seats or p == rep) and p in pr.pos and p != "獨立" and (p == rep or p not in ALLIANCE))
+    voters = [p for p, n in total.items() if n and p in pr.pos]
     groups = [(p, 1.0, ([rep] + [c for c in pr.rank(pr.pos[p], p, cands, BALANCED) if c != rep]) if (rep and p in ALLIANCE)
                else pr.rank(pr.pos[p], p, cands, BALANCED)) for p in voters]
-    w, cyc, P = pairwise_winner(cands, groups, lambda s: total.get(s, 0), POS)
+    w, cyc, P = pairwise_winner(cands, groups, lambda s: total.get(s, 0), pr.pos)
     duel = {b: (int(P[(w, b)]), int(P[(b, w)])) for b in cands if b != w}
     return w, cyc, duel
 
 
-def coalition(total, pm, need=NEED):
-    return prefs().coalition(total, pm, need, BALANCED)
+def coalition(total, pm, need=NEED, label=None):
+    return prefs(label).coalition(total, pm, need, BALANCED)
 
 
 def _rotate_states(units):
@@ -363,7 +366,7 @@ def run(label, shift=False, variant=None):
         units = uni.coalition_variant(units)
     if shift:
         units = _rotate_states(units)
-    smd, stats = single_seats(units, rotate=1 if shift else 0)
+    smd, stats = single_seats(units, rotate=1 if shift else 0, label=label)
     house_u = assign_regions(units, HOUSE_POOL, HOUSE_M)
     senate_u = assign_regions(units, SENATE_POOL, SENATE_M)
     lst = list_seats(house_u, HOUSE_M)
@@ -388,10 +391,10 @@ def main():
         sys.stdout.reconfigure(encoding="utf-8")
     print(f"眾議院 {HOUSE}＝單一 {SMD}＋複數 {HOUSE_PR}；過半 ≥{NEED}；單一 top-{K}；參議院 {SENATE}")
     shift = "--shift" in sys.argv
-    for label in ("2025-05", "2022-05"):
+    for label in ("2025-05", "2022-05", "2019-05", "2010-08"):
         smd, lst, total, senate, stats = run(label, shift=shift)
-        pm, cyc, duel = head_of_gov(total)
-        seq, acc = coalition(total, pm)
+        pm, cyc, duel = head_of_gov(total, label=label)
+        seq, acc = coalition(total, pm, label=label)
         ev = ELECTIONS[label]
         print(f"\n## {label}{' 切線旋轉' if shift else ''}")
         print("現行", fmt(ev["actual"]), ev["cabinet"])

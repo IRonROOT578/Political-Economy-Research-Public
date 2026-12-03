@@ -28,7 +28,7 @@ from 生態模型 import (  # noqa: E402
     AMEND_NA, AMEND_SEN, LIST_N, NEED, ORG_NA, ORG_SEN, PARTIES, Q_DEFAULT, SEN_M, SEN_N, SENATE_ORDER,
     SENATE_REGIONS, SMD_N, fmt, head_of_gov, region_seats, sainte_lague,
 )
-from 政黨單位 import condorcet_multi, region_minor_shares, village_party_prefs  # noqa: E402
+from 政黨單位 import Q_BY_YEAR, condorcet_multi, region_minor_shares, village_party_prefs  # noqa: E402
 
 Q = Q_DEFAULT
 SEN_HALF = SEN_N // 2 + 1  # 38
@@ -223,9 +223,12 @@ def main():
                 r = run(year, mode, dict(Q, **{"民進黨": qd}))
                 print(f"| {qd:.0%} | {fmt(r['s'])} | {fmt(r['total'])} | {r['w']} | {'＋'.join(r['seq'])}＝{r['acc']} |")
         return
+    if "--classic" in sys.argv:   # 經典大選：2008 立委（中選會逐村里不分區政黨票）
+        report("2008-01 政黨票（經典大選）", run(2008, "政黨", Q_BY_YEAR[2008]), 2008)
+        return
     for year, mode in YEARS:
         mid = "親民黨" if year < 2020 else "民眾黨"
-        report(f"{year}-01 {mode}票（中位第三黨＝{mid}）", run(year, mode), year)
+        report(f"{year}-01 {mode}票（中位第三黨＝{mid}）", run(year, mode, Q_BY_YEAR.get(year, Q)), year)
     polls()
 
 

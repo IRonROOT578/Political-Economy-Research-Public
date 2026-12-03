@@ -1,11 +1,11 @@
 """範例國一院議會制（格式範本）：虛構得票 → 選制 → 席次 → 行政首長。
 
-    python 生態模型.py              # 2026-04、2022-04 大選重算與民調
+    python 生態模型.py              # 2026-04、2022-04、2018-04 大選重算與民調
     python 生態模型.py --projection # 推估第 3 屆
     python 生態模型.py --sweep      # 敏感度檢查
 
 本檔為格式範本的示範模型（虛構數字），直接內建 60 個單一選區與 4 個複數選區（北區 16、中區 14、南區 9、海外 1）的合成得票，
-示範 `shared/tools/偏好模型.py` 與 `shared/tools/席次圖表格.py` 所需的標準輸出格式。
+示範 `shared/tools/偏好模型.py` 與 `shared/tools/席次圖表格.py` 所需的標準輸出格式；另示範 `POS_BY_YEAR`（依當時選民與政黨立場設定每屆座標）。
 """
 import os
 import sys
@@ -21,6 +21,10 @@ POS = {
     "丁": (-0.9, -0.8),  # 極左
     "戊": (1.0, 0.9),    # 極右
 }
+POS_BY_YEAR = {
+    # 示範跨屆立場變動：2018 時丙採偏中路線、甲尚偏中右
+    "2018-04": {"甲": (0.45, 0.35), "丙": (-0.10, 0.0), "乙": (0.85, 0.70)},
+}
 TYPES = [(0.5, 1.0, 0.5), (0.2, 0.5, 1.0), (0.3, 0.8, 0.8)]
 BALANCED = (0.8, 0.8)
 BLOC = {"甲": "中", "乙": "右", "戊": "右", "丙": "左", "丁": "左"}
@@ -30,16 +34,16 @@ SMD_N = {"北區": 24, "中區": 21, "南區": 15}
 LIST_M = {"北區": 16, "中區": 14, "南區": 9, "海外": 1}
 
 
-def prefs():
-    return Prefs(POS, BLOC, 0.0, 0.0, {})
+def prefs(pos=None):
+    return Prefs(pos or POS, BLOC, 0.0, 0.0, {})
 
 
-def head_of_gov(total):
-    parties = [p for p, n in total.items() if n and p in POS]
-    pr = prefs()
+def head_of_gov(total, pos=None):
+    pr = prefs(pos)
+    parties = [p for p, n in total.items() if n and p in pr.pos]
     groups = [(p, 1.0, pr.rank(pr.pos[p], p, parties, BALANCED)) for p in parties]
     # 孔多賽兩兩對決
-    duel = {}
+    duels = {a: {} for a in parties}
     for a in parties:
         wins = 0
         for b in parties:
@@ -47,17 +51,17 @@ def head_of_gov(total):
                 continue
             ab = sum(total[g] for g, _, r in groups if r.index(a) < r.index(b))
             ba = sum(total[g] for g, _, r in groups if r.index(b) < r.index(a))
-            if a == "甲":
-                duel[b] = (ab, ba)
+            duels[a][b] = (ab, ba)
             if ab > ba:
                 wins += 1
         if wins == len(parties) - 1:
-            return a, 0, duel
-    return "甲", 0, duel
+            return a, 0, duels[a]
+    top = max(parties, key=lambda k: total.get(k, 0))
+    return top, 0, duels[top]
 
 
-def coalition(total, pm, need=NEED):
-    return prefs().coalition(total, pm, need, BALANCED)
+def coalition(total, pm, need=NEED, pos=None):
+    return prefs(pos).coalition(total, pm, need, BALANCED)
 
 
 def fmt(d):
@@ -90,6 +94,18 @@ SCENARIOS = {
         "st": {"循環": 0, "非第一偏好第一名當選": 16, "第一偏好過半": 0, "當選者第一偏好中位數": 30.8},
         "lst": {"甲": 11, "乙": 10, "丙": 9, "丁": 7, "戊": 3},
     },
+    "2018-04": {
+        "actual": "乙 38、丙 37、甲 15、丁 10（100）；乙＋甲 53 組閣",
+        "share": {"甲": 16.0, "乙": 25.0, "丙": 35.5, "丁": 15.5, "戊": 8.0},
+        "smd": {"甲": 17, "乙": 11, "丙": 32},
+        "by": {
+            "北區": {"甲": 7, "乙": 4, "丙": 13},
+            "中區": {"甲": 6, "乙": 4, "丙": 11},
+            "南區": {"甲": 4, "乙": 3, "丙": 8},
+        },
+        "st": {"循環": 0, "非第一偏好第一名當選": 15, "第一偏好過半": 0, "當選者第一偏好中位數": 35.2},
+        "lst": {"甲": 7, "乙": 10, "丙": 14, "丁": 6, "戊": 3},
+    },
     "民調 甲公司（2026-10-01..07）": {
         "actual": None,
         "share": {"甲": 34.0, "乙": 26.0, "丙": 17.0, "丁": 13.0, "戊": 10.0},
@@ -121,10 +137,11 @@ def report(label):
     sc = SCENARIOS[label]
     if sc["actual"]:
         print(f"\n實際：{sc['actual']}")
+    pos = {**POS, **POS_BY_YEAR.get(label, {})}
     smd, lst, st, by = sc["smd"], sc["lst"], sc["st"], sc["by"]
     total = {k: smd.get(k, 0) + lst.get(k, 0) for k in POS}
-    pm, cyc, duel = head_of_gov(total)
-    seq, acc = coalition(total, pm)
+    pm, cyc, duel = head_of_gov(total, pos=pos)
+    seq, acc = coalition(total, pm, pos=pos)
     print(f"## {label}")
     print("得票%：", "、".join(f"{k} {v:.1f}" for k, v in sc["share"].items()))
     print(f"單一 {SMD_TOTAL}：", fmt(smd), st)
@@ -153,7 +170,7 @@ def main():
     if "--projection" in sys.argv:
         report("推估第 3 屆")
         return
-    for label in ("2026-04", "2022-04", "民調 甲公司（2026-10-01..07）"):
+    for label in ("2026-04", "2022-04", "2018-04", "民調 甲公司（2026-10-01..07）"):
         report(label)
 
 

@@ -336,6 +336,27 @@ TERM3 = {
     "CDU": 26.0, "CSU": 6.5, "AfD": 18.0, "SPD": 17.0, "GRÜNE": 12.0,
     "LINKE": 9.0, "BSW": 5.0, "FDP": 4.0, "FW": 1.5, "SSW": 0.2,
 }
+# 經典大選各屆的政黨位置（經濟、文化）：只列和現在不同的黨。依據：各黨當屆綱領（Manifesto Project 的左右分數走向）
+POS_BY_YEAR = {
+    1990: {"CDU": (0.4, 0.45), "CSU": (0.4, 0.6),        # 柯爾、統一
+           "SPD": (-0.45, -0.2),                          # 拉方丹，對統一速度保留
+           "GRÜNE": (-0.6, -0.85), "FDP": (0.55, -0.2), "LINKE": (-0.85, -0.3)},   # PDS：東德執政黨的後繼
+    2002: {"SPD": (-0.25, -0.2),                          # 「新中間」
+           "CDU": (0.4, 0.35), "CSU": (0.45, 0.55),       # 施托伊伯當聯合總理候選人
+           "GRÜNE": (-0.45, -0.8), "FDP": (0.65, -0.25), "LINKE": (-0.85, -0.35)},
+    2009: {"SPD": (-0.25, -0.2),                          # 大聯合的執政夥伴
+           "CDU": (0.35, 0.05), "CSU": (0.45, 0.35),      # 梅克爾的中間路線：文化軸明顯向中間
+           "FDP": (0.8, -0.3),                            # 大幅減稅
+           "LINKE": (-0.9, -0.45), "GRÜNE": (-0.4, -0.85)},
+    1998: {"CDU": (0.35, 0.45), "CSU": (0.4, 0.6),     # 柯爾時期，文化軸較保守
+           "GRÜNE": (-0.55, -0.8),                      # 執政前，經濟較左
+           "FDP": (0.6, -0.2), "LINKE": (-0.85, -0.3)}, # PDS：東部抗議黨，文化軸不如今天的左翼黨開放
+    2013: {"AfD": (0.6, 0.4)},     # 創黨時：反歐元、經濟自由，文化軸只是溫和保守
+    2017: {"AfD": (0.35, 0.85)},   # 2015 年後轉向移民議題的民族保守
+    2005: {"SPD": (-0.2, -0.15),                        # 2010 議程後經濟向中間移
+           "CDU": (0.6, 0.15), "CSU": (0.5, 0.35),      # 萊比錫綱領：市場自由；梅克爾文化軸偏中間
+           "FDP": (0.75, -0.25), "GRÜNE": (-0.4, -0.8), "LINKE": (-0.9, -0.4)},
+}
 POS_TERM3 = {"AfD": (0.2, 0.6)}  # 文化軸收斂以搶第二偏好
 
 
@@ -391,6 +412,19 @@ def main():
     if "--poll" in sys.argv:
         report("民調 Forsa 示意 2026-10", 2025, scale_to_poll(units25, POLL_FORSA))
         return
+    if "--classic" in sys.argv:   # 經典大選：聯邦選舉主任逐選區第二票（_build_kerg.py；PDS＝LINKE；其他含 REP、DVU 等）
+        for y, lab in ((1990, "1990-12 大選（統一後第一次）"), (1998, "1998-09 大選（第一次政黨輪替）"),
+                       (2002, "2002-09 大選（兩大黨差 6 千票）"), (2005, "2005-09 大選（兩大黨幾乎平手）"),
+                       (2009, "2009-09 大選（SPD 崩跌、FDP 歷史新高）")):
+            uy = load(y)
+            print(f"{y} 選區", len(uy), "有效第二票", sum(x[4] for x in uy))
+            old = dict(POS)
+            POS.update(POS_BY_YEAR.get(y, {}))   # 當屆的政黨位置
+            try:
+                report(lab, y, uy)
+            finally:
+                POS.clear(); POS.update(old)
+        return
     report("2025-02", 2025, units25)
     if os.path.isfile(os.path.join(HERE, "資料", "bt-2021.csv")):
         u21 = load(2021)
@@ -400,7 +434,12 @@ def main():
         if os.path.isfile(os.path.join(HERE, "資料", f"wbz-{y}.csv")):
             uy = load(y)
             print(f"{y} 單位", len(uy), "有效票", sum(x[4] for x in uy))
-            report(lab, y, uy)
+            old = dict(POS)
+            POS.update(POS_BY_YEAR.get(y, {}))   # 計算層：當屆的政黨位置
+            try:
+                report(lab, y, uy)
+            finally:
+                POS.clear(); POS.update(old)
 
 
 if __name__ == "__main__":

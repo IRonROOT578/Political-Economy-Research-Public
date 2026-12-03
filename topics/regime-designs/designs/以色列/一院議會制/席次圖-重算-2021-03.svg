@@ -27,8 +27,8 @@
 <circle cx="15.3209" cy="-12.8558" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="16.7098" cy="-10.9902" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="17.8727" cy="-8.9760" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="18.7939" cy="-6.8404" r="0.9359" fill="#5E35B1" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="19.4609" cy="-4.6123" r="0.9359" fill="#F57C00" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="18.7939" cy="-6.8404" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="19.4609" cy="-4.6123" r="0.9359" fill="#5E35B1" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="19.8648" cy="-2.3219" r="0.9359" fill="#F57C00" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="20.0000" cy="0.0000" r="0.9359" fill="#B5651D" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-17.6602" cy="-0.0000" r="0.9359" fill="#2E7D32" stroke="#ffffff" stroke-width="0.04"/>
@@ -52,7 +52,7 @@
 <circle cx="12.4877" cy="-12.4877" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="14.0108" cy="-10.7509" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="15.2942" cy="-8.8301" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="16.3159" cy="-6.7583" r="0.9359" fill="#5E35B1" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="16.3159" cy="-6.7583" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="17.0585" cy="-4.5708" r="0.9359" fill="#5E35B1" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="17.5092" cy="-2.3051" r="0.9359" fill="#F57C00" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="17.6602" cy="0.0000" r="0.9359" fill="#F57C00" stroke="#ffffff" stroke-width="0.04"/>
@@ -76,7 +76,7 @@
 <circle cx="12.6584" cy="-8.6303" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="13.8033" cy="-6.6473" r="0.9359" fill="#1F4E9A" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="14.6398" cy="-4.5158" r="0.9359" fill="#5E35B1" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="15.1494" cy="-2.2834" r="0.9359" fill="#F57C00" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="15.1494" cy="-2.2834" r="0.9359" fill="#5E35B1" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="15.3205" cy="-0.0000" r="0.9359" fill="#F57C00" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-12.9807" cy="-0.0000" r="0.9359" fill="#2E7D32" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-12.7597" cy="-2.3852" r="0.9359" fill="#E53935" stroke="#ffffff" stroke-width="0.04"/>
@@ -143,12 +143,12 @@
 <rect x="7.525" y="4.450" width="1.05" height="1.05" fill="#00695C" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="8.875" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">我們的家 7</text>
 <rect x="-20.702" y="6.000" width="1.05" height="1.05" fill="#1F4E9A" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-19.352" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">利庫德 24</text>
+<text x="-19.352" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">利庫德 26</text>
 <rect x="-6.589" y="6.000" width="1.05" height="1.05" fill="#5E35B1" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-5.239" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">新希望 6</text>
 <rect x="7.525" y="6.000" width="1.05" height="1.05" fill="#F57C00" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="8.875" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">亞米納 9</text>
+<text x="8.875" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">亞米納 7</text>
 <rect x="-20.702" y="7.550" width="1.05" height="1.05" fill="#B5651D" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.352" y="8.430" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">宗教錫安 1</text>
-<text x="0" y="9.450" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">首長：藍白（對新希望 60:60，Ranked Pairs）</text>
+<text x="0" y="9.450" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">首長：藍白（最弱一場對新希望 61:59）</text>
 </svg>

@@ -499,6 +499,15 @@ def main():
         return
     # 主算（方案 A）：政黨層級的真誠第一偏好，所有表同一組政黨名稱（見 政黨單位.py）
     import 政黨單位 as PU
+    if "--classic" in sys.argv:   # 經典大選：2017 國會第一輪（內政部逐選區）
+        PU.report("2017-06 國會（經典大選：2017 第一輪陣營票 × 各省陣營內政黨比例）", PU.party_units_2017(), seats)
+        old = dict(PU.POS)
+        PU.POS.update(PU.POS_2012)   # 計算層用當屆位置
+        try:
+            PU.report("2012-06 國會（經典大選：2012 第一輪逐投票所，候選人政治色彩直接對到政黨）", PU.party_units_2012(), seats)
+        finally:
+            PU.POS.clear(); PU.POS.update(old)
+        return
     PU.report("2024-06 國會（政黨真誠第一偏好：2024 歐洲議會政黨票 × 國會第一輪地理）", PU.party_units_2024(), seats)
     PU.report("2022-06 國會（2022 第一輪陣營票 × 各省陣營內政黨比例）", PU.party_units_2022(), seats)
     # 對照：2024 第一輪「四大陣營聯合推人」原樣（現行兩輪制下的結盟產物，不是本制的行為）

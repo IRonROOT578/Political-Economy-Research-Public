@@ -33,7 +33,17 @@ POS = {
     # 2026 新黨（假設）：中道改革連合＝立憲與公明的眾院合流，取兩者之間、帶一半組織宗教；未來＝チームみらい，科技中間、反建制
     "中道": (-0.3, -0.35, 0.55, 0.4), "未來": (0.2, -0.2, -0.5, 0),
 }
-OVERRIDE = {}
+OVERRIDE = {
+    # 經典大選 2009：民主黨（「立憲」欄）是涵蓋中間到中左的大黨；自民黨長期執政、建制最強；
+    # みんなの党（「維新」欄）是剛成立的改革派、經濟自由
+    2009: {"立憲": (-0.2, -0.3, 0.2, 0), "自民": (0.45, 0.6, 1.0, 0), "維新": (0.7, 0.2, -0.5, 0)},
+    # 經典大選 2012：民主黨執政三年後潰敗（仍是建制內的中間偏左）；安倍回任的自民黨在安保、修憲更鷹派；
+    # 日本維新の会（石原＋橋下）是反建制、安保鷹派的第三勢力；みんなの党仍是改革派、經濟自由；
+    # 日本未来の党（小澤系＋反核電）反建制偏左。只在當屆出現的黨只放這裡、不放 POS：
+    # 參選方層用整張位置表判斷「相鄰政黨」，多放不參選的黨會改變其他屆的共同提名。
+    2012: {"立憲": (-0.2, -0.3, 0.5, 0), "自民": (0.5, 0.8, 0.8, 0), "維新": (0.6, 0.7, -0.6, 0),
+           "みんな": (0.7, 0.2, -0.5, 0), "日本未來": (-0.4, -0.5, -0.5, 0)},
+}
 RELIGION = 1.2                      # 組織宗教軸的權重（12 §6 敏感度）
 TYPES = [(0.25, 1.0, 0.5, 0.5, RELIGION), (0.25, 0.5, 1.0, 0.5, RELIGION), (0.25, 0.5, 0.5, 1.0, RELIGION),
          (0.25, 0.8, 0.8, 0.8, RELIGION)]
@@ -55,6 +65,8 @@ LIST_GROUPS = [
     ("九州", ("福岡県", "佐賀県", "長崎県", "熊本県", "大分県", "宮崎県", "鹿児島県", "沖縄県"), 2),
 ]
 ACTUAL = {
+    2012: {"自民": 294, "立憲": 57, "維新": 54, "公明": 31, "みんな": 18, "日本未來": 9, "共產": 8, "社民": 2, "其他": 7},   # 立憲欄＝民主党；其他＝國民新黨 1、新黨大地 1、無所屬 5
+    2009: {"立憲": 308, "自民": 119, "公明": 21, "共產": 9, "社民": 7, "維新": 5, "其他": 11},   # 民主 308；維新欄＝みんなの党；其他含國民新黨 3、新黨日本 1 等
     2026: {"自民": 316, "中道": 49, "維新": 36, "國民": 28, "參政": 15, "未來": 11, "共產": 4, "令和": 1, "其他": 5},
     2024: {"自民": 191, "立憲": 148, "維新": 38, "國民": 28, "公明": 24, "令和": 9, "共產": 8, "參政": 3, "保守": 3, "社民": 1, "其他": 12},
     2021: {"自民": 259, "立憲": 96, "維新": 41, "公明": 32, "國民": 11, "共產": 10, "令和": 3, "社民": 1, "其他": 12},
@@ -62,7 +74,13 @@ ACTUAL = {
 
 
 def pos(p):
-    return OVERRIDE.get(CURRENT[0], {}).get(p, POS[p])
+    o = OVERRIDE.get(CURRENT[0], {})
+    return o[p] if p in o else POS[p]
+
+
+def pos_map():
+    """當屆的整張位置表（參選方層的相鄰判定也用當屆位置）。"""
+    return {**POS, **OVERRIDE.get(CURRENT[0], {})}
 
 
 def load(year):
@@ -199,11 +217,11 @@ def single_seats(units, types=TYPES, k=3, shift=False):
             for u in part:
                 for c, v in u[5].items():
                     votes[c] = votes.get(c, 0) + v
-            parties = sorted(p for p in votes if p in POS and votes[p] > 0)
+            parties = sorted(p for p in votes if p in pos_map() and votes[p] > 0)
             _g = voter_groups(parties, types)
             _w = lambda s: votes.get(s, 0)
             # 參選方層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py；notes/算法/選舉結果計算方式.md）
-            finals = _finals_for({p: votes[p] for p in parties}, k, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], POS)
+            finals = _finals_for({p: votes[p] for p in parties}, k, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], pos_map())
             w, cyc, _ = pairwise_winner(finals, _g, _w)
             out[w] = out.get(w, 0) + 1
             tot = sum(votes.values())
@@ -241,7 +259,7 @@ def list_seats(units, tiny=6):
 
 
 def head_of_gov(total):
-    parties = sorted(p for p, n in total.items() if n and p in POS)
+    parties = sorted(p for p, n in total.items() if n and p in pos_map())
     groups = [(p, 1.0, rank_from(p, parties, BALANCED)) for p in parties]
     w, cyc, P = pairwise_winner(parties, groups, lambda s: total.get(s, 0))
     worst = min(P[(w, b)] for b in parties if b != w)
@@ -252,7 +270,7 @@ def head_of_gov(total):
 def coalition(total, pm, need=233):
     d = lambda p: sum((w * (x - y)) ** 2 for w, x, y in zip(BALANCED, pos(p), pos(pm))) ** 0.5
     seq, acc = [], 0
-    for p in sorted((p for p in total if total[p] and p in POS), key=lambda p: (d(p), p)):
+    for p in sorted((p for p in total if total[p] and p in pos_map()), key=lambda p: (d(p), p)):
         seq.append(p)
         acc += total[p]
         if acc >= need:
@@ -341,6 +359,10 @@ def main():
         return
     print("單一 280 各都道府縣：", SMD_N)
     print("複數 185 各區 M：", LIST_M)
+    if "--classic" in sys.argv:   # 經典大選：2009、2012（總務省比例代表市區町村別，_build_2009.py、_build_2012.py），當屆位置
+        report("2009-08 大選（政黨輪替）", 2009, load(2009))
+        report("2012-12 大選（自民黨重返執政）", 2012, load(2012))
+        return
     for year in (2026, 2024, 2021):
         report(f"{year}", year, load(year))
 

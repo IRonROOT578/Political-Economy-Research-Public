@@ -8,7 +8,12 @@
 
 偏好：二維空間（地緣：親西方 −1 … 親俄 +1；體制：反寡頭改革 −1 … 寡頭網絡 +1）＋族群軸
 （土耳其裔／穆斯林政黨 1，其餘 0）。每黨選民分三型（重地緣、重體制、均衡），依加權距離排序其他政黨。
-單一席次 100：top-3 孔多賽（第一輪取第一偏好前 3 名，第二輪孔多賽完成法；循環時 Ranked Pairs）。
+地理：2024-10 逐投票所名單票（_build_bg.py → 資料/bg-2024.csv，12,918 所，其中國外 719 所）。
+國外票依 01 §2.5 不投單一席次；名單票綁回最後住址的區，住址未知，按各區國內票等比分到 7 區。
+2024-10 直接用；其他情境（2026-04、推估、民調）以 2024-10 的地理等比縮放到該情境的全國得票，
+2024 年不存在的新黨（進步保加利亞）依各投票所有效票等比分布（沒有前身可用）。
+單一席次 100：各區依人口配額，區內依投票所座標 Hilbert 序連續切成票數相近的選區；
+top-3 孔多賽（第一輪取第一偏好前 3 名，第二輪孔多賽完成法；循環時 Ranked Pairs）。
 複數席次 80：7 區，聖拉古，無法定門檻。
 行政首長：全院 180 記名排名投票（議員依黨的均衡型排序），孔多賽完成法；須 ≥91 排在「維持空缺」之上。
 """
@@ -40,26 +45,6 @@ OTHER_POS = [(0.5, (0.5, -0.5, 0)), (0.25, (-0.6, -0.3, 0)), (0.25, (0.0, 0.3, 0
 # 7 個複數選區（NUTS-2 規劃區，索非亞市單獨；人口萬，2021 普查約數）
 REGIONS = ["索非亞市", "西南", "南中", "東南", "東北", "北中", "西北"]
 POP = {"索非亞市": 125, "西南": 81, "南中": 136, "東南": 98, "東北": 91, "北中": 75, "西北": 72}
-# 區域偏移（百分點，示意）
-OFFSET = {
-    "索非亞市": {"PP–DB": +12, "進步保加利亞": -4, "GERB": -2, "復興": -3, "社會黨": -1},
-    "西南": {"GERB": +4, "PP–DB": -3},
-    "南中": {"GERB": +1, "PP–DB": -4},
-    "東南": {"復興": +1, "PP–DB": -4},
-    "東北": {"復興": +3, "PP–DB": -3},
-    "北中": {"社會黨": +2, "進步保加利亞": +3, "PP–DB": -5},
-    "西北": {"社會黨": +4, "進步保加利亞": +5, "PP–DB": -6, "GERB": -1},
-}
-# 族群政黨得票對全國的倍數：名單層（全區）、單一選區（非集中區）
-ETH_LIST = {"索非亞市": 0.15, "西南": 0.8, "南中": 1.8, "東南": 1.0, "東北": 2.0, "北中": 1.6, "西北": 0.4}
-ETH_SMD = {"索非亞市": 0.15, "西南": 0.5, "南中": 0.7, "東南": 0.7, "東北": 1.2, "北中": 0.9, "西北": 0.4}
-# 族群集中的單一選區：(名稱, 所在區, 倍數)，上限 80%
-ETH_SEATS = [("卡爾賈利一", "南中", 6.0), ("卡爾賈利二", "南中", 5.5), ("斯莫梁", "南中", 1.6),
-             ("拉兹格勒", "北中", 3.2), ("錫利斯特拉—圖特拉坎", "北中", 2.0),
-             ("舍門", "東北", 2.2), ("特爾戈維什泰", "東北", 2.4),
-             ("布爾加斯西北", "東南", 2.6), ("布拉戈耶夫格勒南", "西南", 2.0)]
-
-
 def largest_remainder(weights, seats):
     tot = sum(weights.values())
     q = {k: v * seats / tot for k, v in weights.items()}
@@ -97,23 +82,55 @@ def voter_groups(parties, types=TYPES):
     return out
 
 
-def local(fp, region, eth_mult, rng=None, sd=0.0):
-    d = {k: v for k, v in fp.items()}
-    for k, v in OFFSET[region].items():
-        if k in d:
-            d[k] = max(0.5, d[k] + v)
-    if rng:
-        for k in d:
-            if k != "其他" and k not in ETHNIC:
-                d[k] = max(0.3, d[k] + rng.gauss(0, sd))
-    eth = sum(d.get(k, 0) for k in ETHNIC)
-    if eth:
-        target = min(80.0, sum(fp.get(k, 0) for k in ETHNIC) * eth_mult)
-        rest = 100 - eth
-        for k in d:
-            d[k] = d[k] * target / eth if k in ETHNIC else d[k] * (100 - target) / rest
-    t = sum(d.values())
-    return {k: v * 100 / t for k, v in d.items()}
+_BASE = []
+
+
+def base_units():
+    """[(區, {黨: 票})]：2024-10 逐投票所，依檔案順序（區內 Hilbert 序）。"""
+    if not _BASE:
+        import csv
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "資料", "bg-2024.csv"), encoding="utf-8") as f:
+            rows = list(csv.reader(f))
+        cols = rows[0][7:]
+        for r in rows[1:]:
+            _BASE.append((r[0], {c: int(x) for c, x in zip(cols, r[7:]) if int(x)}))
+    return _BASE
+
+
+def scaled_units(fp):
+    """把 2024-10 投票所地理等比縮放到情境 fp（全國 %）；2024 不存在的黨依有效票等比分布。"""
+    us = base_units()
+    tot = {}
+    for _, d in us:
+        for k, v in d.items():
+            tot[k] = tot.get(k, 0) + v
+    T = sum(tot.values())
+    f = {k: fp.get(k, 0) / (100 * v / T) for k, v in tot.items()}
+    new = {k: v / 100 for k, v in fp.items() if k not in tot}
+    out = []
+    for reg, d in us:
+        n = sum(d.values())
+        e = {k: v * f[k] for k, v in d.items() if f.get(k)}
+        for k, v in new.items():
+            e[k] = n * v
+        out.append((reg, e))
+    return out
+
+
+def cut(rows, n):
+    """依序把投票所連續切成 n 個票數相近的選區。"""
+    target = sum(sum(d.values()) for _, d in rows) / n
+    out, cur, acc = [], [], 0.0
+    for u in rows:
+        v = sum(u[1].values())
+        cur.append(u)
+        acc += v
+        if acc >= target * (len(out) + 1) - v / 2 and len(out) < n - 1:
+            out.append(cur)
+            cur = []
+    out.append(cur)
+    assert len(out) == n and all(out)
+    return out
 
 
 def pairwise_winner(cands, groups, weight):
@@ -150,27 +167,31 @@ def pairwise_winner(cands, groups, weight):
 
 
 def single_seats(fp, types=TYPES, seed=7):
-    rng = random.Random(seed)
     parties = [p for p in fp if p != "其他"]
     groups = voter_groups(parties, types)
     out = {p: 0 for p in parties}
     stats = {"循環": 0, "第一偏好過半": 0, "非第一偏好第一名當選": 0}
     eth_won = []
+    us = scaled_units(fp)
     for region in REGIONS:
-        special = [s for s in ETH_SEATS if s[1] == region]
-        seats = [(s[0], s[2]) for s in special] + [(None, ETH_SMD[region])] * (SMD_N[region] - len(special))
-        for name, mult in seats:
-            d = local(fp, region, mult, rng, 3.0)
+        for part in cut([u for u in us if u[0] == region], SMD_N[region]):
+            d = {}
+            for _, x in part:
+                for k, v in x.items():
+                    d[k] = d.get(k, 0) + v
+            t = sum(d.values())
+            d = {k: 100 * v / t for k, v in d.items()}
             _w = lambda s: d.get(s, 0)
             # 參選方層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py；notes/算法/選舉結果計算方式.md）
-            finals = _finals_for({p: d[p] for p in parties}, 3, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, groups, _w)[0], POS)
+            finals = _finals_for({p: d.get(p, 0) for p in parties}, 3,
+                                 lambda f: f[0] if len(f) == 1 else pairwise_winner(f, groups, _w)[0], POS)
             w, cyc, _ = pairwise_winner(finals, groups, _w)
             out[w] += 1
             stats["循環"] += cyc
-            stats["第一偏好過半"] += d[w] > 50
+            stats["第一偏好過半"] += d.get(w, 0) > 50
             stats["非第一偏好第一名當選"] += w != finals[0]
-            if name:
-                eth_won.append(f"{name}:{w}")
+            if w in ETHNIC:
+                eth_won.append(f"{region}:{w}")
     return out, stats, eth_won
 
 
@@ -178,8 +199,18 @@ def list_seats(fp):
     parties = [p for p in fp if p != "其他"]
     out = {p: 0 for p in parties}
     out["其他"] = 0
+    agg = {}
+    for reg, x in scaled_units(fp):
+        d = agg.setdefault(reg, {})
+        for k, v in x.items():
+            d[k] = d.get(k, 0) + v
+    abroad = agg.pop("國外", {})
+    dom = {r: sum(agg[r].values()) for r in REGIONS}
+    D = sum(dom.values())
     for region in REGIONS:
-        d = local(fp, region, ETH_LIST[region])
+        d = dict(agg[region])
+        for k, v in abroad.items():   # 國外名單票按國內票等比分到各區（01 §2.5）
+            d[k] = d.get(k, 0) + v * dom[region] / D
         o = d.pop("其他", 0)
         for i in range(5):  # 「其他」視為 5 個小黨
             d[f"其他{i}"] = o / 5
@@ -248,7 +279,7 @@ def main():
         f = lambda d: "、".join(f"{k} {v}" for k, v in sorted(d.items(), key=lambda x: -x[1]) if v)
         print(f"\n## {name}")
         print("單一 100：", f(smd), stats)
-        print("族群選區：", "；".join(eth))
+        print("族群政黨勝出的單一選區（區）：", "；".join(eth) or "無")
         print("複數 80：", f(lst))
         print("全院 180：", f(total))
         print(f"行政首長（全院排名投票）：{w}；循環 {cyc}；勝者在最弱一場對決得 {worst:.0f} 票")

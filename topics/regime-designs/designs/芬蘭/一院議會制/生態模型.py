@@ -145,6 +145,23 @@ ELECTIONS = {
         },
         "cabinet": ("Rinne／Marin（社民黨）", ("社民黨", "中間黨", "綠黨", "左翼聯盟", "瑞典人民黨"), 117),
     },
+    "2011-04": {
+        "file": "fi-2011.csv",
+        # 計算層用當屆位置：Soini 時期的正統芬蘭人黨經濟上是左翼民粹（後來轉向市場、移民議題更重）
+        "pos": {"芬人黨": (-0.1, 0.8)},
+        "actual": {
+            "聯合黨": 44,
+            "社民黨": 42,
+            "芬人黨": 39,
+            "中間黨": 35,
+            "左翼聯盟": 14,
+            "綠黨": 10,
+            "瑞典人民黨": 9,
+            "基民黨": 6,
+            "奧蘭": 1,
+        },
+        "cabinet": ("Katainen（聯合黨）", ("聯合黨", "社民黨", "左翼聯盟", "綠黨", "瑞典人民黨", "基民黨"), 125),
+    },
     "2015-04": {
         "file": "fi-2015.csv",
         "actual": {
@@ -161,6 +178,16 @@ ELECTIONS = {
         "cabinet": ("Sipilä（中間黨）", ("中間黨", "芬人黨", "聯合黨"), 124),
     },
 }
+
+
+BASE_POS = dict(POS)
+
+
+def use_label(label):
+    """切換計算層到當屆位置（ELECTIONS[label]["pos"]；沒有就用 POS 基準）。"""
+    POS.clear()
+    POS.update(BASE_POS)
+    POS.update(ELECTIONS.get(label, {}).get("pos", {}))
 
 
 def prefs():
@@ -377,6 +404,7 @@ def coalition(total, pm, need=NEED):
 
 
 def run(label, units=None):
+    use_label(label)
     units = units if units is not None else load(label)
     smd, stats = single_seats(units)
     lst = list_seats(units)
@@ -462,7 +490,7 @@ def main():
         print(f"組閣：{'＋'.join(seq)}＝{acc}")
         print("stats", {k: v for k, v in stats.items() if k != "by"})
         return
-    for label in ("2023-04", "2019-04", "2015-04"):
+    for label in ("2023-04", "2019-04", "2015-04", "2011-04"):
         smd, lst, total, stats = run(label)
         pm, _, duel = head_of_gov(total)
         seq, acc = coalition(total, pm)

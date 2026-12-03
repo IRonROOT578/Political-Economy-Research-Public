@@ -135,10 +135,41 @@ def party_units_2024():
     return out
 
 
-def party_units_2022():
+# 經典大選 2012 的當屆位置（左右、開放）：Sarkozy 的人民運動聯盟文化軸更右（「無顧忌的右派」）；
+# 「復興系」欄是當年的民主運動（Bayrou）＋中間聯盟；「不屈法國系」欄是左陣線。
+POS_2012 = {"共和黨系": (0.55, 0.35), "復興系": (0.10, -0.35), "社會黨系": (-0.35, -0.45), "國民聯盟系": (0.45, 0.95)}
+
+
+def party_units_2012():
+    """經典大選：2012 國會第一輪逐投票所，直接依候選人政治色彩對到本夾政黨（_build_2012.py；不經歐洲議會比例拆陣營）。"""
+    import csv
+    with open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "資料", "legis-2012.csv"), encoding="utf-8") as f:
+        rows = list(csv.reader(f))
+    cols = rows[0][6:]
+    by = {}
+    for r in rows[1:]:
+        by.setdefault(r[0], []).append(r)
+    out = []
+    for dep, rs in by.items():
+        xs = [float(r[3]) * 0.7 for r in rs]
+        ys = [float(r[4]) for r in rs]
+        x0, y0 = min(xs), min(ys)
+        span = max(max(xs) - x0, max(ys) - y0) or 1.0
+        for r, x, y in zip(rs, xs, ys):
+            key = (R.hilbert(int((x - x0) / span * 1023), int((y - y0) / span * 1023)), int(r[1]) if r[1].isdigit() else 0, r[2])
+            out.append((dep, key, int(r[5]), {c: float(v) for c, v in zip(cols, r[6:])}))
+    return out
+
+
+def party_units_2017():
+    """經典大選：2017 國會第一輪逐選區陣營票（_build_2017.py），陣營內依該省 2024 歐洲議會政黨比例拆開（同 2022 做法）。"""
+    return party_units_2022(R.load_units(2017))
+
+
+def party_units_2022(circs=None):
     """2022 國會第一輪各陣營票，依該省 2024 歐洲議會陣營內政黨比例拆成政黨。"""
     out = []
-    for dep, key, ins, votes in R.CIRC_2022:
+    for dep, key, ins, votes in (circs if circs is not None else R.CIRC_2022):
         ev, e_other = R.EURO_2024[dep]
         camp = [0.0] * 7
         for idx, (_, _, c) in enumerate(PANEL_MAP):

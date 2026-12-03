@@ -22,7 +22,7 @@
 <circle cx="17.5895" cy="-9.5189" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="18.9163" cy="-6.4940" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="19.7272" cy="-3.2919" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="20.0000" cy="0.0000" r="1.3431" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="20.0000" cy="0.0000" r="1.3431" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-16.6422" cy="-0.0000" r="1.3431" fill="#D3062B" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-16.3225" cy="-3.2467" r="1.3431" fill="#D3062B" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-15.3754" cy="-6.3687" r="1.3431" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -39,7 +39,7 @@
 <circle cx="13.8375" cy="-9.2459" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="15.3754" cy="-6.3687" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="16.3225" cy="-3.2467" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="16.6422" cy="0.0000" r="1.3431" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="16.6422" cy="0.0000" r="1.3431" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-13.2845" cy="-0.0000" r="1.3431" fill="#D3062B" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-12.8318" cy="-3.4383" r="1.3431" fill="#D3062B" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-11.5047" cy="-6.6422" r="1.3431" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -52,7 +52,7 @@
 <circle cx="9.3935" cy="-9.3935" r="1.3431" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="11.5047" cy="-6.6422" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="12.8318" cy="-3.4383" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="13.2845" cy="0.0000" r="1.3431" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="13.2845" cy="0.0000" r="1.3431" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.9267" cy="-0.0000" r="1.3431" fill="#D3062B" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.3280" cy="-3.3951" r="1.3431" fill="#D3062B" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-7.6043" cy="-6.3808" r="1.3431" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -62,7 +62,7 @@
 <circle cx="4.9633" cy="-8.5968" r="1.3431" fill="#94C11F" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="7.6043" cy="-6.3808" r="1.3431" fill="#E96614" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="9.3280" cy="-3.3951" r="1.3431" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="9.9267" cy="0.0000" r="1.3431" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="9.9267" cy="0.0000" r="1.3431" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <text x="0" y="-2.400" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="2.1" font-weight="700" fill="#111">60</text>
 <rect x="-21.007" y="1.350" width="1.05" height="1.05" fill="#D3062B" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.657" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">GL-PvdA 9</text>
@@ -82,7 +82,7 @@
 <text x="-5.205" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">SGP 2</text>
 <rect x="7.898" y="4.450" width="1.05" height="1.05" fill="#0E7C86" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="9.248" y="5.330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PVV 10</text>
-<rect x="-21.007" y="6.000" width="1.05" height="1.05" fill="#841818" stroke="#555" stroke-width="0.06" rx="0.12"/>
+<rect x="-21.007" y="6.000" width="1.05" height="1.05" fill="#E040FB" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.657" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">FvD 4</text>
 <text x="0" y="7.900" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">3/5 ≥36；中間三黨 28，改規則要拉兩端</text>
 </svg>

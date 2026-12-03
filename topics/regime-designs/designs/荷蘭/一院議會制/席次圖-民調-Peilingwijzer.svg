@@ -33,7 +33,7 @@
 <circle cx="19.0211" cy="-6.1803" r="0.8419" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="19.5630" cy="-4.1582" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="19.8904" cy="-2.0906" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="20.0000" cy="-0.0000" r="0.8419" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="20.0000" cy="-0.0000" r="0.8419" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-17.8953" cy="-0.0000" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-17.7743" cy="-2.0775" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-17.4129" cy="-4.1269" r="0.8419" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -61,7 +61,7 @@
 <circle cx="16.8161" cy="-6.1206" r="0.8419" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="17.4129" cy="-4.1269" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="17.7743" cy="-2.0775" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="17.8953" cy="0.0000" r="0.8419" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="17.8953" cy="0.0000" r="0.8419" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-15.7906" cy="-0.0000" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-15.6555" cy="-2.0611" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-15.2526" cy="-4.0869" r="0.8419" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -86,7 +86,7 @@
 <circle cx="14.5886" cy="-6.0428" r="0.8419" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="15.2526" cy="-4.0869" r="0.8419" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="15.6555" cy="-2.0611" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="15.7906" cy="0.0000" r="0.8419" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="15.7906" cy="0.0000" r="0.8419" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-13.6859" cy="-0.0000" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-13.5175" cy="-2.1410" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-13.0161" cy="-4.2292" r="0.8419" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -107,7 +107,7 @@
 <circle cx="12.1943" cy="-6.2133" r="0.8419" fill="#00A7E1" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="13.0161" cy="-4.2292" r="0.8419" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="13.5175" cy="-2.1410" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="13.6859" cy="0.0000" r="0.8419" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="13.6859" cy="0.0000" r="0.8419" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-11.5813" cy="-0.0000" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-11.3841" cy="-2.1281" r="0.8419" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-10.7992" cy="-4.1836" r="0.8419" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
@@ -125,7 +125,7 @@
 <circle cx="9.8466" cy="-6.0968" r="0.8419" fill="#9BC53D" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="10.7992" cy="-4.1836" r="0.8419" fill="#0C2340" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="11.3841" cy="-2.1281" r="0.8419" fill="#0E7C86" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="11.5813" cy="0.0000" r="0.8419" fill="#841818" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="11.5813" cy="0.0000" r="0.8419" fill="#E040FB" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.4766" cy="-0.0000" r="0.8419" fill="#C8102E" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.2390" cy="-2.1087" r="0.8419" fill="#4CAF50" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-8.5381" cy="-4.1117" r="0.8419" fill="#006B2D" stroke="#ffffff" stroke-width="0.04"/>
@@ -176,7 +176,7 @@
 <text x="-19.281" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">JA21 9</text>
 <rect x="-6.597" y="6.000" width="1.05" height="1.05" fill="#0E7C86" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-5.247" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">PVV 9</text>
-<rect x="7.438" y="6.000" width="1.05" height="1.05" fill="#841818" stroke="#555" stroke-width="0.06" rx="0.12"/>
+<rect x="7.438" y="6.000" width="1.05" height="1.05" fill="#E040FB" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="8.788" y="6.880" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">FvD 5</text>
 <text x="0" y="7.900" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">2025 地理＋民調權重；單一孔多賽、複數聖拉古</text>
 </svg>

@@ -2,11 +2,11 @@
 
 偏好位置與選民類型是**假設**（見 12 §2），改假設就重跑，不要手改表。
 
-    python 生態模型.py              # 2023-09、2020-02 國會重算；2024 總統 top-3
+    python 生態模型.py              # 2023-09、2020-02、2016-03 國會重算；2024 總統 top-3
     python 生態模型.py --sweep      # 敏感度
     python 生態模型.py --projection # 推估第 3 屆
 
-得票：統計局 volby.statistics.sk 逐投票區（okrsok）名單票 → 資料/nrsr-2023.csv、nrsr-2020.csv（_build_nrsr.py；2023 年 6,013 個＋海外）。
+得票：統計局 volby.statistics.sk 逐投票區（okrsok）名單票 → 資料/nrsr-2023.csv（6,013 個）、nrsr-2020.csv（5,998 個）、nrsr-2016.csv（5,992 個）＋海外。
 座標：Wikidata LAU 代碼（P782）末 6 碼＝市鎮碼；同市鎮的投票區依編號排序。
 區：8 個州合成 5 個國內區＋海外。區內依座標 Hilbert 序連續切單一選區。
 全院 150＝單一 90（top-3 孔多賽）＋複數 60（5 國內區＋海外、聖拉古、無門檻）。
@@ -36,11 +36,12 @@ POS = {
     "SmeRodina": (0.4, 0.5),
     "Demokrati": (-0.6, -0.4),
     "ĽSNS": (1.0, 1.0),
-    "ZaĽudí": (-0.4, -0.3),   # 2020
+    "ZaĽudí": (-0.4, -0.35),  # 2020（Kiska，反貪、法治改革）
     "Slovensko": (-0.3, 0.1), # 2023 後 Matovič 的 Slovensko（OĽaNO 拆出）
     "ZĽ": (-0.4, -0.3),       # Za ľudí（2023 在 OĽaNO 名單）
     "KÚ": (-0.1, 0.3),        # 基督教聯盟（2023 在 OĽaNO 名單）
-    "MostHid": (-0.4, -0.3),  # 2020
+    "MostHid": (-0.4, -0.25),  # 2020（2016–20 與 Smer 同在執政聯盟，比 ZaĽudí 少改革；原與 ZaĽudí 座標重合，同場時模型分不出兩黨）
+    "Sieť": (-0.5, -0.1),     # 2016 中間偏右反貪親歐派
     "DobráVoľba": (0.1, 0.3), # 2020（Drucker，自 Smer 分出）
     "Vlasť": (1.0, 0.9),      # 2020（Harabin）
 }
@@ -57,9 +58,14 @@ SMD_TOTAL, LIST_TOTAL, NEED = 90, 60, 76
 
 
 # 偏好引擎參數（notes/sdd/距離模型-計劃.md）：陣營、陣營加分 β、選民分散 s、政黨反感 α
+# 計算層：各屆的政黨位置（地緣、體制）；只列和現在不同的黨
+POS_BY_YEAR = {
+    2020: {"Smer": (0.3, 0.6)},   # 2016–20 執政期間的 Smer：主流社民、官方親歐；2023 才轉向主權派、反對援助烏克蘭
+    2016: {"Smer": (0.3, 0.6), "SNS": (0.55, 0.65)},   # 2016 Danko 領導 SNS 相較 2023 偏溫和並參與 Smer＋Most-Híd＋Sieť 聯合政府
+}
 BLOC = {"Smer": "執政", "Hlas": "執政", "SNS": "執政", "Republika": "民族派", "ĽSNS": "民族派", "Vlasť": "民族派",
         "PS": "自由中右", "SaS": "自由中右", "KDH": "自由中右", "OĽaNO": "自由中右", "Slovensko": "自由中右", "ZĽ": "自由中右",
-        "KÚ": "自由中右", "Demokrati": "自由中右", "ZaĽudí": "自由中右", "MostHid": "自由中右", "Aliancia": "自由中右"}
+        "KÚ": "自由中右", "Demokrati": "自由中右", "ZaĽudí": "自由中右", "MostHid": "自由中右", "Sieť": "自由中右", "Aliancia": "自由中右"}
 BETA, SPREAD, ALPHA = 0.0, 0.0, {}
 
 
@@ -107,7 +113,7 @@ def units(year):
         with open(os.path.join(HERE, "資料", f"nrsr-{year}.csv"), encoding="utf-8") as f:
             rows = list(csv.reader(f))
         cols = rows[0][6:]
-        us = [(KRAJ_TO[r[0]], (r[1], int(r[2])), float(r[3]), float(r[4]), int(r[5]), {c: int(v) for c, v in zip(cols, r[6:])})
+        us = [(KRAJ_TO.get(r[0], r[0]), (r[1], int(r[2])), float(r[3]), float(r[4]), int(r[5]), {c: int(v) for c, v in zip(cols, r[6:])})
               for r in rows[1:]]
         out = []
         for reg in REGIONS:
@@ -300,6 +306,7 @@ def chamber(us, types=TYPES, shift=False):
 ACTUAL = {
     2023: ("Smer 42、PS 32、Hlas 27、OĽaNO 16、KDH 12、SaS 11、SNS 10（150）", "Fico（Smer）：Smer＋Hlas＋SNS 79"),
     2020: ("OĽaNO 53、Smer 38、Sme Rodina 17、ĽSNS 17、SaS 13、Za ľudí 12（150）", "Matovič（OĽaNO）：OĽaNO＋Sme Rodina＋SaS＋Za ľudí 95"),
+    2016: ("Smer 49、SaS 21、OĽaNO 19、SNS 15、ĽSNS 14、Sme Rodina 11、Most-Híd 11、Sieť 10（150）", "Fico III（Smer）：Smer＋SNS＋Most-Híd＋Sieť 85"),
 }
 
 # 2024 總統第一輪（維基 2024 Slovak presidential election 的 Election results 模板，引 volbysr.sk）。決選 Pellegrini 1,409,255：Korčok 1,243,709
@@ -359,7 +366,7 @@ def report(label, us):
     return total
 
 
-YEARS = [y for y in (2023, 2020) if os.path.exists(os.path.join(HERE, "資料", f"nrsr-{y}.csv"))]
+YEARS = [y for y in (2023, 2020, 2016) if os.path.exists(os.path.join(HERE, "資料", f"nrsr-{y}.csv"))]
 
 
 def main():
@@ -389,7 +396,12 @@ def main():
         return
     for y in YEARS:
         print("\n實際：", ACTUAL[y][0], "；", ACTUAL[y][1])
-        report({2023: "2023-09", 2020: "2020-02"}[y], units(y))
+        old = dict(POS)
+        POS.update(POS_BY_YEAR.get(y, {}))   # 計算層：當屆的政黨位置
+        try:
+            report({2023: "2023-09", 2020: "2020-02", 2016: "2016-03"}[y], units(y))
+        finally:
+            POS.clear(); POS.update(old)
     res, fp = presidential_list()
     print(f"\n## 總統 2024（主版：2023 國會名單票 × 參選方層）：{_pfmt(res, fp)}")
     w, cyc, P, tot = presidential()

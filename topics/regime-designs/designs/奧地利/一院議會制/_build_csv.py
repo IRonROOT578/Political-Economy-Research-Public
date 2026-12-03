@@ -85,6 +85,13 @@ def build(year, xlsx_name, parties):
     print(year, "units", len(gems), "->", out_path)
 
 
+if "2017" in sys.argv[1:]:   # 經典大選：python _build_csv.py 2017（Liste Pilz 記 JETZT 欄，2019 改名為 JETZT）
+    build(2017, "nr2017-bmi.xlsx",
+          ["ÖVP", "SPÖ", "FPÖ", "GRÜNE", "NEOS", "PILZ", "GILT", "FLÖ", "KPÖ", "WEIßE", "SLP", "EUAUS", "M", "CPÖ", "NBZ", "ODP"])
+    out = os.path.join(DATA, "nr-2017.csv")
+    text = open(out, encoding="utf-8", newline="").read()
+    open(out, "w", encoding="utf-8", newline="").write(text.replace(",PILZ,", ",JETZT,", 1))
+    sys.exit()
 build(2024, "nr2024-bmi.xlsx",
       ["ÖVP", "SPÖ", "FPÖ", "GRÜNE", "NEOS", "BIER", "MFG", "BGE", "LMP", "GAZA", "KPÖ", "KEINE"])
 build(2019, "nr2019-bmi.xlsx",

@@ -39,11 +39,11 @@ def senate(share):
     return out
 
 
-def president(share, k=3):
+def president(share, k=3, pos=None):
     """全國一區：前 k 名進決選；選民（依政黨）排序，孔多賽完成法，循環時 Ranked Pairs。"""
     from 參選判定 import smd_k
     k = smd_k(k)
-    pr = ONE.prefs()
+    pr = ONE.prefs(pos)
     from 參選判定 import finalists
 
     def pairs(fin):
@@ -58,9 +58,9 @@ def president(share, k=3):
     def cw(fin):
         P = pairs(fin)
         return next((a for a in fin if all(P[(a, b)] > P[(b, a)] for b in fin if b != a)), fin[0])
-    dist = lambda a, b: sum((x - y) ** 2 for x, y in zip(ONE.POS[a], ONE.POS[b])) ** 0.5
+    dist = lambda a, b: sum((x - y) ** 2 for x, y in zip(pr.pos[a], pr.pos[b])) ** 0.5
     # 參選方層：低票讓低票、高票讓低票、單純退選（shared/tools/參選判定.py，withdraw=True）
-    fin = finalists(share, k, cw, dist, universe=list(ONE.POS), withdraw=True)
+    fin = finalists(share, k, cw, dist, universe=list(pr.pos), withdraw=True)
     P = pairs(fin)
     win = next((a for a in fin if all(P[(a, b)] > P[(b, a)] for b in fin if b != a)), None)
     cyc = win is None
@@ -96,10 +96,11 @@ def main():
     rows = []
     for label in ONE.SCENARIOS:
         sc, total = house(label)
-        pm, _, _ = ONE.head_of_gov(total)
-        seq, acc = ONE.coalition(total, pm)
+        pos = {**ONE.POS, **ONE.POS_BY_YEAR.get(label, {})}
+        pm, _, _ = ONE.head_of_gov(total, pos=pos)
+        seq, acc = ONE.coalition(total, pm, pos=pos)
         sen = senate(sc["share"])
-        w, cyc, fin, duel = president(sc["share"])
+        w, cyc, fin, duel = president(sc["share"], pos=pos)
         print(f"## {label}")
         print("議會 100：", ONE.fmt(total), "；首長（議會制）", pm, "；組閣", "＋".join(seq), acc)
         print("參議院 50：", ONE.fmt(sen))

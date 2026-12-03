@@ -1,6 +1,6 @@
 # 斯洛伐克：一院議會制
 
-本憲政設計最新更新：2026-11-10
+本憲政設計最新更新：2026-11-13
 
 ## 一句話
 
@@ -34,7 +34,8 @@
 | | 現實（150） | 新制全院 150 | 首長 | 組閣 |
 |---|---|---|---|---|
 | 2023-09 | Smer＋Hlas＋SNS 79 | **Hlas 64**、SaS 15、OĽaNO 15、Smer 15 … | Hlas | Hlas＋KDH＋Smer＝88 |
-| 2020-02 | OĽaNO＋Sme Rodina＋SaS＋Za ľudí 95 | **OĽaNO 68**、Smer 35、Aliancia 13、KDH 8 … | OĽaNO | OĽaNO＋KDH＝76 |
+| 2020-02 | OĽaNO＋Sme Rodina＋SaS＋Za ľudí 95 | **OĽaNO 64**、Smer 45、Aliancia 10、KDH 5 … | OĽaNO | OĽaNO＋KDH＋Aliancia＝79 |
+| 2016-03 | Smer＋SNS＋Most-Híd＋Sieť 85 | **Smer 79**、OĽaNO 23、Aliancia 14、SaS 9 … | Smer | Smer＝79 |
 | 2024 總統 | Hlas 支持者 53.1% | **OĽaNO＋KDH＋Aliancia 共同人選**（2023 名單票；對照：現實第一輪下是 Hlas） | — | — |
 | 民調 2026-10 | — | Smer 46–61 … | KDH（3 家）、Slovensko（1 家） | 5–8 黨 |
 | **第 3 屆** | — | **Hlas 67** … | Hlas | Hlas＋KDH＝82 |

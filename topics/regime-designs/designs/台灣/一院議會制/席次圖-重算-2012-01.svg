@@ -16,8 +16,8 @@
 <circle cx="-11.6011" cy="-16.2915" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-10.0000" cy="-17.3205" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-8.3083" cy="-18.1926" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-6.5414" cy="-18.9000" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-4.7152" cy="-19.4362" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-6.5414" cy="-18.9000" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-4.7152" cy="-19.4362" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-2.8463" cy="-19.7964" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-0.9516" cy="-19.9773" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="0.9516" cy="-19.9773" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
@@ -49,8 +49,8 @@
 <circle cx="-10.6192" cy="-14.6161" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-9.0332" cy="-15.6460" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-7.3483" cy="-16.5045" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-5.5828" cy="-17.1822" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-3.7562" cy="-17.6717" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-5.5828" cy="-17.1822" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-3.7562" cy="-17.6717" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-1.8885" cy="-17.9675" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="0.0000" cy="-18.0664" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="1.8885" cy="-17.9675" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
@@ -105,7 +105,7 @@
 <circle cx="-8.1885" cy="-11.6004" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-6.5326" cy="-12.6074" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-4.7551" cy="-13.3795" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-2.8889" cy="-13.9024" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-2.8889" cy="-13.9024" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-0.9690" cy="-14.1662" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="0.9690" cy="-14.1662" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="2.8889" cy="-13.9024" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
@@ -127,8 +127,8 @@
 <circle cx="-8.6732" cy="-8.6732" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-7.2097" cy="-9.9232" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-5.5686" cy="-10.9289" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-3.7903" cy="-11.6655" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-1.9188" cy="-12.1148" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-3.7903" cy="-11.6655" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-1.9188" cy="-12.1148" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="0.0000" cy="-12.2658" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="1.9188" cy="-12.1148" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="3.7903" cy="-11.6655" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
@@ -147,7 +147,7 @@
 <circle cx="-7.6356" cy="-6.9608" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-6.2266" cy="-8.2453" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-4.6055" cy="-9.2490" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
-<circle cx="-2.8276" cy="-9.9378" r="0.7734" fill="#1B9431" stroke="#ffffff" stroke-width="0.04"/>
+<circle cx="-2.8276" cy="-9.9378" r="0.7734" fill="#FF6600" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="-0.9533" cy="-10.2882" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="0.9533" cy="-10.2882" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
 <circle cx="2.8276" cy="-9.9378" r="0.7734" fill="#000095" stroke="#ffffff" stroke-width="0.04"/>
@@ -187,10 +187,10 @@
 <rect x="-20.580" y="1.350" width="1.05" height="1.05" fill="#C60C30" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="-19.230" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">台灣團結聯盟 8</text>
 <rect x="-6.602" y="1.350" width="1.05" height="1.05" fill="#1B9431" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-5.252" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">民主進步黨 68</text>
+<text x="-5.252" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">民主進步黨 64</text>
 <rect x="7.376" y="1.350" width="1.05" height="1.05" fill="#FF6600" stroke="#555" stroke-width="0.06" rx="0.12"/>
 <text x="8.726" y="2.230" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">親民黨 5</text>
 <rect x="-20.580" y="2.900" width="1.05" height="1.05" fill="#000095" stroke="#555" stroke-width="0.06" rx="0.12"/>
-<text x="-19.230" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">中國國民黨 99</text>
-<text x="0" y="4.800" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">中位第三＝親民黨；國民黨 99 單獨過半；首長國民黨</text>
+<text x="-19.230" y="3.780" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.95" fill="#111">中國國民黨 103</text>
+<text x="0" y="4.800" text-anchor="middle" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="0.85" fill="#444">中位第三＝親民黨；國民黨 103 單獨過半；首長國民黨</text>
 </svg>

@@ -27,31 +27,37 @@ from 總統民意 import president as _president, fmt as _pfmt  # noqa: E402
 from 參選判定 import finals_for as _finals_for  # noqa: E402
 
 POS = {
-    "PL": (-0.9, 0.4),      # 自由秘魯（2021 Castillo）
     "JP": (-0.8, -0.2),     # 團結秘魯（2026 見 OVERRIDE）
-    "FA": (-0.7, -0.4),
-    "PNP": (-0.6, 0.3),     # 民族主義黨（Humala）
-    "UPP": (-0.5, 0.7),     # 秘魯聯盟（Antauro Humala 派）
-    "AP": (0.0, 0.0),       # 人民行動
     "SP": (0.0, 0.1),       # 我們是秘魯
     "APP": (0.2, 0.3),      # 進步聯盟
     "Pod": (0.1, 0.6),      # 我們能秘魯
-    "PM": (0.1, -0.8),      # 紫色黨
-    "VN": (0.4, -0.3),      # 國家勝利（Forsyth）
-    "AvP": (0.8, 0.0),      # 國家前進（de Soto）
-    "PPC": (0.6, 0.3),      # 基督教人民黨
     "FP": (0.5, 1.4),       # 人民力量（藤森）：體制軸 1.4＝反藤森主義，用 2021、2026 兩次決選校準（見 12 §2）
     "RP": (0.9, 1.1),       # 人民革新（López Aliaga）：2026 指控舞弊、呼籲起事；體制軸次於 FP
     "FREPAP": (-0.1, 0.9),  # 農業人民陣線
-    # 2026 新黨
-    "PBG": (-0.3, -0.5),    # 好政府黨（Nieto）
-    "AN": (-0.6, 0.0),      # 此刻民族（López Chau）
-    "OBRAS": (-0.1, 0.6),   # OBRAS（Belmont）
-    "PPT": (0.3, 0.5),      # 全民國家（Álvarez）
-    "PLG": (0.0, -0.6),     # 人民優先
-    "APRA": (0.2, 0.3),     # 阿普拉黨
 }
-OVERRIDE = {2026: {"JP": (-0.85, 0.3)}}   # 2026 團結秘魯（Sánchez，Castillo 路線、反建制）
+# 只在單屆出現的黨放當屆表、不放 POS：參選方層用整張位置表判斷「相鄰政黨」，多放沒參選的黨會改變另一屆的共同提名。
+OVERRIDE = {
+    2021: {
+        "PL": (-0.9, 0.4),      # 自由秘魯（2021 Castillo）
+        "FA": (-0.7, -0.4),
+        "PNP": (-0.6, 0.3),     # 民族主義黨（Humala）
+        "UPP": (-0.5, 0.7),     # 秘魯聯盟（Antauro Humala 派）
+        "AP": (0.0, 0.0),       # 人民行動
+        "PM": (0.1, -0.8),      # 紫色黨
+        "VN": (0.4, -0.3),      # 國家勝利（Forsyth）
+        "AvP": (0.8, 0.0),      # 國家前進（de Soto）
+        "PPC": (0.6, 0.3),      # 基督教人民黨
+    },
+    2026: {
+        "JP": (-0.85, 0.3),   # 2026 團結秘魯（Sánchez，Castillo 路線、反建制）
+        "PBG": (-0.3, -0.5),    # 好政府黨（Nieto）
+        "AN": (-0.6, 0.0),      # 此刻民族（López Chau）
+        "OBRAS": (-0.1, 0.6),   # OBRAS（Belmont）
+        "PPT": (0.3, 0.5),      # 全民國家（Álvarez）
+        "PLG": (0.0, -0.6),     # 人民優先
+        "APRA": (0.1, 0.3),     # 阿普拉黨（中左歷史，經濟軸比 APP 偏國家；原與 APP 座標重合，2026 同場）
+    },
+}
 # 選民三型：(比例, 經濟權重, 體制權重)
 TYPES = [(0.5, 1.0, 0.5), (0.2, 0.5, 1.0), (0.3, 0.8, 0.8)]
 OTHER_POS = [(0.5, (0.2, 0.4)), (0.5, (-0.3, 0.2))]
@@ -63,8 +69,12 @@ ABROAD = "海外"
 SMD_TOTAL, LIST_TOTAL, NEED = 96, 64, 81
 
 
+def cur_pos():
+    return {**POS, **OVERRIDE.get(YEAR[0], {})}
+
+
 def P(c):
-    return OVERRIDE.get(YEAR[0], {}).get(c, POS[c])
+    return cur_pos()[c]
 
 
 # 偏好引擎參數（notes/sdd/距離模型-計劃.md）：陣營、陣營加分 β、選民分散 s、政黨反感 α
@@ -74,7 +84,7 @@ BETA, SPREAD, ALPHA = 0.0, 0.0, {}
 
 
 def prefs():
-    return Prefs({c: P(c) for c in POS}, BLOC, BETA, SPREAD, ALPHA)
+    return Prefs(cur_pos(), BLOC, BETA, SPREAD, ALPHA)
 
 
 def largest_remainder(weights, seats):
@@ -231,11 +241,11 @@ def single_seats(us, types=TYPES, shift=False):
             for u in part:
                 for p, v in u[5].items():
                     d[p] = d.get(p, 0) + v
-            cands = [p for p in d if p in POS and d[p] > 0]
+            cands = [p for p in d if p in cur_pos() and d[p] > 0]
             _g = voter_groups(cands, types)
             _w = lambda s: d.get(s, 0)
             # 參選方層：新制誘因下相鄰政黨的共同提名（shared/tools/參選判定.py；notes/算法/選舉結果計算方式.md）
-            finals = _finals_for({p: d[p] for p in cands}, 3, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], POS)
+            finals = _finals_for({p: d[p] for p in cands}, 3, lambda f: f[0] if len(f) == 1 else pairwise_winner(f, _g, _w)[0], cur_pos())
             w, cyc, _ = pairwise_winner(finals, _g, _w)
             out[w] = out.get(w, 0) + 1
             by.setdefault(reg, {})
@@ -269,7 +279,7 @@ def list_seats(us):
 
 
 def head_of_gov(total):
-    parties = [p for p, n in total.items() if n and p in POS]
+    parties = [p for p, n in total.items() if n and p in cur_pos()]
     pr = prefs()
     groups = [(p, 1.0, pr.rank(pr.pos[p], p, parties, BALANCED)) for p in parties]
     w, cyc, Pw = pairwise_winner(parties, groups, lambda s: total.get(s, 0))
@@ -325,7 +335,7 @@ def presidential(year, types=TYPES):
     """全國 top-3 孔多賽：前三名進入兩兩對決；各黨第一偏好選民依自己位置排序三人。"""
     YEAR[0] = year
     votes = pres_2021() if year == 2021 else PRES_2026
-    cands = [p for p in votes if p in POS and votes[p] > 0]
+    cands = [p for p in votes if p in cur_pos() and votes[p] > 0]
     finals = sorted(cands, key=lambda p: -votes[p])[:3]
     w, cyc, Pw = pairwise_winner(finals, voter_groups(cands, types), lambda s: votes.get(s, 0))
     pct = {f"{a}>{b}": round(Pw[(a, b)] * 100 / (Pw[(a, b)] + Pw[(b, a)]), 1) for a in finals for b in finals if a < b}
@@ -335,9 +345,9 @@ def presidential(year, types=TYPES):
 def presidential_list(year, types=TYPES):
     """總統主版（notes/算法/選舉結果計算方式.md）：民意層＝同日國會名單票，政黨層級，不用現實總統第一輪、不用個別候選人；
     參選方層＝每黨可推人，參選判定.finalists 決定相鄰政黨的共同提名；前 3 名孔多賽。"""
-    fp = {p: v for p, v in national(units(year)).items() if p in POS and v > 0}
+    fp = {p: v for p, v in national(units(year)).items() if p in cur_pos() and v > 0}
     dist = lambda a, b: sum((x - y) ** 2 for x, y in zip(P(a), P(b))) ** 0.5
-    return _president(fp, lambda parties, cands: voter_groups(parties, types), dist, list(POS)), fp
+    return _president(fp, lambda parties, cands: voter_groups(parties, types), dist, list(cur_pos())), fp
 
 
 def projection():
